@@ -1,9 +1,9 @@
 import { serverGetPosts } from './postsUtils';
+import type { PageServerLoad } from './$types';
 
-/** @type {import('./$types').PageLoad} */
-export async function load({ params }) {
+export const load: PageServerLoad = async () => {
     const res = await serverGetPosts();
     return {
         posts: res,
     };
-}
+};

@@ -2,13 +2,21 @@
     "name": "client2",
     "version": "0.0.1",
     "private": true,
+    "type": "module",
+    "packageManager": "pnpm@12.23.0",
+    "engines": {
+        "node": ">=24.18.1"
+    },
     "scripts": {
-        "dev": "vite dev",
-        "build": "vite build",
-        "preview": "vite preview",
-        "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+        "dev": "vp dev",
+        "build": "vp build",
+        "preview": "vp preview",
+        "check": "svelte-kit sync && vp check && svelte-check --tsconfig ./tsconfig.json",
         "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
-        "format": "prettier --write ."
+        "lint": "svelte-kit sync && vp lint",
+        "lint:fix": "svelte-kit sync && vp lint --fix",
+        "format": "vp fmt",
+        "format:check": "vp fmt --check"
     },
     "devDependencies": {
         "@iconify-json/fa-brands": "1.2.2",
@@ -19,8 +27,6 @@
         "@sveltejs/vite-plugin-svelte": "^7.3.0",
         "@types/clone-deep": "^4.0.4",
         "mdsvex": "^0.12.8",
-        "prettier": "^3.9.6",
-        "prettier-plugin-svelte": "^4.1.1",
         "sass": "^1.103.1",
         "sharp": "0.35.3",
         "svelte": "^5.56.10",
@@ -28,9 +34,9 @@
         "tslib": "^2.8.1",
         "typescript": "^6.0.2",
         "unplugin-icons": "23.0.1",
-        "vite": "^8.2.2"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+        "vite-plus": "1.9.0"
     },
-    "type": "module",
     "dependencies": {
         "@ctrl/tinycolor": "^4.2.0",
         "@specy/liquid-glass": "^1.12.1",

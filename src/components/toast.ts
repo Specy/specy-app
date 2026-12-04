@@ -7,7 +7,7 @@ enum Colors {
 }
 
 function Toast() {
-    const { set, update, subscribe } = writable({
+    const { update, subscribe } = writable({
         title: '',
         message: '',
         duration: 3000,

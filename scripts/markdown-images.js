@@ -60,7 +60,7 @@ export function markdownImagePreviews() {
                     if (generated) server.ws.send({ type: 'full-reload' });
                 } catch (error) {
                     server.config.logger.error(
-                        `Could not generate a Markdown image preview for ${file}: ${error}`,
+                        `Could not generate a Markdown image preview for ${file}: ${String(error)}`,
                     );
                 }
             };

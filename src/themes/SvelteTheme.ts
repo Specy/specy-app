@@ -37,11 +37,7 @@ export function createColorStore(
     text?: string,
 ): ColorStore {
     const _tinyColor = new TinyColor(color);
-    const {
-        subscribe,
-        set: _set,
-        update,
-    } = writable<ColorData>({
+    const { subscribe, set: _set } = writable<ColorData>({
         name,
         color: _tinyColor,
         cssProp,
@@ -344,5 +340,5 @@ export class LocalStorageThemePersistence implements ThemePersistence {
 export function createDerivedThemeColors<T extends SerializedTheme>(
     theme: ThemeStore<T>,
 ) {
-    return derived(theme, ($theme) => theme.toArray());
+    return derived(theme, () => theme.toArray());
 }

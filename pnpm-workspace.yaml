@@ -1,0 +1,10 @@
+# The Hub is one package; this file holds pnpm's settings for it. `vite` is Vite+'s own core under
+# Vite's name, so that every plugin that asks for Vite gets the same one; change it together with
+# `vite-plus` in package.json.
+overrides:
+    vite@*: npm:@voidzero-dev/vite-plus-core@8.4.0
+
+# Install scripts that may run. @parcel/watcher (through sass) builds from source only when its
+# prebuilt binary for the platform is missing, and pnpm installs that binary; its script stays off.
+allowBuilds:
+    '@parcel/watcher': false

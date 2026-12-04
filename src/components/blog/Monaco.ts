@@ -1,6 +1,5 @@
 import { browser } from '$app/environment';
 import { generateTheme } from './monacoTheme';
-import editorWorker from 'monaco-editor/editor/editor.worker?worker';
 import type monaco from 'monaco-editor';
 
 export type MonacoType = typeof monaco;
@@ -11,7 +10,7 @@ class MonacoLoader {
     toDispose: monaco.IDisposable[] = [];
 
     constructor() {
-        if (browser) this.load();
+        if (browser) void this.load();
     }
 
     dispose = () => {

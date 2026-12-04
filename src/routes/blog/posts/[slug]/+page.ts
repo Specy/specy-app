@@ -1,8 +1,8 @@
 import { type Post, type PostModule } from '$lib/post';
 import { error } from '@sveltejs/kit';
+import type { PageLoad } from './$types';
 
-/** @type {import('./$types').PageLoad} */
-export async function load({ params }) {
+export const load: PageLoad = async ({ params }) => {
     const { slug } = params;
     const res = await serverGetPost(slug);
     return {
@@ -12,7 +12,7 @@ export async function load({ params }) {
         },
         slug: res.metadata.slug,
     };
-}
+};
 
 async function serverGetPost(name: string): Promise<Post> {
     const files = import.meta.glob<PostModule>('/src/posts/*.md', {

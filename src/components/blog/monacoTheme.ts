@@ -2,7 +2,6 @@ import { TinyColor } from '@ctrl/tinycolor';
 import type monaco from 'monaco-editor';
 import { currentTheme } from '../../stores/themeStore';
 export function generateTheme(): monaco.editor.IStandaloneThemeData {
-    const base = currentTheme.getColor('secondary');
     return {
         base: 'vs-dark',
         inherit: true,

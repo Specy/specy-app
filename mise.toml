@@ -1,0 +1,5 @@
+# The toolchain for the Hub: `mise trust && mise install`, then `pnpm install`.
+[tools]
+node = "24.18.1"
+# Keep in step with `packageManager` in package.json.
+pnpm = "12.23.0"
