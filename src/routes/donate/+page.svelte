@@ -27,8 +27,8 @@
         </h1>
         <p class="lead">
             My apps are free to use, with every feature included and no
-            intrusive ads. With your support i can continue developing
-            new things.
+            intrusive ads. With your support i can continue developing new
+            things.
         </p>
         <div class="hero-actions">
             <DonateButtons bind:active={heartBeating} />
@@ -80,7 +80,10 @@
                             <span>
                                 <span class="link-label">{donation.label}</span>
                                 <span class="link-detail"
-                                    >{donation.url.replace('https://', '')}</span
+                                    >{donation.url.replace(
+                                        'https://',
+                                        '',
+                                    )}</span
                                 >
                             </span>
                             <span class="link-external"><MdOpenInNew /></span>

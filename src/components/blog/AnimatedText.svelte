@@ -17,12 +17,19 @@
         | 'neon';
 
     export type TextAnimationTrigger =
-        'loop' | 'viewport' | 'once' | 'hover' | 'scroll';
+        | 'loop'
+        | 'viewport'
+        | 'once'
+        | 'hover'
+        | 'scroll';
 
     export type TextAnimationUnit = 'letter' | 'word';
 
     export type TextAnimationStagger =
-        'forward' | 'reverse' | 'center-out' | 'random';
+        | 'forward'
+        | 'reverse'
+        | 'center-out'
+        | 'random';
 
     export type ScrambleCharset = 'alnum' | 'binary' | 'hex' | 'katakana';
 </script>

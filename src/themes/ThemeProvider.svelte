@@ -15,9 +15,11 @@
     let colors = $derived(createDerivedThemeColors(theme));
 
     function toRgb(color: string) {
-        return (new TinyColor(color)
-            .toRgbString()
-            .match(/(\s*\d+\s*),(\s*\d+\s*),(\s*\d+\s*)/) ?? [])[0];
+        return (
+            new TinyColor(color)
+                .toRgbString()
+                .match(/(\s*\d+\s*),(\s*\d+\s*),(\s*\d+\s*)/) ?? []
+        )[0];
     }
 </script>
 

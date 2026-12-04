@@ -23,7 +23,9 @@
         onfocus={() => (donateHovered = true)}
         onblur={() => (donateHovered = false)}
     >
-        <span class="donate-heart"><BeatingHeart beating={donateHovered} /></span>
+        <span class="donate-heart"
+            ><BeatingHeart beating={donateHovered} /></span
+        >
         Donate
     </a>
 {/snippet}

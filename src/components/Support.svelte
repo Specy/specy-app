@@ -22,8 +22,9 @@
         <div class="text">
             <p>
                 My apps are free to use, with every feature included and no
-                intrusive ads. Each app takes months of learning and development,
-                and donations go toward the time I spend building them.
+                intrusive ads. Each app takes months of learning and
+                development, and donations go toward the time I spend building
+                them.
             </p>
             <p>
                 I'm really thankful for any help in funding the development of
