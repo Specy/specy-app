@@ -35,7 +35,8 @@ pre[class*='language-'] {
 
     text-shadow: 0 1px rgba(0, 0, 0, 0.3);
     font-family:
-        'Fira Code', 'Fira Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+        'Fira Code Variable', 'Fira Mono', Menlo, Consolas, 'DejaVu Sans Mono',
+        monospace;
     font-size: 1.1rem;
     direction: ltr;
     text-align: left;
@@ -88,7 +89,7 @@ pre[class*='language-'] {
 /* Inline code */
 :not(pre) > code {
     color: var(--accent);
-    font-family: 'Fira Code';
+    font-family: 'Fira Code Variable';
     white-space: normal;
 }
 :not(pre) > code::before {

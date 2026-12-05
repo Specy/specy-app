@@ -330,7 +330,7 @@
         display: flex;
         align-items: center;
         gap: 0.4rem;
-        font-family: 'Fira Code', monospace;
+        font-family: 'Fira Code Variable', monospace;
         font-size: 0.8rem;
         color: var(--accent);
     }
@@ -387,7 +387,7 @@
             border-radius: var(--radius-lg);
             background-color: rgb(31 36 43 / 70%);
             border: solid 1px rgb(255 255 255 / 7%);
-            font-family: 'Fira Code', monospace;
+            font-family: 'Fira Code Variable', monospace;
             font-size: 0.85rem;
             color: #dbdbdb;
             transition: all 0.2s;

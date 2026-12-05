@@ -33,7 +33,7 @@
             theme: 'custom-theme',
             minimap: { enabled: false },
             fontLigatures: true,
-            fontFamily: 'Fira Code',
+            fontFamily: 'Fira Code Variable',
             scrollbar: {
                 vertical: 'auto',
                 horizontal: 'auto',

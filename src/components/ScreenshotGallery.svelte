@@ -413,7 +413,7 @@
         corner-shape: var(--corner-shape-round, round);
         background-color: rgb(0 0 0 / 25%);
         color: #9a9aab;
-        font-family: 'Fira Code', monospace;
+        font-family: 'Fira Code Variable', monospace;
         font-size: 0.75rem;
         text-align: center;
         white-space: nowrap;
@@ -423,7 +423,7 @@
     .window-count {
         min-width: 2.4rem;
         color: #9a9aab;
-        font-family: 'Fira Code', monospace;
+        font-family: 'Fira Code Variable', monospace;
         font-size: 0.75rem;
         text-align: right;
     }
@@ -660,7 +660,7 @@
     .lightbox-count {
         margin-right: 0.5rem;
         color: var(--app-color-text);
-        font-family: 'Fira Code', monospace;
+        font-family: 'Fira Code Variable', monospace;
         font-size: 0.85rem;
     }
     .lightbox-close {

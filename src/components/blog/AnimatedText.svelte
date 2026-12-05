@@ -547,7 +547,7 @@
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-family: 'Noto Serif', serif;
+        font-family: 'Noto Serif Variable', serif;
         font-size: 1.1rem;
         font-weight: 600;
     }

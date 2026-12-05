@@ -1,9 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
-@font-face {
-    font-family: Rubik;
-    src: url('https://fonts.gstatic.com/s/rubik/v28/iJWKBXyIfDnIV7nBrXw.woff2');
-}
-
 /* ----------------------------------------------------------------- radii --
  * Every corner in the app comes from this scale. A squircle reads *less*
  * rounded than a circular corner at the same radius, so when the browser
@@ -31,11 +25,11 @@
     --radius-icon: calc(29.3% * var(--radius-scale));
 
     /* The blog's type, whose heading font the app pages share */
-    --paragraph-font: 'Noto Serif';
+    --paragraph-font: 'Noto Serif Variable';
     --paragraph-weight: 500;
     --heading-font: 'Rubik';
     --heading-weight: 800;
-    --code-font: 'Fira Code';
+    --code-font: 'Fira Code Variable';
 }
 
 @supports (corner-shape: squircle) {

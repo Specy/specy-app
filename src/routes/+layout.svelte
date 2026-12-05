@@ -7,6 +7,15 @@
     import PageTransition from '$cmp/PageTransition.svelte';
     import Background from '$cmp/Background.svelte';
     import { page } from '$app/state';
+    // The site's fonts, served from the Hub itself so that no visitor's browser asks Google for them:
+    // the families and weights the Hub loaded from Google Fonts before.
+    import '@fontsource/rubik/400.css';
+    import '@fontsource-variable/noto-serif/wght.css';
+    import '@fontsource-variable/noto-serif/wght-italic.css';
+    import '@fontsource-variable/fira-code/wght.css';
+    import '@fontsource/libre-baskerville/400.css';
+    import '@fontsource/libre-baskerville/400-italic.css';
+    import '@fontsource/libre-baskerville/700.css';
     import '../global.scss';
     import { onMount } from 'svelte';
     interface Props {

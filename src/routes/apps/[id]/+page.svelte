@@ -559,7 +559,7 @@
         border-radius: var(--radius-icon);
     }
     .links-cta-host {
-        font-family: 'Fira Code', monospace;
+        font-family: 'Fira Code Variable', monospace;
         font-size: 0.8rem;
         color: #9a9aab;
     }
