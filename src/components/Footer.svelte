@@ -64,7 +64,9 @@
         </div>
         <nav class="legal-links" aria-label="Legal">
             <a href={resolve('/legal/terms', {})}>Terms of Service</a>
-            <a href={resolve('/legal/privacy', {})}>Privacy Policy</a>
+            <a href={resolve('/legal/privacy', {})}
+                >Privacy &amp; Cookie Policy</a
+            >
             <a href={resolve('/legal/copyright', {})}
                 >Copyright &amp; Legal Takedown</a
             >

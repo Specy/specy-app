@@ -9,7 +9,20 @@
 >
     <nav aria-label="On this page">
         <ul>
-            <li><a href="#services">What each service uses</a></li>
+            <li>
+                <a href="#controller">Who is responsible for your data</a>
+            </li>
+            <li><a href="#hub">The Hub (specy.app)</a></li>
+            <li>
+                <a href="#platform"
+                    >The Platform and your Account (accounts.specy.app)</a
+                >
+            </li>
+            <li>
+                <a href="#music">The music Apps and the Song Library</a>
+            </li>
+            <li><a href="#paid">Later paid features</a></li>
+            <li><a href="#diagnostics">Service diagnostics</a></li>
             <li><a href="#browser">Cookies and browser storage</a></li>
             <li><a href="#providers">Who handles your data and where</a></li>
             <li>
@@ -17,10 +30,11 @@
             </li>
             <li><a href="#retention">How long data is kept</a></li>
             <li><a href="#rights">Your privacy rights</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
         </ul>
     </nav>
 
-    <section id="services">
+    <section id="controller">
         <h2>Who is responsible for your data</h2>
         <p>
             [[OPERATOR_LEGAL_NAME]], [[OPERATOR_ADDRESS]], Italy, is the data
@@ -28,20 +42,38 @@
             and the Genshin Music and Sky Music Apps and their shared music App
             Service. The controller decides why and how to use your personal
             data. For privacy requests, the contact is
-            <a href="mailto:privacy@specy.app">privacy@specy.app</a>.
+            <a href="mailto:privacy@specy.app">privacy@specy.app</a>. The
+            sections below describe what each service uses.
         </p>
+    </section>
 
-        <h3>The Hub</h3>
+    <section id="hub">
+        <h2>The Hub (specy.app)</h2>
         <p>
             The Hub lists the Apps and hosts the blog and these policies. You
-            can read them without an Account. If you send Specy an email, we use
-            your address, message and any attachments to reply and handle your
-            request. Our legitimate interest is to respond to questions and keep
-            the services working. If the law requires us to act on a request, we
-            use the information needed to comply with that duty.
+            can read them without an Account. The Hub serves its fonts itself
+            and loads no fonts from third parties.
         </p>
+        <p>
+            Some blog posts embed content from CodePen, a code playground. When
+            you open such a post, your browser loads the embedded content from
+            CodePen, which receives your IP address and browser information and
+            may set its own cookies. CodePen handles this data under its own
+            <a href="https://blog.codepen.io/legal/privacy-policy/"
+                >privacy policy</a
+            >.
+        </p>
+        <p>
+            If you send Specy an email, we use your address, message and any
+            attachments to reply and handle your request. Our legitimate
+            interest is to respond to questions and keep the services working.
+            If the law requires us to act on a request, we use the information
+            needed to comply with that duty.
+        </p>
+    </section>
 
-        <h3>The Platform and your Account</h3>
+    <section id="platform">
+        <h2>The Platform and your Account (accounts.specy.app)</h2>
         <p>
             The Platform holds your Account ID, verified email address, a
             protected version of your password if you set one, your linked
@@ -61,14 +93,44 @@
             Accounts and investigating misuse.
         </p>
         <p>
-            The planned sign-up process checks age eligibility and records
-            whether you are eligible and when and which version of the Terms you
-            accept. The proposed bases are setting up an Account under the
-            contract with you and Specy's legitimate interest in documenting
-            your acceptance. Counsel review is pending.
+            When you create an Account, by email and password or by signing in
+            with Google or Discord for the first time, the Platform asks how old
+            you are and asks you to accept the current Terms of Service. It
+            records that you meet the minimum age, without keeping the age you
+            enter, and which version of the Terms you accepted and when. If you
+            start signing up with Google or Discord and do not accept, the
+            Platform removes the unfinished Account after 24 hours. When the
+            Terms change, the Platform asks you to accept the new version. If
+            you do not accept it, you can still download your data and close
+            your Account from the Platform's account settings. The proposed
+            bases are setting up an Account under the contract with you and
+            Specy's legitimate interest in documenting your acceptance. Counsel
+            review is pending.
         </p>
+        <p>
+            When you choose or change your display name, the Platform sends it
+            to Cloudflare Workers AI's Clef models for the automated Text Check.
+            The Apps show a display name only once it has passed the check. If
+            the check cannot be made at that moment, you can still choose the
+            name and the Platform checks it again later. The Platform keeps a
+            display name the check refused or almost refused in a Text Check
+            Note with the result for up to 30 days, so the operator can review
+            mistakes. Your Text Check Notes are included when you download your
+            Platform data. This serves Specy's legitimate interest in preventing
+            abusive public content. You can
+            <a href={resolve('/legal/copyright#contest', {})}
+                >ask for human review</a
+            >.
+        </p>
+    </section>
 
-        <h3>Genshin Music and Sky Music</h3>
+    <section id="music">
+        <h2>The music Apps and the Song Library</h2>
+        <p>
+            This section covers Genshin Music (genshin-music.specy.app), Sky
+            Music (sky-music.specy.app), the music App Service behind them and
+            the Song Library they share.
+        </p>
         <p>
             Local Songs, themes and settings stay in your browser. If you use
             sync, the music App Service receives the Synced Songs you choose to
@@ -98,85 +160,34 @@
             comply with that legal duty.
         </p>
         <p>
-            The automated Text Check sends public-facing text, such as display
-            names, profile text, song titles and text in Published Song files,
-            to Cloudflare Workers AI's Clef models. The result can prevent the
-            text from being shown or the song from being published. The service
-            keeps text the check refused or almost refused in a Text Check Note
-            with the result, so the operator can review mistakes. This serves
-            Specy's legitimate interest in preventing abusive public content.
-            You can
+            The automated Text Check sends public-facing text, such as profile
+            text, song titles and text in Published Song files, to Cloudflare
+            Workers AI's Clef models. The result can prevent the text from being
+            shown or the song from being published. The service keeps text the
+            check refused or almost refused in a Text Check Note with the
+            result, so the operator can review mistakes. This serves Specy's
+            legitimate interest in preventing abusive public content. You can
             <a href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
-            >
-            through the draft moderation procedure.
+            >.
         </p>
         <p>
-            The planned Listening Limit uses your network address or your
-            Account to count how many different song files you open. The
-            short-lived counting records hold song IDs and times under a
-            different protected identifier each day. They hold no raw network
-            address or Account ID. The service can flag signed-in Accounts that
-            make unusually many requests. Specy's legitimate interest is
-            protecting the library from bulk copying and misuse.
-        </p>
-
-        <h3>Service diagnostics</h3>
-        <p>
-            The Platform and App Services write short-lived Logs about requests
-            and failures. A Log can record an Account ID. When an App sends an
-            Error Report to the Collector, the report carries a request ID and
-            information about the error and the App version. The report carries
-            no Account ID, but the request ID can match it to an Account in the
-            Logs while both records exist. Specy uses these records in its
-            legitimate interest of fixing problems.
+            When the Listening Limit is switched on, the music App Service uses
+            your network address or your Account to count how many different
+            song files you open. The short-lived counting records hold song IDs
+            and times under a different protected identifier each day. They hold
+            no raw network address or Account ID. The service can flag signed-in
+            Accounts that make unusually many requests. Specy's legitimate
+            interest is protecting the library from bulk copying and misuse.
         </p>
         <p>
-            The Collector is designed to count anonymous Usage Events from Apps
-            that send them. It drops IP addresses and the events carry no
-            Account ID or persistent identifier. The music Apps currently use
-            Google Analytics as described below.
+            When you are signed in, the Account page in each music App has a
+            Download my data action. It downloads, as one file, your Synced
+            Songs, folders, Published Songs, Reviews, music profile, Downloads,
+            Notices and Text Check Notes. The file does not include reports or
+            internal moderation records. You can ask for those with a privacy
+            request.
         </p>
-    </section>
-
-    <section id="browser">
-        <h2>Cookies and browser storage</h2>
-        <ul>
-            <li>
-                <strong>Hub.</strong> The Hub uses browser storage for its theme.
-            </li>
-            <li>
-                <strong>Platform.</strong> Essential <code>__Host-</code>
-                cookies maintain and protect your sign-in. A language cookie remembers
-                your choice. The Platform uses no Google Analytics. See the
-                <a href="https://accounts.specy.app/privacy"
-                    >Platform privacy notice</a
-                >.
-            </li>
-            <li>
-                <strong>Music Apps.</strong> Essential <code>__Host-</code>
-                cookies protect sign-in to the music App Service. IndexedDB and local
-                storage keep your Local Songs, themes and settings and the copies
-                of Synced Songs used on this device. The planned Reader Pass is a
-                short-lived value held in the App's memory to apply the Listening
-                Limit. See the
-                <a href="https://genshin-music.specy.app/privacy"
-                    >Genshin Music privacy notice</a
-                >
-                or the
-                <a href="https://sky-music.specy.app/privacy"
-                    >Sky Music privacy notice</a
-                >.
-            </li>
-            <li>
-                <strong>Cloudflare Turnstile.</strong> When available, this security
-                check can help you get past a sign-in or verification code limit on
-                the Platform. The planned library can also offer it to signed-out
-                readers who need a Reader Pass. It processes browser and network signals
-                and issues a short-lived verification token. In the planned library,
-                the check uses a managed widget, which asks for a click when needed.
-            </li>
-        </ul>
 
         <h3>Google Analytics in the music Apps</h3>
         <p>
@@ -199,6 +210,79 @@
             settings. Clearing all stored App data can also delete Local Songs
             on that browser.
         </p>
+    </section>
+
+    <section id="paid">
+        <h2>Later paid features</h2>
+        <p>
+            Specy offers no paid features today. If Specy later introduces paid
+            sync or paid App features, the privacy information for those
+            features will describe the data and providers involved before you
+            use them. The Song Library stays free.
+        </p>
+    </section>
+
+    <section id="diagnostics">
+        <h2>Service diagnostics</h2>
+        <p>
+            The Platform and App Services write short-lived Logs about requests
+            and failures. A Log can record an Account ID. Specy uses these
+            records in its legitimate interest of fixing problems.
+        </p>
+        <p>
+            The Collector is built to receive Error Reports and count anonymous
+            Usage Events from the Apps, but the music Apps do not send it
+            anything yet. An Error Report carries a request ID and information
+            about the error and the App version. It carries no Account ID, but
+            the request ID can match it to an Account in the Logs while both
+            records exist. The Collector drops IP addresses and Usage Events
+            carry no Account ID or persistent identifier. The music Apps
+            currently use Google Analytics as described above.
+        </p>
+    </section>
+
+    <section id="browser">
+        <h2>Cookies and browser storage</h2>
+        <ul>
+            <li>
+                <strong>Hub.</strong> The Hub uses browser storage for its theme.
+                It sets no cookies. Embedded CodePen content can set CodePen's own
+                cookies, as described above.
+            </li>
+            <li>
+                <strong>Platform.</strong> Essential <code>__Host-</code>
+                cookies maintain and protect your sign-in. A language cookie remembers
+                your choice. The Platform uses no analytics. See the
+                <a href="https://accounts.specy.app/privacy"
+                    >Platform privacy notice</a
+                >.
+            </li>
+            <li>
+                <strong>Music Apps.</strong> Essential <code>__Host-</code>
+                cookies protect sign-in to the music App Service. A language cookie
+                remembers your choice. IndexedDB and local storage keep your Local
+                Songs, themes and settings and the copies of Synced Songs used on
+                this device. When the Listening Limit is switched on, the Reader Pass
+                is a short-lived value held in the App's memory to apply it. Google
+                Analytics uses its own cookies, as described above. See the
+                <a href="https://genshin-music.specy.app/privacy"
+                    >Genshin Music privacy notice</a
+                >
+                or the
+                <a href="https://sky-music.specy.app/privacy"
+                    >Sky Music privacy notice</a
+                >.
+            </li>
+            <li>
+                <strong>Cloudflare Turnstile.</strong> When available, this security
+                check can help you get past a sign-in or verification code limit on
+                the Platform. When the Listening Limit is switched on, the music Apps
+                can also show it to signed-out readers who need a Reader Pass. It
+                processes browser and network signals and issues a short-lived verification
+                token. In the music Apps, the check uses a managed widget, which asks
+                for a click when needed.
+            </li>
+        </ul>
     </section>
 
     <section id="providers">
@@ -226,18 +310,14 @@
         </p>
         <p>
             Google and Discord act as independent controllers when you choose
-            their sign-in. Ko-fi, PayPal and GitHub Sponsors handle your data
-            under their own privacy policies if you follow the Hub's donation
-            links. Google receives data for audience measurement when the music
-            Apps use Google Analytics. Google's role in any additional
-            processing depends on the data-sharing settings. Confirmation of
-            those settings, retention and safeguards for any transfers outside
-            the EU is pending.
-        </p>
-        <p>
-            If Specy later introduces paid sync or paid App features, the
-            privacy information for those features will describe the data and
-            providers involved before you use them. The Song Library stays free.
+            their sign-in. CodePen handles the data its embedded content
+            receives under its own privacy policy. Ko-fi, PayPal and GitHub
+            Sponsors handle your data under their own privacy policies if you
+            follow the Hub's donation links. Google receives data for audience
+            measurement when the music Apps use Google Analytics. Google's role
+            in any additional processing depends on the data-sharing settings.
+            Confirmation of those settings, retention and safeguards for any
+            transfers outside the EU is pending.
         </p>
     </section>
 
@@ -297,10 +377,17 @@
                 clears expired sessions.
             </li>
             <li>
+                <strong>Unfinished Google or Discord sign-ups.</strong> Removed 24
+                hours after they start if the Terms were not accepted.
+            </li>
+            <li>
                 <strong>Deleted Synced Songs.</strong> Up to 30 days to let you restore
                 them, subject to the limit on how many deleted songs the service keeps.
             </li>
-            <li><strong>Text Check Notes.</strong> Up to 30 days.</li>
+            <li>
+                <strong>Text Check Notes.</strong> Up to 30 days, at the Platform
+                and in the music App Service.
+            </li>
             <li>
                 <strong
                     >Released handles, sync change notices and heavy-reader
@@ -342,18 +429,22 @@
             Use <a href="https://accounts.specy.app/settings"
                 >Platform account settings</a
             >
-            to export the data the Platform holds or request Account deletion. An
-            in-App export for the music App Service is planned. The privacy mailbox
-            is pending setup. Once it is set up, you can
+            to download the data the Platform holds or request Account deletion, including
+            when you have not accepted an updated version of the Terms. Use Download
+            my data on the Account page of a music App to download the data the music
+            App Service holds.
+        </p>
+        <p>
+            The privacy mailbox is pending setup. Once it is set up, you can
             <a href="mailto:privacy@specy.app?subject=Privacy%20request"
                 >email a privacy request</a
-            >, including when a suspension blocks access to account settings.
-            Tell us which Account the request is about and what you want to do.
-            One request can cover both the Platform and the music App Service.
-            Specy plans to handle verified export and deletion requests from
-            suspended Accounts manually. We may ask for information needed to
-            verify your identity. Keep your password and verification codes
-            private.
+            >. Tell us which Account the request is about and what you want to
+            do. One request can cover both the Platform and the music App
+            Service. If your Account is suspended and you cannot reach account
+            settings or the Apps, Specy handles export and deletion requests
+            sent through this address once it has verified them. We may ask for
+            information needed to verify your identity. Keep your password and
+            verification codes private.
         </p>
         <p>
             The GDPR gives you a right to a response within one month. If a
@@ -365,6 +456,14 @@
             <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
                 >Read the GDPR</a
             >.
+        </p>
+    </section>
+
+    <section id="changes">
+        <h2>Changes to this policy</h2>
+        <p>
+            The version and date at the top of this page change when this policy
+            changes.
         </p>
     </section>
 </LegalPage>

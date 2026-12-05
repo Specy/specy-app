@@ -5,15 +5,36 @@
 
 <LegalPage
     title="Terms of Service"
-    description="Draft terms for Specy Accounts, the music Apps and the Song Library, including the permissions you give when you publish a song."
+    description="Draft terms for the Specy Hub, Specy Accounts, the music Apps and the Song Library, including the permissions you give when you publish a song."
 >
-    <section>
+    <nav aria-label="On this page">
+        <ul>
+            <li><a href="#operator">Who runs these services</a></li>
+            <li><a href="#hub">The Hub (specy.app)</a></li>
+            <li>
+                <a href="#platform"
+                    >The Platform and your Account (accounts.specy.app)</a
+                >
+            </li>
+            <li>
+                <a href="#music">The music Apps and the Song Library</a>
+            </li>
+            <li><a href="#paid">Later paid features</a></li>
+            <li><a href="#moderation">Content rules and moderation</a></li>
+            <li><a href="#changes">Changes to these Terms</a></li>
+            <li><a href="#law">Applicable law and liability</a></li>
+        </ul>
+    </nav>
+
+    <section id="operator">
         <h2>Who runs these services</h2>
         <p>
             [[OPERATOR_LEGAL_NAME]], [[OPERATOR_ADDRESS]], Italy, operates the
             Specy Hub, the Platform that holds your Account, and the Genshin
             Music and Sky Music Apps and their shared music App Service. In
-            these Terms, “Specy” means that operator.
+            these Terms, “Specy” means that operator. One set of Terms covers
+            all of these services. The sections below say what applies to each
+            one.
         </p>
         <p>
             For help, email <a href="mailto:support@specy.app"
@@ -25,21 +46,36 @@
         </p>
     </section>
 
-    <section>
-        <h2>Accounts and private songs</h2>
+    <section id="hub">
+        <h2>The Hub (specy.app)</h2>
         <p>
-            You must be at least 16 to create an Account. This minimum age is
-            proposed and pending legal review. Under these draft Terms, the
-            Platform will ask about your age and record which version you accept
-            and when. It will ask you to accept a new version before you
-            continue using your Account. Keep your sign-in details secure and
-            contact support if someone else uses your Account.
+            The Hub lists Specy's Apps and hosts the blog and these policies.
+            You can read it without an Account. Some blog posts embed demos or
+            code playgrounds from other sites, and the donation links lead to
+            other services. Those sites and services apply their own terms.
+        </p>
+    </section>
+
+    <section id="platform">
+        <h2>The Platform and your Account (accounts.specy.app)</h2>
+        <p>
+            The Platform holds your Specy Account, which you use to sign in to
+            the Apps. You must be at least 16 to create an Account. This minimum
+            age is pending legal review.
         </p>
         <p>
-            You can use the music Apps without an Account. A Local Song stays on
-            your device. You can sign in to keep private Synced Songs in your
-            Account and use them on your other devices. Publishing or writing a
-            Review in the Song Library requires an Account.
+            When you create an Account with an email address and password, or
+            sign in with Google or Discord for the first time, the Platform asks
+            how old you are and asks you to accept the current version of these
+            Terms. It records that you meet the minimum age, which version you
+            accepted and when. It does not keep the age you enter. Until you
+            accept, the Platform does not sign you in to any App. If you start
+            signing up with Google or Discord and do not accept, the Platform
+            removes the unfinished Account after 24 hours.
+        </p>
+        <p>
+            Keep your sign-in details secure and contact support if someone else
+            uses your Account.
         </p>
         <p>
             You can request deletion in Platform account settings. Closing your
@@ -57,25 +93,34 @@
         </p>
     </section>
 
-    <section>
-        <h2>The free Song Library</h2>
+    <section id="music">
+        <h2>The music Apps and the Song Library</h2>
+        <p>
+            This section covers Genshin Music (genshin-music.specy.app), Sky
+            Music (sky-music.specy.app), the music App Service behind them and
+            the Song Library they share. Genshin Music and Sky Music are
+            independent fan-made Apps, unaffiliated with HoYoverse or
+            thatgamecompany. Game names and marks belong to their respective
+            owners.
+        </p>
+
+        <h3>Local and Synced Songs</h3>
+        <p>
+            You can use the music Apps without an Account. A Local Song stays on
+            your device. You can sign in to keep private Synced Songs in your
+            Account and use them on your other devices. Publishing or writing a
+            Review in the Song Library requires an Account.
+        </p>
+
+        <h3>The free Song Library</h3>
         <p>
             The Song Library is free and ad-free. You can browse, listen to and
             download Published Songs without an Account, subject to limits that
-            help protect the library from bulk copying. If Specy later offers
-            paid sync or paid App features, they will have separate terms.
-            Everyone has the same access to the Song Library regardless of
-            payments or donations.
+            help protect the library from bulk copying. Everyone has the same
+            access to the Song Library regardless of payments or donations.
         </p>
-        <p>
-            Genshin Music and Sky Music are independent fan-made Apps,
-            unaffiliated with HoYoverse or thatgamecompany. Game names and marks
-            belong to their respective owners.
-        </p>
-    </section>
 
-    <section id="publishing">
-        <h2>What you agree to when you publish</h2>
+        <h3 id="publishing">What you agree to when you publish</h3>
         <p>
             You can publish playable songs recorded or composed in the Apps. The
             Song Library accepts the Apps' song format and excludes rhythm-game
@@ -108,14 +153,25 @@
         </ul>
     </section>
 
+    <section id="paid">
+        <h2>Later paid features</h2>
+        <p>
+            Specy offers no paid features today. If Specy later offers paid sync
+            or paid App features, they will have separate terms, which you will
+            see before you pay. The Song Library stays free.
+        </p>
+    </section>
+
     <section id="moderation">
         <h2>Content rules and moderation</h2>
         <p>
-            Do not publish content that infringes copyright or trademarks,
-            impersonates anyone, contains hate speech or harassment, shares
-            someone else's private information without permission, or includes
-            scams or phishing links. Do not use another Account to bypass a
-            restriction.
+            These rules apply to everything you make public through the Platform
+            and the music Apps, such as display names, App Profiles, Published
+            Songs and Reviews. Do not publish content that infringes copyright
+            or trademarks, impersonates anyone, contains hate speech or
+            harassment, shares someone else's private information without
+            permission, or includes scams or phishing links. Do not use another
+            Account to bypass a restriction.
         </p>
         <p>
             The music App Service rejects invalid or nearly empty song files,
@@ -129,22 +185,25 @@
         <p>
             Fixed rules reject some public text, such as titles with invisible
             control characters and descriptions with links or embedded images.
-            The Platform and music App Service use Cloudflare Workers AI's Clef
-            models for an automated Text Check of text people may see, including
-            display names, handles and song titles. If your text is refused, you
-            can revise it and try again or request human review under the
-            planned procedure.
+            An automated Text Check, which uses Cloudflare Workers AI's Clef
+            models, checks text people may see. The Platform checks display
+            names. The music App Service checks text such as handles, profile
+            text, song titles and descriptions. If your text is refused, you can
+            revise it and try again or
+            <a href={resolve('/legal/copyright#contest', {})}
+                >ask for human review</a
+            >.
         </p>
         <p>
             Specy reviews reports and may hide or restore songs and profiles or
             restrict Accounts. Specy reviews a report before it decides whether
-            to hide content. Under the draft procedure, you will receive reasons
-            for a restriction, including automated refusals, through an in-App
-            Notice or refusal message where applicable. The Platform will also
-            email affected Account holders about takedowns, hiding decisions and
-            suspensions. Where the law requires it and Specy knows how to
-            contact you, it will provide the reasons by the time the restriction
-            is imposed. You can
+            to hide content. When Specy restricts your content or Account, or
+            the automated check refuses your text, you receive the reasons in an
+            in-App Notice or refusal message where applicable. The Platform also
+            emails affected Account holders about takedowns, hiding decisions
+            and suspensions. Where the law requires it and Specy knows how to
+            contact you, it provides the reasons by the time the restriction is
+            imposed. You can
             <a href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
             >, even if you have no Notice or email.
@@ -159,7 +218,22 @@
         </p>
     </section>
 
-    <section>
+    <section id="changes">
+        <h2>Changes to these Terms</h2>
+        <p>
+            The version and date at the top of this page change when these Terms
+            change. When a new version takes effect, the Platform asks you to
+            accept it before you continue using your Account at the Platform or
+            sign in to an App.
+        </p>
+        <p>
+            If you do not accept the new version, you can still download your
+            data and close your Account from the Platform's account settings.
+            The Platform does not sign you in to the Apps until you accept.
+        </p>
+    </section>
+
+    <section id="law">
         <h2>Applicable law and liability</h2>
         <p>
             Italian law and applicable EU law govern these Terms. You keep any

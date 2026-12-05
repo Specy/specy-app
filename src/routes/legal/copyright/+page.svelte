@@ -26,9 +26,14 @@
             </li>
             <li><a href="#us-copyright">Send a U.S. copyright notice</a></li>
             <li>
-                <a href="#contest"
-                    >Contest a restriction or send a counter-notice</a
-                >
+                <a href="#contest">Contest a restriction</a>
+                <ul>
+                    <li>
+                        <a href="#counter-notice"
+                            >Counter a U.S. copyright removal</a
+                        >
+                    </li>
+                </ul>
             </li>
             <li><a href="#repeat-infringement">Repeat Infringer Policy</a></li>
         </ul>
@@ -172,12 +177,11 @@
             Under the draft process, if Specy restricts access to material or an
             Account because of illegal content or a breach of the Terms, the
             affected person will receive the reasons in an in-App Notice or
-            refusal message where applicable. The Platform will also email
-            affected Account holders about takedowns, hiding decisions and
-            suspensions. Where the law requires it and Specy knows how to
-            contact the affected person, Specy will provide reasons by the time
-            it imposes the restriction. This includes automated Text Check
-            refusals.
+            refusal message where applicable. The Platform also emails affected
+            Account holders about takedowns, hiding decisions and suspensions.
+            Where the law requires it and Specy knows how to contact the
+            affected person, Specy will provide reasons by the time it imposes
+            the restriction. This includes automated Text Check refusals.
         </p>
         <p>
             The statement of reasons will cover the restriction and, where
