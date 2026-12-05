@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { resolve } from '$app/paths';
     import FaGithub from '~icons/fa-brands/github';
     import FaDiscord from '~icons/fa-brands/discord';
     import FaSun from '~icons/fa-solid/sun';
@@ -61,6 +62,13 @@
                 </a>
             </div>
         </div>
+        <nav class="legal-links" aria-label="Legal">
+            <a href={resolve('/legal/terms', {})}>Terms of Service</a>
+            <a href={resolve('/legal/privacy', {})}>Privacy Policy</a>
+            <a href={resolve('/legal/copyright', {})}
+                >Copyright &amp; Legal Takedown</a
+            >
+        </nav>
         <div class="copyright">
             © {new Date().getFullYear()} Specy. All rights reserved.
         </div>
@@ -107,6 +115,12 @@
         font-size: 0.8rem;
         margin-top: 0.3rem;
     }
+    .legal-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
+        margin-top: 0.75rem;
+    }
     .footer {
         margin-top: auto;
         z-index: 2;
@@ -117,9 +131,7 @@
         align-items: center;
     }
     .footer-inner {
-        height: 6rem;
-        padding: 1.5rem;
-        padding-bottom: 0rem;
+        padding: 1.5rem 1.5rem 1rem;
         display: flex;
         z-index: 2;
         flex-direction: column;
@@ -132,7 +144,6 @@
     @media (max-width: 480px) {
         .footer-inner {
             padding: 1rem;
-            height: unset;
         }
         .copyright {
             margin-top: 1.2rem;
