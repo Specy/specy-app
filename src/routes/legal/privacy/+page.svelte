@@ -208,12 +208,11 @@
             >.
         </p>
         <p>
-            Analytics currently starts automatically in both music Apps. The
-            controls for asking for your permission before it starts are
-            pending. The intended legal basis for optional analytics is your
-            consent. You can block or clear Analytics cookies using your browser
-            settings. Clearing all stored App data can also delete Local Songs
-            on that browser.
+            The music App starts Google Analytics only if you allow it. Your
+            choice applies to that app in that browser and lasts six months. You
+            can change it on the app’s Privacy page. When you turn it off, the
+            app stops sending Analytics events and removes the Analytics cookies
+            it set for that app.
         </p>
     </section>
 
@@ -235,14 +234,20 @@
             records in its legitimate interest of fixing problems.
         </p>
         <p>
-            The Collector is built to receive Error Reports and count anonymous
-            Usage Events from the Apps, but the music Apps do not send it
-            anything yet. An Error Report carries a request ID and information
-            about the error and the App version. It carries no Account ID, but
-            the request ID can match it to an Account in the Logs while both
-            records exist. The Collector drops IP addresses and Usage Events
-            carry no Account ID or persistent identifier. The music Apps
-            currently use Google Analytics as described above.
+            When collection is enabled, the music Apps send Usage Events and
+            Error Reports to Specy’s Collector. Usage Events describe app
+            activity and include a random visit ID held in memory. They carry no
+            Account ID. If you turn on Remember this device, the app keeps a
+            random device ID in that browser and sends it with Usage Events so
+            the Collector can count return visits. You can turn it off at any
+            time to delete that ID from the browser. The app removes the ID
+            after 13 months if it is still there.
+        </p>
+        <p>
+            An Error Report can include the request ID, error details and App
+            version. It carries no Account ID. A request ID can match the report
+            to an Account in the Logs while both records exist. The Collector
+            drops IP addresses.
         </p>
     </section>
 
@@ -404,8 +409,8 @@
             </li>
             <li>
                 <strong>Logs and Error Reports.</strong> 7 days.
-                <strong>Anonymous Usage Events in the Collector.</strong>
-                About 3 months.
+                <strong>Usage Events in the Collector.</strong> About 3 months. Daily
+                totals are kept longer and contain no visit or device IDs.
             </li>
             <li>
                 <strong>Listening Limit counts.</strong> About a day when enabled.
