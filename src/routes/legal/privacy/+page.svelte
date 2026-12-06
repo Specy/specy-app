@@ -55,6 +55,11 @@
             and loads no fonts from third parties.
         </p>
         <p>
+            Cloudflare hosts the Hub, as it hosts every Specy service. When you
+            open a page, Cloudflare receives your IP address and browser
+            information to deliver the page and protect the site from abuse.
+        </p>
+        <p>
             Some blog posts embed content from CodePen, a code playground. When
             you open such a post, your browser loads the embedded content from
             CodePen, which receives your IP address and browser information and
@@ -289,10 +294,11 @@
         <h2>Who handles your data and where</h2>
         <p>
             Cloudflare, a U.S. company, handles data on Specy's behalf for
-            hosting and security. This includes Workers that process requests,
-            D1 database and R2 file storage, Turnstile security checks, Durable
-            Objects for Listening Limit counts where enabled, Workers AI for the
-            Text Check, and Email Service for Platform emails.
+            hosting and security, for every service including the Hub. This
+            includes Workers that process requests, D1 database and R2 file
+            storage, Turnstile security checks, Durable Objects for Listening
+            Limit counts where enabled, Workers AI for the Text Check, and Email
+            Service for Platform emails.
         </p>
         <p>
             The Platform's D1 database is configured with an EU jurisdiction.
