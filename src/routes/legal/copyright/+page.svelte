@@ -259,17 +259,18 @@
     <section id="repeat-infringement">
         <h2>Repeat Infringer Policy</h2>
         <p>
-            The proposed threshold is three copyright strikes, pending the
-            operator's approval. A qualifying copyright takedown can result in a
-            strike. You will be told the number of strikes on your Account and
-            how to contest the takedown. A successful challenge reverses the
-            associated strike. The rule for counting strikes when one notice
-            covers several songs is pending.
+            A qualifying copyright takedown can result in a strike. You will be
+            told the number of strikes on your Account and how to contest the
+            takedown. A successful challenge reverses the associated strike. The
+            rule for counting strikes when one notice covers several songs is
+            pending.
         </p>
         <p>
-            Under the draft policy, Specy can close Accounts for repeated
-            copyright infringement and use protected matches of sign-in details
-            to block re-registration for a limited time. The
+            At three active copyright strikes, a person reviews your Account’s
+            takedowns and any challenges you have made. If the review finds
+            repeated infringement, Specy may suspend or close your Account and
+            temporarily block new registrations that match your sign-in details.
+            The
             <a href={resolve('/legal/privacy#legal-notices', {})}
                 >privacy policy</a
             > explains the proposed retention period.

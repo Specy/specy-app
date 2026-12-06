@@ -209,12 +209,12 @@
             >, even if you have no Notice or email.
         </p>
         <p>
-            The proposed <a
-                href={resolve('/legal/copyright#repeat-infringement', {})}
+            The <a href={resolve('/legal/copyright#repeat-infringement', {})}
                 >Repeat Infringer Policy</a
             >
-            provides for closing Accounts for repeated copyright infringement and
-            temporarily blocking them from signing up again.
+            calls for human review at three active copyright strikes. After review,
+            Specy may close an Account for repeated infringement and temporarily block
+            it from signing up again.
         </p>
     </section>
 

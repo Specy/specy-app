@@ -358,11 +358,12 @@
         <p>
             The draft Repeat Infringer Policy uses keyed hashes, protected
             matches made from your email address and any linked sign-in
-            identifiers, to block re-registration after repeat infringement. The
-            proposed basis for matching sign-in details is Specy's legitimate
-            interest in preventing repeat infringement. The proposed maximum for
-            takedown, strike and re-registration block records is three years.
-            Counsel review of that basis and period is pending.
+            identifiers, to block re-registration after a human review finds
+            repeated infringement. The proposed basis for matching sign-in
+            details is Specy's legitimate interest in preventing repeat
+            infringement. The proposed maximum for takedown, strike and
+            re-registration block records is three years. Counsel review of that
+            basis and period is pending.
         </p>
     </section>
 
