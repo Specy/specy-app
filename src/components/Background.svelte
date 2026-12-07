@@ -1,7 +1,6 @@
 <script lang="ts">
     import { currentTheme } from '$stores/themeStore';
-    import { page } from '$app/stores';
-    import { fromStore } from 'svelte/store';
+    import { page } from '$app/state';
 
     interface Props {
         /** Draws the cells in this color instead of the theme's accent, for app pages */
@@ -277,7 +276,6 @@
     }
 
     let container = $state<HTMLDivElement | null>(null);
-    const pageStore = $state(fromStore(page));
     $effect(() => {
         if (!canvas || !ctx || !container) return;
         createCanvas(canvas, ctx, container);
@@ -298,7 +296,9 @@
 
 <div class="column" style={`flex: 1; position: relative;`}>
     <div class="background" bind:this={container}>
-        {#key pageStore.current.url}
+        <!-- New cells for each page, by its path: opening the phone menu (a shallow history step) gives
+             the page a new URL object for the same address, which must keep the cells it has. -->
+        {#key page.url.pathname}
             <canvas
                 class:noFilter={!hasFilter}
                 bind:this={canvas}
