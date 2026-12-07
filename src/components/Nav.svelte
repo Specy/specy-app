@@ -276,6 +276,9 @@
         padding-bottom: 0.5rem;
         background-color: rgba(var(--RGB-background), 0.85);
         backdrop-filter: blur(6px);
+        /* A faint line where the band ends, to set it apart from the page beneath */
+        border-bottom: 1px solid
+            color-mix(in srgb, var(--primary-text) 8%, transparent);
         border-radius: 0 0 calc(1.15rem * var(--radius-scale))
             calc(1.15rem * var(--radius-scale));
         box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.35);
