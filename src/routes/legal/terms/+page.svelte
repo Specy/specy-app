@@ -18,6 +18,13 @@
             </li>
             <li>
                 <a href="#music">The music Apps and the Song Library</a>
+                <ul>
+                    <li>
+                        <a href="#song-library-fair-use"
+                            >Using the Song Library fairly</a
+                        >
+                    </li>
+                </ul>
             </li>
             <li><a href="#paid">Later paid features</a></li>
             <li><a href="#moderation">Content rules and moderation</a></li>
@@ -118,6 +125,20 @@
             download Published Songs without an Account, subject to limits that
             help protect the library from bulk copying. Everyone has the same
             access to the Song Library regardless of payments or donations.
+        </p>
+
+        <h3 id="song-library-fair-use">Using the Song Library fairly.</h3>
+        <p>
+            The Song Library is for listening, practising and remixing in the
+            music Apps. Do not copy the Song Library or a large part of it, for
+            example to fill another song collection, app, website or dataset,
+            including one for training AI. Do not use scripts, bots or scrapers
+            to read the Song Library, other than through the Apps as offered,
+            and do not get around its limits with many Accounts, addresses or
+            proxies. The music Apps' code and the specy-client library are open
+            source; their licences cover the code, not access to the Song
+            Library or its songs. Specy may limit, suspend or close Accounts or
+            block access that breaks this rule.
         </p>
 
         <h3 id="publishing">What you agree to when you publish</h3>
