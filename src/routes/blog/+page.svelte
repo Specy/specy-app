@@ -30,6 +30,12 @@
         font-weight: bold;
     }
 
+    @media (max-width: 650px) {
+        .main-title {
+            margin-bottom: 1rem;
+        }
+    }
+
     .content-wrapper {
         padding: 1rem;
         flex-direction: column;
