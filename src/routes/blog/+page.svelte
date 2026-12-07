@@ -40,7 +40,9 @@
 
     .content {
         display: flex;
-        margin-top: 5rem;
+        /* Room under the bar on a wide screen, none on a phone, where the bar's own margin is enough and
+           more pushed the posts below the fold. */
+        margin-top: clamp(0rem, 10vw - 3rem, 5rem);
         width: 100%;
         flex-direction: column;
         gap: 1rem;

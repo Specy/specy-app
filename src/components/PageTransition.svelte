@@ -8,7 +8,12 @@
     let status = $state('');
     let timeout = setTimeout(() => {}, 0);
 
-    beforeNavigate(() => handleProgress('started'));
+    // A navigation that leaves the site (the Account button, a link to an app) unloads the page, and the
+    // browser shows its own progress. Starting the bar then would freeze it in the copy the browser keeps
+    // for Back, so it would still be running when the visitor returns.
+    beforeNavigate((navigation) => {
+        if (!navigation.willUnload) handleProgress('started');
+    });
     afterNavigate(() => handleProgress('ended'));
 
     /** @param {'started' | 'ended'} s */
@@ -23,6 +28,16 @@
         }
     }
 </script>
+
+<!-- A page brought back from the browser's Back cache never sees afterNavigate: clear any bar left over. -->
+<svelte:window
+    onpageshow={(event) => {
+        if (event.persisted) {
+            clearTimeout(timeout);
+            status = '';
+        }
+    }}
+/>
 
 {#key refresh}
     <div class={`progress ${status}`}></div>
