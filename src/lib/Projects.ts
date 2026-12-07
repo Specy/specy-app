@@ -1,3 +1,5 @@
+import { IS_BETA } from './environment';
+
 /** The schema.org `applicationCategory` values the hub's apps fall under */
 export type AppCategory =
     | 'MultimediaApplication'
@@ -67,6 +69,8 @@ export type ProjectData = {
     description: string;
     image: string;
     url: string;
+    /** The App's Beta build, which the Hub's Beta copy opens in place of `url` */
+    betaUrl?: string;
     github: string;
     id: string;
     color: string;
@@ -91,13 +95,14 @@ export type LibraryData = {
     color: string;
 };
 
-const projects = [
+const projectList = [
     {
         title: 'Sky Music Nightly',
         description:
             'Compose and practice songs for Sky: Children of the Light',
         image: '/images/skyMusicNightly.webp',
         url: 'https://sky-music.specy.app',
+        betaUrl: 'https://beta.sky-music.specy.app',
         github: 'https://github.com/Specy/genshin-music',
         id: 'sky-music',
         color: '#7e4baac8',
@@ -193,6 +198,7 @@ const projects = [
         description: 'Compose and practice songs for Genshin Impact',
         image: '/images/genshinMusicNightly.png',
         url: 'https://genshin-music.specy.app',
+        betaUrl: 'https://beta.genshin-music.specy.app',
         github: 'https://github.com/Specy/genshin-music',
         id: 'genshin-music',
         color: '#7e4baac8',
@@ -873,6 +879,19 @@ const projects = [
         color: '#7e4baac8',
     },
 ] satisfies ProjectData[];
+
+/**
+ * On the Hub's Beta copy, an App with a Beta build of its own opens that build.
+ * `betaUrl` is dropped either way, so production pages don't carry it in their data.
+ */
+function onThisCopy<T extends ProjectData>({
+    betaUrl,
+    ...project
+}: T): Omit<T, 'betaUrl'> {
+    return IS_BETA && betaUrl ? { ...project, url: betaUrl } : project;
+}
+
+const projects = projectList.map(onThisCopy);
 
 const desktopProjects = [
     {
