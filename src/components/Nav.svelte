@@ -1,10 +1,12 @@
 <script lang="ts">
     import MdClose from '~icons/mdi/close';
     import MdMenu from '~icons/mdi/menu';
+    import FaUserCircle from '~icons/fa-regular/user-circle';
     import Logo from './logo.svelte';
     import BeatingHeart from './BeatingHeart.svelte';
     import { page } from '$app/stores';
     import { fromStore } from 'svelte/store';
+    import { PLATFORM_URL } from '$lib/environment';
 
     const _page = fromStore(page);
     let path = $derived(_page.current.url.pathname);
@@ -30,6 +32,15 @@
     </a>
 {/snippet}
 
+<!-- The Platform's root signs people in, or shows their account. The button is the
+     Platform's own sign-in button (its .nav-sign-in), so the two sites look the same. -->
+{#snippet accountButton()}
+    <a href={PLATFORM_URL} class="account-button radius-xl">
+        <span class="account-icon"><FaUserCircle /></span>
+        Account
+    </a>
+{/snippet}
+
 <nav class="nav">
     <div class="desktop-menu">
         <Logo />
@@ -49,6 +60,7 @@
                 style={path === '/about' ? 'color: var(--accent)' : ''}>About</a
             >
             {@render donateLink()}
+            {@render accountButton()}
         </div>
     </div>
 
@@ -56,6 +68,7 @@
         <div class="mobile-row">
             <Logo logoToggled={menuOpen} />
             <div class="top-mobile-menu">
+                {@render accountButton()}
                 <button
                     type="button"
                     class="menu-toggle"
@@ -140,13 +153,13 @@
 
     .top-mobile-menu {
         height: 2rem;
-        width: 2rem;
         display: flex;
         align-items: center;
+        gap: 1rem;
     }
 
     .menu-toggle {
-        width: 100%;
+        width: 2rem;
         display: flex;
         align-items: center;
         padding: 0;
@@ -200,6 +213,35 @@
 
     .links a:hover {
         color: var(--accent);
+    }
+
+    .account-icon {
+        display: inline-flex;
+        flex-shrink: 0;
+        width: 1.2em;
+        height: 1.2em;
+    }
+
+    /* The Platform's sign-in button, as its global.css draws it */
+    .account-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        min-height: 2.5rem;
+        padding: 0.4rem 0.9rem;
+        background-color: rgb(255 255 255 / 8%);
+        color: var(--primary-text);
+        text-decoration: none;
+        transition: background-color 0.2s;
+    }
+    .account-button:hover,
+    .links > .account-button:hover {
+        background-color: color-mix(
+            in srgb,
+            var(--accent) 22%,
+            rgb(255 255 255 / 10%)
+        );
+        color: #ffffff;
     }
 
     .donate-link {

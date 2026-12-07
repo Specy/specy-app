@@ -1,7 +1,16 @@
 import { sveltekit } from '@sveltejs/kit/vite';
 import Icons from 'unplugin-icons/vite';
-import { defineConfig } from 'vite-plus';
+import { defineConfig, loadEnv } from 'vite-plus';
 import { markdownImagePreviews } from './scripts/markdown-images.js';
+
+/**
+ * The Pages branch this build is for, read by src/lib/environment.ts. Cloudflare Pages sets
+ * CF_PAGES_BRANCH in its builds: `main` for production and `beta` for beta.specy.app. Every
+ * other build, local ones included, leaves it empty and counts as production. Read from the
+ * process environment only (`false` skips .env files, so the mode does not matter).
+ */
+const PAGES_BRANCH =
+    loadEnv('production', false, 'CF_PAGES_BRANCH').CF_PAGES_BRANCH ?? '';
 
 /** What `vp fmt` and `vp lint` leave alone: what is generated or installed, and the posts' markdown. */
 const NOT_OURS = [
@@ -16,6 +25,9 @@ const NOT_OURS = [
 ];
 
 export default defineConfig({
+    define: {
+        __CF_PAGES_BRANCH__: JSON.stringify(PAGES_BRANCH),
+    },
     server: {
         port: 3000,
         allowedHosts: [],
