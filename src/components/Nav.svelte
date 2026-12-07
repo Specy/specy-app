@@ -2,22 +2,40 @@
     import FaUserCircle from '~icons/fa-regular/user-circle';
     import Logo from './logo.svelte';
     import BeatingHeart from './BeatingHeart.svelte';
-    import { page } from '$app/stores';
-    import { fromStore } from 'svelte/store';
+    import { page } from '$app/state';
+    import { pushState } from '$app/navigation';
     import { PLATFORM_URL } from '$lib/environment';
+    import { holdLinksWhileOpen, leaveMenuStep } from '$lib/menuHistory';
 
-    const _page = fromStore(page);
-    let path = $derived(_page.current.url.pathname);
-    let menuOpen = $state(false);
+    let path = $derived(page.url.pathname);
+    // The menu is a step in history (lib/menuHistory.ts), so going back closes it
+    let menuOpen = $derived(page.state.menuOpen === true);
     let donateHovered = $state(false);
+    let toggle = $state<HTMLButtonElement | null>(null);
+
+    function openMenu() {
+        pushState('', { menuOpen: true });
+    }
+    function closeMenu() {
+        if (page.state.menuOpen) leaveMenuStep();
+    }
+
+    $effect(() => holdLinksWhileOpen(() => page.state.menuOpen === true));
 </script>
 
-{#snippet donateLink(onclick?: () => void)}
+<svelte:window
+    onkeydown={(event) => {
+        if (event.key !== 'Escape' || !menuOpen) return;
+        closeMenu();
+        toggle?.focus();
+    }}
+/>
+
+{#snippet donateLink()}
     <a
         href="/donate"
         class="donate-link"
         style={path === '/donate' ? 'color: var(--accent)' : ''}
-        {onclick}
         onmouseenter={() => (donateHovered = true)}
         onmouseleave={() => (donateHovered = false)}
         onfocus={() => (donateHovered = true)}
@@ -68,13 +86,12 @@
             <div class="top-mobile-menu">
                 {@render accountButton()}
                 <button
+                    bind:this={toggle}
                     type="button"
                     class="menu-toggle"
                     aria-label={menuOpen ? 'Close menu' : 'Open menu'}
                     aria-expanded={menuOpen}
-                    onclick={() => {
-                        menuOpen = !menuOpen;
-                    }}
+                    onclick={() => (menuOpen ? closeMenu() : openMenu())}
                 >
                     <!-- Three lines that turn into a cross, drawn rather than swapped,
                          so the change can move -->
@@ -85,35 +102,43 @@
             </div>
         </div>
 
+        <!-- A tap anywhere outside the bar and the band lands here and closes the menu,
+             rather than on the page beneath -->
+        {#if menuOpen}
+            <!-- Escape closes it from the keyboard -->
+            <!-- svelte-ignore a11y_click_events_have_key_events -->
+            <div
+                class="menu-scrim"
+                role="presentation"
+                aria-hidden="true"
+                onclick={closeMenu}
+            ></div>
+        {/if}
+
         <!-- The band slides down out of the bar's bottom edge: the clip keeps it hidden
              above that edge, with room below for its shadow -->
         <div class="links-mobile-clip">
             <div class="links-mobile" class:menuOpen>
-                <a
-                    href="/"
-                    onclick={() => (menuOpen = false)}
-                    style={path === '/' ? 'color: var(--accent)' : ''}>Home</a
+                <a href="/" style={path === '/' ? 'color: var(--accent)' : ''}
+                    >Home</a
                 >
                 <a
                     href="/#web-apps"
-                    onclick={() => (menuOpen = false)}
                     style={path === '/#web-apps' ? 'color: var(--accent)' : ''}
                     >Apps</a
                 >
                 <a
                     href="/blog"
-                    onclick={() => (menuOpen = false)}
                     style={path?.startsWith('/blog')
                         ? 'color: var(--accent)'
                         : ''}>Blog</a
                 >
                 <a
                     href="/about"
-                    onclick={() => (menuOpen = false)}
                     style={path === '/about' ? 'color: var(--accent)' : ''}
                     >About</a
                 >
-                {@render donateLink(() => (menuOpen = false))}
+                {@render donateLink()}
             </div>
         </div>
     </div>
@@ -225,6 +250,13 @@
     /* The open menu is one surface: the bar takes on the band's colour while the band
        slides down out of its bottom edge. Only transform and opacity move, so the
        browser never lays the page out again while it plays. */
+    /* Under the bar and the band, over the page */
+    .menu-scrim {
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+    }
+
     .links-mobile-clip {
         position: absolute;
         top: 100%;
