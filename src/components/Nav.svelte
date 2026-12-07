@@ -1,6 +1,4 @@
 <script lang="ts">
-    import MdClose from '~icons/mdi/close';
-    import MdMenu from '~icons/mdi/menu';
     import FaUserCircle from '~icons/fa-regular/user-circle';
     import Logo from './logo.svelte';
     import BeatingHeart from './BeatingHeart.svelte';
@@ -41,7 +39,7 @@
     </a>
 {/snippet}
 
-<nav class="nav">
+<nav class="nav" class:menuOpen>
     <div class="desktop-menu">
         <Logo />
         <div class="links">
@@ -78,39 +76,45 @@
                         menuOpen = !menuOpen;
                     }}
                 >
-                    {#if menuOpen}
-                        <MdClose />
-                    {:else}
-                        <MdMenu />
-                    {/if}
+                    <!-- Three lines that turn into a cross, drawn rather than swapped,
+                         so the change can move -->
+                    <span class="menu-icon" aria-hidden="true"
+                        ><span></span><span></span><span></span></span
+                    >
                 </button>
             </div>
         </div>
 
-        <div class="links-mobile" class:menuOpen>
-            <a
-                href="/"
-                onclick={() => (menuOpen = false)}
-                style={path === '/' ? 'color: var(--accent)' : ''}>Home</a
-            >
-            <a
-                href="/#web-apps"
-                onclick={() => (menuOpen = false)}
-                style={path === '/#web-apps' ? 'color: var(--accent)' : ''}
-                >Apps</a
-            >
-            <a
-                href="/blog"
-                onclick={() => (menuOpen = false)}
-                style={path?.startsWith('/blog') ? 'color: var(--accent)' : ''}
-                >Blog</a
-            >
-            <a
-                href="/about"
-                onclick={() => (menuOpen = false)}
-                style={path === '/about' ? 'color: var(--accent)' : ''}>About</a
-            >
-            {@render donateLink(() => (menuOpen = false))}
+        <!-- The band slides down out of the bar's bottom edge: the clip keeps it hidden
+             above that edge, with room below for its shadow -->
+        <div class="links-mobile-clip">
+            <div class="links-mobile" class:menuOpen>
+                <a
+                    href="/"
+                    onclick={() => (menuOpen = false)}
+                    style={path === '/' ? 'color: var(--accent)' : ''}>Home</a
+                >
+                <a
+                    href="/#web-apps"
+                    onclick={() => (menuOpen = false)}
+                    style={path === '/#web-apps' ? 'color: var(--accent)' : ''}
+                    >Apps</a
+                >
+                <a
+                    href="/blog"
+                    onclick={() => (menuOpen = false)}
+                    style={path?.startsWith('/blog')
+                        ? 'color: var(--accent)'
+                        : ''}>Blog</a
+                >
+                <a
+                    href="/about"
+                    onclick={() => (menuOpen = false)}
+                    style={path === '/about' ? 'color: var(--accent)' : ''}
+                    >About</a
+                >
+                {@render donateLink(() => (menuOpen = false))}
+            </div>
         </div>
     </div>
 </nav>
@@ -138,17 +142,6 @@
         width: 100%;
         display: none;
         flex-direction: column;
-        transition: all 0.2s ease-out;
-    }
-
-    /* Backdrop only while open, so the page shows through an idle navbar */
-    .mobile-menu.menuOpen {
-        background: linear-gradient(
-            180deg,
-            rgba(var(--RGB-background), 1) 0%,
-            rgba(var(--RGB-background), 0.7) 100%
-        );
-        box-shadow: 0 0 1rem 1.5rem rgba(var(--RGB-background), 0.7);
     }
 
     .top-mobile-menu {
@@ -160,14 +153,59 @@
 
     .menu-toggle {
         width: 2rem;
+        height: 2rem;
         display: flex;
         align-items: center;
+        justify-content: center;
         padding: 0;
         border: none;
         background: none;
         color: inherit;
-        font-size: 2rem;
         cursor: pointer;
+    }
+
+    /* The menu icon's three lines, sized as Material's: 24px wide, 16px tall.
+       Opened, the outer two turn into a cross and the middle one fades. */
+    .menu-icon {
+        position: relative;
+        display: block;
+        width: 1.5rem;
+        height: 1rem;
+
+        > span {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 0.1667rem;
+            border-radius: 1px;
+            background-color: currentColor;
+            transition:
+                transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+                opacity 0.2s ease-out;
+        }
+        > span:nth-child(1) {
+            top: 0;
+        }
+        > span:nth-child(2) {
+            top: calc(50% - 0.0833rem);
+        }
+        > span:nth-child(3) {
+            bottom: 0;
+        }
+    }
+    .menuOpen .menu-icon {
+        > span:nth-child(1) {
+            transform: translateY(calc(0.5rem - 0.0833rem)) rotate(45deg)
+                scaleX(1.1);
+        }
+        > span:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0.3);
+        }
+        > span:nth-child(3) {
+            transform: translateY(calc(-0.5rem + 0.0833rem)) rotate(-45deg)
+                scaleX(1.1);
+        }
     }
 
     .links {
@@ -184,20 +222,37 @@
         }
     }
 
-    .links-mobile {
-        width: 100%;
-        flex-direction: column;
+    /* The open menu is one surface: the bar takes on the band's colour while the band
+       slides down out of its bottom edge. Only transform and opacity move, so the
+       browser never lays the page out again while it plays. */
+    .links-mobile-clip {
         position: absolute;
-        top: 4.5rem;
+        top: 100%;
         left: 0;
+        right: 0;
         overflow: hidden;
-        height: 0;
+        /* room for the band's shadow inside the clip */
+        padding-bottom: 2.5rem;
+        pointer-events: none;
+    }
+
+    .links-mobile {
         display: flex;
-        padding: 0;
-        transition: all 0.3s ease-out;
-        backdrop-filter: blur(6px);
+        flex-direction: column;
         justify-content: space-around;
-        background-color: rgba(var(--RGB-background), 0.8);
+        height: 11rem;
+        padding-bottom: 0.5rem;
+        background-color: rgba(var(--RGB-background), 0.85);
+        backdrop-filter: blur(6px);
+        border-radius: 0 0 calc(1.15rem * var(--radius-scale))
+            calc(1.15rem * var(--radius-scale));
+        box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.35);
+        pointer-events: auto;
+        visibility: hidden;
+        transform: translateY(calc(-100% - 2.5rem));
+        transition:
+            transform 0.2s cubic-bezier(0.4, 0, 1, 1),
+            visibility 0s 0.2s;
 
         > a {
             padding: 0.2rem;
@@ -206,9 +261,11 @@
     }
 
     .links-mobile.menuOpen {
-        opacity: 1;
-        border-bottom: solid 2px var(--accent);
-        height: 12rem;
+        visibility: visible;
+        transform: none;
+        transition:
+            transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+            visibility 0s;
     }
 
     .links a:hover {
@@ -274,6 +331,14 @@
         align-items: center;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+        .links-mobile,
+        .links-mobile.menuOpen,
+        .menu-icon > span {
+            transition-property: visibility;
+        }
+    }
+
     @media (max-width: 650px) {
         .mobile-menu {
             display: flex;
@@ -286,6 +351,28 @@
             margin: 0rem;
             margin-bottom: 2rem;
             padding: 1rem;
+        }
+        /* The bar's half of the open menu's surface, the same colour as the band */
+        .nav::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background-color: rgba(var(--RGB-background), 0.85);
+            backdrop-filter: blur(6px);
+            pointer-events: none;
+            opacity: 0;
+            visibility: hidden;
+            transition:
+                opacity 0.2s ease-in 0.05s,
+                visibility 0s 0.25s;
+        }
+        .nav.menuOpen::before {
+            opacity: 1;
+            visibility: visible;
+            transition:
+                opacity 0.2s ease-out,
+                visibility 0s;
         }
         .links {
             display: none;
