@@ -99,18 +99,16 @@
         </p>
         <p>
             When you create an Account, by email and password or by signing in
-            with Google or Discord for the first time, the Platform asks how old
-            you are and asks you to accept the current Terms of Service. It
-            records that you meet the minimum age, without keeping the age you
-            enter, and which version of the Terms you accepted and when. If you
-            start signing up with Google or Discord and do not accept, the
-            Platform removes the unfinished Account after 24 hours. When the
-            Terms change, the Platform asks you to accept the new version. If
-            you do not accept it, you can still download your data and close
-            your Account from the Platform's account settings. The proposed
-            bases are setting up an Account under the contract with you and
-            Specy's legitimate interest in documenting your acceptance. Counsel
-            review is pending.
+            with Google or Discord for the first time, the Platform asks you to
+            accept the current Terms of Service. It records which version you
+            accepted and when. It does not ask your age. If you start signing up
+            with Google or Discord and do not accept, the Platform removes the
+            unfinished Account after 24 hours. When the Terms change, the
+            Platform asks you to accept the new version. If you do not accept
+            it, you can still download your data and close your Account from the
+            Platform's account settings. The proposed bases are setting up an
+            Account under the contract with you and Specy's legitimate interest
+            in documenting your acceptance. Counsel review is pending.
         </p>
         <p>
             When you choose or change your display name, the Platform sends it

@@ -66,12 +66,12 @@
         <p>
             When you create an Account with an email address and password, or
             sign in with Google or Discord for the first time, the Platform asks
-            how old you are and asks you to accept the current version of these
-            Terms. It records that you meet the minimum age, which version you
-            accepted and when. It does not keep the age you enter. Until you
-            accept, the Platform does not sign you in to any App. If you start
-            signing up with Google or Discord and do not accept, the Platform
-            removes the unfinished Account after 24 hours.
+            you to accept the current version of these Terms. By accepting them,
+            you confirm that you meet the minimum age. The Platform records
+            which version you accepted and when. Until you accept, the Platform
+            does not sign you in to any App. If you start signing up with Google
+            or Discord and do not accept, the Platform removes the unfinished
+            Account after 24 hours.
         </p>
         <p>
             Keep your sign-in details secure and contact support if someone else
