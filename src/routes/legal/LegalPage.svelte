@@ -15,7 +15,7 @@
     <header>
         <h1>{title}</h1>
         <p class="version">
-            Version 2026-12 · <time datetime="2026-12-05">5 December 2026</time>
+            Version 2026-12 · <time datetime="2026-12-08">8 December 2026</time>
         </p>
         <div class="draft">
             <p>

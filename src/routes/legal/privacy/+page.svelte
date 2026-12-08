@@ -180,8 +180,18 @@
             song files you open. The short-lived counting records hold song IDs
             and times under a different protected identifier each day. They hold
             no raw network address or Account ID. The service can flag signed-in
-            Accounts that make unusually many requests. Specy's legitimate
+            Accounts that make unusually many requests and can lower their limit
+            to 50 songs a day until Specy reviews the Account. A new Account can
+            open up to 50 songs a day in its first week. Specy's legitimate
             interest is protecting the library from bulk copying and misuse.
+        </p>
+        <p>
+            When a network address or IPv6 block reaches the daily limit of song
+            files, the music App Service records that day under an identifier
+            made from the address with a secret key, so we can see when the same
+            address or block reaches the limit day after day. The record holds
+            no address, Account or song. The service deletes it after 14 days
+            and keeps daily totals with no identifier for 90 days.
         </p>
         <p>
             When you are signed in, the Account page in each music App has a
@@ -289,6 +299,15 @@
                 processes browser and network signals and issues a short-lived verification
                 token. In the music Apps, the check uses a managed widget, which asks
                 for a click when needed.
+            </li>
+            <li>
+                <strong>Reader Pass puzzle.</strong> Turnstile often cannot load in
+                mainland China. When Cloudflare identifies a request as coming from
+                there, the music Apps may offer a small puzzle as another way to get
+                a Reader Pass. Your device takes a few seconds to solve it and sends
+                the answer only to the music App Service. The service reads the country
+                Cloudflare gives it only to decide whether to offer the puzzle. It
+                never stores or logs the country.
             </li>
         </ul>
     </section>
@@ -414,6 +433,11 @@
             <li>
                 <strong>Listening Limit counts.</strong> About a day when enabled.
                 Counts are deleted one hour after the UTC day ends.
+            </li>
+            <li>
+                <strong>Crawl records.</strong> 14 days for records with an address
+                or IPv6 block identifier. Daily totals with no identifier are kept
+                for 90 days.
             </li>
             <li>
                 <strong
