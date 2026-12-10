@@ -5,6 +5,7 @@ import {
     type AppPageProject,
 } from './Projects';
 import { SITE_URL, toAbsoluteUrl, resolveShareImage } from './seo';
+import { resolveImagePreviewUrl } from './imagePreviews.js';
 import type { PostMetadata } from './post';
 
 export const PERSON_ID = `${SITE_URL}/#person`;
@@ -83,7 +84,10 @@ export function appPageLd(project: AppPageProject) {
                 featureList: details.features.map((feature) => feature.title),
                 screenshot: details.screenshots.map((screenshot) => ({
                     '@type': 'ImageObject',
-                    url: resolveShareImage(screenshot.src).url,
+                    url: toAbsoluteUrl(
+                        resolveImagePreviewUrl(screenshot.src) ??
+                            screenshot.src,
+                    ),
                     caption: screenshot.caption ?? screenshot.alt,
                 })),
             },

@@ -10,6 +10,7 @@
 <Seo
     title="Specy's Blog"
     description="Articles by Specy on web development, TypeScript and Rust, CSS tricks, assembly and compilers, optimization modeling, AI and RAG, and photography."
+    image="/images/share/blog.jpg"
 />
 
 <div class="content-wrapper">

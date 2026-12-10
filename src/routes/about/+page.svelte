@@ -35,6 +35,7 @@
 <Seo
     title="About Specy - Enrico Menichelli"
     description="Enrico Menichelli, known online as Specy. I build web apps for music and computer science, including ASM Editor, ROOC and Tokeko."
+    image="/images/share/about.jpg"
     jsonLd={aboutPageLd()}
 />
 

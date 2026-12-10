@@ -14,6 +14,7 @@
 <Seo
     title="Donate - Support Specy's apps"
     description="Support Specy's free web apps with a donation on Ko-fi, PayPal or GitHub Sponsors. Donations fund the development of the apps."
+    image="/images/share/donate.jpg"
 />
 
 <div class="donate-page">

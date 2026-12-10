@@ -106,29 +106,58 @@ function isSourceImage(file, sourceDirectory) {
 }
 
 /**
+ * What every source image is turned into, each next to the other with its own
+ * extension appended: the WebP preview the pages show, and the JPEG that link
+ * previews use, since some sites that read og:image don't show WebP. The JPEG is
+ * 1200px wide, the size those sites ask for, and JPEG has no transparency, so
+ * it is laid on the page background.
+ *
+ * @type {{ extension: string, encode: (image: import('sharp').Sharp) => import('sharp').Sharp }[]}
+ */
+const VARIANTS = [
+    {
+        extension: '.webp',
+        encode: (image) =>
+            image
+                .resize({ width: 1280, withoutEnlargement: true })
+                .webp({ quality: 72, effort: 4, smartSubsample: true }),
+    },
+    {
+        extension: '.jpg',
+        encode: (image) =>
+            image
+                .resize({ width: 1200, withoutEnlargement: true })
+                .flatten({ background: '#171A21' })
+                .jpeg({ quality: 82, mozjpeg: true }),
+    },
+];
+
+/**
  * @param {string} source
  * @param {string} sourceDirectory
  * @param {string} outputDirectory
  */
 async function generatePreview(source, sourceDirectory, outputDirectory) {
     const relativePath = path.relative(sourceDirectory, source);
-    const output = path.join(outputDirectory, `${relativePath}.webp`);
+    const sourceStats = await stat(source);
 
-    try {
-        const [sourceStats, outputStats] = await Promise.all([
-            stat(source),
-            stat(output),
-        ]);
-        if (outputStats.mtimeMs >= sourceStats.mtimeMs) return false;
-    } catch {
-        // A missing preview is the normal first-run case.
-    }
+    const generated = await Promise.all(
+        VARIANTS.map(async ({ extension, encode }) => {
+            const output = path.join(
+                outputDirectory,
+                `${relativePath}${extension}`,
+            );
+            try {
+                const outputStats = await stat(output);
+                if (outputStats.mtimeMs >= sourceStats.mtimeMs) return false;
+            } catch {
+                // A missing preview is the normal first-run case.
+            }
 
-    await mkdir(path.dirname(output), { recursive: true });
-    await sharp(source)
-        .rotate()
-        .resize({ width: 1280, withoutEnlargement: true })
-        .webp({ quality: 72, effort: 4, smartSubsample: true })
-        .toFile(output);
-    return true;
+            await mkdir(path.dirname(output), { recursive: true });
+            await encode(sharp(source).rotate()).toFile(output);
+            return true;
+        }),
+    );
+    return generated.some(Boolean);
 }

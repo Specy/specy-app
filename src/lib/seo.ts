@@ -1,9 +1,14 @@
-import { resolveImagePreviewUrl } from './imagePreviews.js';
+import { resolveShareImageUrl } from './imagePreviews.js';
 
 export const SITE_URL = 'https://specy.app';
 
-/** Link preview image for pages that don't bring one of their own */
-export const DEFAULT_SHARE_IMAGE = '/images/description.webp';
+/**
+ * Link preview image for pages that don't bring one of their own: a screenshot
+ * of the home page. Pages with their own screenshot keep it next to this one in
+ * /images/share, taken at 1200x630 or 1280x672 at 2x so every link preview comes
+ * out 1200x630 (1.91:1, the shape link previews crop to).
+ */
+export const DEFAULT_SHARE_IMAGE = '/images/share/home.jpg';
 
 /** Crawlers ignore relative image URLs, so everything shared has to be absolute */
 export function toAbsoluteUrl(url: string) {
@@ -13,13 +18,18 @@ export function toAbsoluteUrl(url: string) {
 
 /**
  * The single image a page shares: its own when it has one, the site default
- * otherwise. Page images go through their generated preview so crawlers fetch
- * ~70KB instead of the multi megabyte original.
+ * otherwise. Both go through the JPEG generated for link previews, so crawlers
+ * fetch under 100KB instead of the multi megabyte original, in a format every site
+ * that reads og:image shows.
  */
 export function resolveShareImage(image?: string | null) {
-    const preview = resolveImagePreviewUrl(image);
+    const own = resolveShareImageUrl(image);
     return {
-        url: toAbsoluteUrl(preview ?? DEFAULT_SHARE_IMAGE),
-        isOwnImage: preview !== null,
+        url: toAbsoluteUrl(
+            own ??
+                resolveShareImageUrl(DEFAULT_SHARE_IMAGE) ??
+                DEFAULT_SHARE_IMAGE,
+        ),
+        isOwnImage: own !== null,
     };
 }
