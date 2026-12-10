@@ -162,14 +162,14 @@ const projectList = [
             screenshots: [
                 {
                     src: '/images/apps/sky-music/01-practice.webp',
-                    alt: "Practice mode playing Through the Fire and Flames, with three keys of the current chord highlighted in red, the next key outlined, and the song's sheet above.",
+                    alt: "Practice mode with the three keys of the current chord filled in gold and blue, one color for each layer of the song, the next key outlined, and the song's sheet above.",
                     width: 1440,
                     height: 900,
                     caption: 'Practice with highlighted notes',
                 },
                 {
                     src: '/images/apps/sky-music/02-composer.webp',
-                    alt: "The PRO composer with Nature's Crescendo from Stardew Valley open, the Grand Piano track selected and its notes shown in a piano roll alongside the other tracks' notes.",
+                    alt: "The PRO composer with Nature's Crescendo from Stardew Valley open, the Melody 5 track selected and its notes shown in gold in a piano roll alongside the other tracks' notes in blue.",
                     width: 1440,
                     height: 900,
                     caption: 'PRO composer',
@@ -257,14 +257,14 @@ const projectList = [
             screenshots: [
                 {
                     src: '/images/apps/genshin-music/01-practice.webp',
-                    alt: "Practice mode playing Through the Fire and Flames on the lyre, with three red keys and one blue key to press now, teal rings on the next keys, and the song's note sheet above.",
+                    alt: "Practice mode on the lyre, with the three keys of the current chord filled in gold and blue, one color for each layer of the song, dark rings on the next keys, and the song's note sheet above.",
                     width: 1440,
                     height: 900,
                     caption: 'Practice with highlighted notes',
                 },
                 {
                     src: '/images/apps/genshin-music/02-composer.webp',
-                    alt: "The PRO composer with Nature's Crescendo from Stardew Valley, imported from a Sky sheet, with a piano track's notes highlighted among the song's other tracks.",
+                    alt: "The PRO composer with Nature's Crescendo from Stardew Valley, the Melody 5 track's notes shown in gold among the song's other tracks' notes in blue.",
                     width: 1440,
                     height: 900,
                     caption: 'PRO composer',
