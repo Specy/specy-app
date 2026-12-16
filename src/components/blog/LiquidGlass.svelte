@@ -37,6 +37,7 @@
                     `
                 padding: 0.8rem 3rem;
                 overflow: hidden;
+                corner-shape: var(--corner-shape-round, round);
                 font-size: 1.15rem;
                 color: white;
                 1px 1px 2px black;
@@ -61,6 +62,7 @@
                     `
                 width: 3rem;
                 height: 3rem;
+                corner-shape: var(--corner-shape-round, round);
                 display: flex;
                 align-items: center;
                 justify-content: center;
