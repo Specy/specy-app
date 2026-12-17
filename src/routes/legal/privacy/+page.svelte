@@ -183,11 +183,13 @@
             </li>
         </ul>
         <p>
-            Security and legal records can survive account deletion. We may keep
-            limited records to meet legal duties or handle claims. We keep
-            records of takedowns and registration blocks for up to three years.
-            We have yet to set maximum periods for security logs, email and
-            attachments.
+            Security and legal records can survive account deletion. We keep
+            routine security and account logs for up to 12 months, and
+            moderation, takedown and registration-block records for up to three
+            years. We keep support and privacy emails and attachments for as
+            long as needed to handle your request (typically up to two years),
+            and legal or copyright correspondence for up to three years, or
+            longer where required for an active dispute or legal duty.
         </p>
     </section>
 

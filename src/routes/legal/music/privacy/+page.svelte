@@ -257,8 +257,13 @@
                 summaries omit personal, visit, device and request IDs.
             </li>
             <li>
-                We have yet to set maximum periods for feedback messages, files
-                and attached errors.
+                <strong>Feedback messages, files and attached errors</strong>
+                are kept for up to 12 months after a ticket is resolved or closed,
+                and for up to 24 months from the last update if left open.
+            </li>
+            <li>
+                <strong>Closed content reports</strong> are kept for up to 12 months
+                after closing.
             </li>
         </ul>
         <p>
@@ -267,9 +272,9 @@
             them. When we process account deletion, we end links and remove your
             music profile, account songs, published songs, reviews and other
             music account records. Copies on other people’s devices remain. We
-            can retain reports after removing account links and keep your
-            deleted account ID to block reuse. Maximum periods for these reports
-            and IDs remain open. See <a
+            can retain closed reports without account links for up to 12 months
+            and keep a stripped deleted account ID for up to 90 days to block
+            stale sign-ins. See <a
                 href={resolve('/legal/privacy#retention', {})}
                 >account and legal records</a
             >.
