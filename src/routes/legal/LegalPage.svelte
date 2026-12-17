@@ -2,9 +2,10 @@
     import type { Snippet } from 'svelte';
     import Seo from '$cmp/Seo.svelte';
 
-    let { title, description, children } = $props<{
+    let { title, description, version, children } = $props<{
         title: string;
         description: string;
+        version: string;
         children: Snippet;
     }>();
 </script>
@@ -15,16 +16,12 @@
     <header>
         <h1>{title}</h1>
         <p class="version">
-            Version 2026-12 · <time datetime="2026-12-08">8 December 2026</time>
+            Version <time datetime={version}>{version}</time>
         </p>
         <div class="draft">
-            <p>
-                <strong>Draft, pending legal review.</strong> [[COUNSEL_REVIEW_PENDING]]
-            </p>
-            <p>
-                The Italian translation and the contact mailboxes listed here
-                are pending.
-            </p>
+            <strong>Draft pending legal review.</strong> Specy operates these services
+            from Italy. The operator’s legal identity and contact details still need
+            verification.
         </div>
     </header>
 
@@ -68,6 +65,7 @@
         font-size: 0.95rem;
     }
 
+    .legal-page > header + :global(p),
     .legal-page :global(nav),
     .legal-page :global(section) {
         margin-top: 2rem;
