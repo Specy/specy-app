@@ -9,20 +9,13 @@
     description="Report copyright infringement or other illegal content to Specy without an account. Learn how to challenge a decision and how copyright strikes work."
 >
     <section id="contact">
-        <h2>Where to send a report</h2>
+        <h2>How to send a report</h2>
         <p>
-            Email <a href="mailto:legal@specy.app">legal@specy.app</a> in English
-            or Italian. Anyone can report a shared song link, a Song Library entry,
-            a public profile or other content on Specy, Genshin Music or Sky Music.
-            You do not need an account.
-        </p>
-        <p>
-            This address is Specy’s proposed single point of contact under
-            Articles 11 and 12 of the <a
-                href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
-                >EU Digital Services Act (DSA)</a
-            > for users, EU Member State authorities, the European Commission and
-            the European Board for Digital Services.
+            To report a shared song link, a Song Library entry, a public profile
+            or other content on Specy, Genshin Music or Sky Music, email <a
+                href="mailto:legal@specy.app">legal@specy.app</a
+            > in English or Italian. Anyone can send a report and you do not need
+            an account.
         </p>
     </section>
 
@@ -35,16 +28,21 @@
                 <a href="#repeat-infringement">How we count copyright strikes</a
                 >
             </li>
+            <li><a href="#dsa-contact">Proposed EU DSA contact</a></li>
         </ul>
     </nav>
 
     <section id="illegal-content">
         <h2>What to include in a report</h2>
         <p>
-            To <a
+            If you are <a
                 href="mailto:legal@specy.app?subject=Illegal%20content%20report"
-                >report illegal content by email</a
-            > under Article 16 of the DSA, include these four things.
+                >reporting illegal content by email</a
+            >
+            under Article 16 of the
+            <a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
+                >EU Digital Services Act (DSA)</a
+            >, include these four details.
         </p>
         <ol>
             <li>
@@ -172,6 +170,19 @@
             a separate human review that finds repeated or serious violations.
             If we find repeated infringement, we may temporarily block new
             registrations using matching sign-in details.
+        </p>
+    </section>
+
+    <section id="dsa-contact">
+        <h2>Proposed EU Digital Services Act contact</h2>
+        <p>
+            <a href="mailto:legal@specy.app">legal@specy.app</a> is Specy’s
+            proposed single point of contact under Articles 11 and 12 of the
+            <a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
+                >EU Digital Services Act (DSA)</a
+            >. It is proposed as the contact for users, EU Member State
+            authorities, the European Commission and the European Board for
+            Digital Services.
         </p>
     </section>
 </LegalPage>

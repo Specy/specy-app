@@ -33,8 +33,8 @@
             You must be at least 16 to create an account. You confirm this by
             accepting these Terms when you sign up with email or first sign in
             with Google or Discord. We record the version you accept and when.
-            If you leave a Google or Discord sign-up unfinished, we delete the
-            account after 24 hours.
+            If you leave a sign-up unfinished without accepting these Terms, we
+            delete it automatically.
         </p>
         <p>
             Keep your sign-in details secure. Contact support if someone else
@@ -73,8 +73,8 @@
             account.
         </p>
         <p>
-            Cloudflare’s AI checks display names before apps show them. You can
-            edit a refused name or <a
+            We may use automated checks on display names before apps show them.
+            You can edit a refused name or <a
                 href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
             >. We may restrict content that breaks these rules. See
@@ -106,8 +106,8 @@
         </p>
         <p>
             Closing your account signs you out of the apps and hides published
-            songs. You have 14 days to sign in at the account site and cancel
-            deletion. After 14 days we delete your account. See <a
+            songs. You have a grace period (currently 14 days) to sign in at the
+            account site and cancel deletion before we delete your account. See <a
                 href={resolve('/legal/privacy#retention', {})}
                 >what we keep after deletion</a
             >.

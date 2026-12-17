@@ -104,19 +104,17 @@
     <section id="moderation">
         <h2>What we check and when we intervene</h2>
         <p>
-            Publish playable songs recorded or composed in the apps. We exclude
-            audio files, rhythm-game charts, invalid or nearly empty files,
-            songs for the wrong game and exact duplicates, even if renamed or
-            played with different instruments. Do not repost the same notes as a
-            song we hid from your account. Daily publishing limits apply. If you
-            link a remix to its original, the original must be public when you
-            publish the remix.
+            Publish only playable songs made for the right game. We may refuse
+            or remove unsupported formats, broken or empty files, duplicates and
+            reposts of songs we previously removed from your account. Publishing
+            limits may apply. If you link a remix to an original song, the
+            original must be public when you publish.
         </p>
         <p>
-            We reject hidden characters in titles and links or embedded images
-            in descriptions. Cloudflare’s AI checks public text, including
-            handles, profiles and song details. You can edit refused text and
-            try again.
+            We may restrict formatting, links or embedded media in titles and
+            descriptions. We may also use automated checks on public text,
+            including handles, profiles and song details. You can edit refused
+            text and try again.
         </p>
         <p>
             We review reports under the <a

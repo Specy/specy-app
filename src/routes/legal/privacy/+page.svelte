@@ -105,10 +105,10 @@
             and fixing errors.
         </p>
         <p>
-            Cloudflare’s AI checks display names before apps show them. If
-            unavailable, we check later. We keep refused or nearly refused names
-            and results to review mistakes and include them in your account
-            download. You can <a href={resolve('/legal/copyright#contest', {})}
+            Cloudflare’s automated checks review display names for abusive
+            content. We keep refused or nearly refused names and results to
+            review mistakes and include them in your account download. You can <a
+                href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
             >. Our legal basis is our legitimate interest in preventing abusive
             public content.
@@ -146,12 +146,12 @@
             reporter in our explanation only when strictly necessary.
         </p>
         <p>
-            After human review finds repeated infringement, we may use scrambled
-            codes derived from email addresses and linked Google or Discord
-            sign-ins to temporarily block matching registrations. We have a
-            legitimate interest in preventing repeat infringement. Copyright
-            strikes last up to three years from the notice. A successful
-            challenge reverses the strike.
+            After human review finds repeated infringement, we may use limited,
+            non-reversible identifiers derived from your sign-in details to
+            temporarily block matching registrations. We have a legitimate
+            interest in preventing repeat infringement. Copyright strikes last
+            up to three years from the notice. A successful challenge reverses
+            the strike.
         </p>
     </section>
 
@@ -159,25 +159,27 @@
         <h2>How long we keep your data</h2>
         <p>
             We keep account details while your account is open. Requesting
-            deletion closes it immediately and hides your published songs. Sign
-            in at the account site within 14 days to cancel. After 14 days we
-            delete your account. See <a
+            deletion closes it immediately and hides your published songs. You
+            have a grace period (currently 14 days) to sign in at the account
+            site and cancel deletion before we delete your account. See <a
                 href={resolve('/legal/music/privacy#retention', {})}
                 >what happens to your music data</a
             >.
         </p>
         <ul>
             <li>
-                We delete unfinished Google and Discord sign-ups after 24 hours
-                if you leave without accepting the Terms.
+                We delete unfinished Google and Discord sign-ups automatically
+                (usually within 24 hours) if you leave without accepting the
+                Terms.
             </li>
             <li>
-                Account site sign-ins expire after 30 days of inactivity. We
-                clear expired sign-ins.
+                Account site sign-ins expire after a period of inactivity (up to
+                30 days). We clear expired sign-ins.
             </li>
             <li>
                 We keep copies of refused or nearly refused names and results
-                for up to 30 days and server logs for 7 days.
+                for up to 30 days and server logs briefly (typically up to 7
+                days).
             </li>
         </ul>
         <p>
