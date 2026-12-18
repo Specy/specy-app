@@ -256,7 +256,9 @@
             songs, reviews, profile details, downloads and moderation records.
         </p>
         <p>
-            If you cannot sign in or decline revised Terms, <a
+            If we ask you to accept updated Music Terms, you can choose
+            <strong>Download my music data</strong> on that page without
+            accepting them. If you can’t access either download, <a
                 href={resolve('/legal/privacy#rights', {})}
                 >send a privacy request</a
             >. The account site’s download is separate.
