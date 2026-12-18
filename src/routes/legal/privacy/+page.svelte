@@ -5,9 +5,9 @@
 </script>
 
 <LegalPage
-    version="2026-12-17"
+    version="2026-12-18"
     title="Privacy &amp; Cookie Policy"
-    description="How Specy handles your data on specy.app and the account site, what we keep after deletion and how to exercise your privacy rights."
+    description="How we handle your data on specy.app and the account site, what we keep after deletion and how to exercise your privacy rights."
 >
     <section id="controller">
         <h2>Who is responsible for your data?</h2>
@@ -17,11 +17,10 @@
             about privacy or <a href="#rights">request a copy of your data</a>.
         </p>
         <p id="music">
-            For Genshin Music and Sky Music, see the <a
-                href={resolve('/legal/music/privacy', {})}
+            Apps that store additional data have their own privacy policies (for
+            example, the <a href={resolve('/legal/music/privacy', {})}
                 >Music Privacy Policy</a
-            >. It covers songs, links, Library activity, diagnostics and
-            feedback.
+            > for our music apps).
         </p>
     </section>
 
@@ -29,7 +28,7 @@
         <ul>
             <li><a href="#legal-reasons">Why we use your data</a></li>
             <li><a href="#hub">This site and its cookies</a></li>
-            <li><a href="#platform">Your Specy account</a></li>
+            <li><a href="#platform">Your account</a></li>
             <li>
                 <a href="#providers">Service providers and storage locations</a>
             </li>
@@ -42,76 +41,77 @@
     <section id="legal-reasons">
         <h2>Why we use your data</h2>
         <p>
-            Our legal bases under the EU General Data Protection Regulation
-            (GDPR) are providing contracted services, meeting legal obligations,
-            consent and legitimate interests. We can rely on a legitimate
-            interest only if your rights and interests do not outweigh it.
+            Under the EU General Data Protection Regulation (GDPR), we use your
+            data to provide contracted services (such as your account and
+            connected apps), meet legal obligations (such as handling legal
+            notices), with your consent where asked, and for our legitimate
+            interests in running, improving and securing our services,
+            understanding how our apps are used, preventing abuse and repeat
+            infringement, answering messages, fixing errors, documenting
+            accepted Terms and defending legal claims (where your rights do not
+            outweigh those interests).
         </p>
     </section>
 
     <section id="hub">
         <h2>This site and its cookies</h2>
         <p id="browser">
-            You need no account here. This site stores your theme locally,
-            serves its own fonts and sets no cookies of its own. Cloudflare
+            You can browse this site without an account. It may store basic
+            preferences (such as your theme) in your browser. Cloudflare
             receives your IP address and browser details to deliver pages and
-            prevent abuse. We have a legitimate interest in running and
-            protecting the site.
+            protect the site.
         </p>
         <p>
-            Some blog posts load demos from CodePen or our other sites. When you
-            open one, the site hosting the demo receives your IP address and
-            browser details. CodePen may set cookies under its <a
+            Some pages load embedded content from third-party sites (such as
+            CodePen) or our other sites. When you open one, the hosting site
+            receives your IP address and browser details. Third-party embeds may
+            set cookies under their own privacy policies (for example, <a
                 href="https://blog.codepen.io/legal/privacy-policy/"
-                >privacy policy</a
-            >. Following a donation link takes you to Ko-fi, PayPal or GitHub
-            Sponsors, which have their own privacy policies.
+                >CodePen’s privacy policy</a
+            >). Following a donation link takes you to a third-party service
+            (such as Ko-fi, PayPal or GitHub Sponsors), which has its own
+            privacy policy.
         </p>
         <p>
-            We use your email address, message and attachments to meet legal
-            obligations or pursue our legitimate interest in answering questions
-            and fixing problems.
+            If you email us, we use your email address, message and attachments
+            to answer your request, fix problems or meet legal obligations.
         </p>
     </section>
 
     <section id="platform">
-        <h2>Your Specy account</h2>
+        <h2>Your account</h2>
         <p>
-            To provide your account under our contract, we keep your account ID,
-            verified email, a protected version of any password you set, linked
-            Google or Discord sign-in details, profile, language and connected
-            apps. We need the details for your chosen sign-in method. Google and
-            Discord decide how they use data for their own sign-in services.
+            To provide your account, we keep data connected to your account,
+            such as your account ID, verified email, a securely hashed version
+            of any password you set (never stored in plain text), details from
+            third-party sign-in providers you link (such as Google or Discord),
+            profile details, preferences and connected apps. We need the details
+            for your chosen sign-in method. Third-party sign-in providers decide
+            how they use data for their own sign-in services.
         </p>
         <p>
-            We email verification codes and security messages. When you sign in
-            to an app, it receives your account ID and profile. Your email stays
-            with the account site. Cookies keep you signed in and remember your
-            language. The account site uses no analytics. See the <a
-                href={`${PLATFORM_URL}/privacy`}>account site privacy notice</a
+            We use your email address to send verification codes, security
+            alerts and important notices about your account or our services, and
+            to reply if you contact us. When you sign in to an app, it receives
+            your account ID and profile details. Cookies keep you signed in and
+            remember your language. See the <a href={`${PLATFORM_URL}/privacy`}
+                >account site privacy notice</a
             >.
         </p>
-        <p>
-            We have a legitimate interest in documenting your agreement, so we
-            record the version of each set of Terms you accept and when. We
-            neither ask for nor record your age.
-        </p>
+        <p>We record the version of each set of Terms you accept and when.</p>
         <p id="diagnostics">
             We record session IP addresses and browser details and log security
-            events and account changes. Cloudflare Turnstile may check your
-            browser and connection to let you continue after a sign-in or
-            verification code limit. Server logs of requests and failures can
-            include account IDs. We rely on our legitimate interests in security
-            and fixing errors.
+            events and account changes. Automated checks (such as Cloudflare
+            Turnstile) may verify your browser and connection to prevent abuse.
+            Server logs of requests and failures can include account IDs.
         </p>
         <p>
-            Cloudflare’s automated checks review display names for abusive
-            content. We keep refused or nearly refused names and results to
-            review mistakes and include them in your account download. You can <a
+            Automated checks (currently using Cloudflare) may review display
+            names for abusive content. We keep refused or nearly refused names
+            and results to review mistakes. You can <a
                 href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
-            >. Our legal basis is our legitimate interest in preventing abusive
-            public content.
+            >.
         </p>
     </section>
 
@@ -120,18 +120,19 @@
         <p>
             Cloudflare, a US company, hosts our sites, apps, databases and
             files. It sends account emails, runs security and text checks and
-            handles song limits. The account database is configured for EU
+            helps prevent abuse. The account database is configured for EU
             storage. Cloudflare can process requests and security checks outside
-            the EU. See <a href={resolve('/legal/music/privacy#providers', {})}
-                >where Music data goes</a
-            >.
+            the EU. App-specific privacy policies (such as the <a
+                href={resolve('/legal/music/privacy#providers', {})}
+                >Music Privacy Policy</a
+            >) explain where app data is stored.
         </p>
         <p>
-            <a href="https://www.cloudflare.com/cloudflare-customer-dpa/"
-                >Cloudflare’s published data processing agreement</a
-            > describes the EU–US Data Privacy Framework and standard contractual
-            clauses for transfers where applicable. We have yet to confirm which contract
-            terms and transfer safeguards apply to our services.
+            Cloudflare processes data under its <a
+                href="https://www.cloudflare.com/cloudflare-customer-dpa/"
+                >Customer Data Processing Addendum</a
+            >, which covers transfers outside the EU through the EU–US Data
+            Privacy Framework and standard contractual clauses.
         </p>
     </section>
 
@@ -141,17 +142,15 @@
             We use contact details, statements, evidence, links and account
             information to investigate <a href={resolve('/legal/copyright', {})}
                 >reports and challenges</a
-            >. We meet legal obligations to act or respond and have a legitimate
-            interest in resolving disputes and defending claims. We name a
-            reporter in our explanation only when strictly necessary.
+            >, resolve disputes, defend claims and meet legal obligations. We
+            name a reporter in our explanation only when strictly necessary.
         </p>
         <p>
             After human review finds repeated infringement, we may use limited,
             non-reversible identifiers derived from your sign-in details to
-            temporarily block matching registrations. We have a legitimate
-            interest in preventing repeat infringement. Copyright strikes last
-            up to three years from the notice. A successful challenge reverses
-            the strike.
+            temporarily block matching registrations. Copyright strikes last up
+            to three years from the notice. A successful challenge reverses the
+            strike.
         </p>
     </section>
 
@@ -159,22 +158,22 @@
         <h2>How long we keep your data</h2>
         <p>
             We keep account details while your account is open. Requesting
-            deletion closes it immediately and hides your published songs. You
+            deletion closes it immediately and hides content you published. You
             have a grace period (currently 14 days) to sign in at the account
-            site and cancel deletion before we delete your account. See <a
+            site and cancel deletion before we delete your account. See the
+            relevant app privacy policy (such as the <a
                 href={resolve('/legal/music/privacy#retention', {})}
-                >what happens to your music data</a
-            >.
+                >Music Privacy Policy</a
+            >) for what happens to app-specific data.
         </p>
         <ul>
             <li>
-                We delete unfinished Google and Discord sign-ups automatically
-                (usually within 24 hours) if you leave without accepting the
-                Terms.
+                We delete unfinished sign-ups automatically (usually within 24
+                hours) if you leave without accepting the Terms.
             </li>
             <li>
-                Account site sign-ins expire after a period of inactivity (up to
-                30 days). We clear expired sign-ins.
+                Account sessions expire after a period of inactivity (up to 30
+                days) and are cleared automatically.
             </li>
             <li>
                 We keep copies of refused or nearly refused names and results
@@ -205,19 +204,18 @@
         <p>
             In <a href={`${PLATFORM_URL}/settings`}>account settings</a>
             you can download account data or request deletion even if you decline
-            revised Terms.
-            <a href={resolve('/legal/music/privacy#download', {})}
-                >Download music data separately</a
-            > before closing your account.
+            revised Terms. Download app-specific data (for example, your
+            <a href={resolve('/legal/music/privacy#download', {})}>music data</a
+            >) separately before closing your account.
         </p>
         <p>
             If you cannot sign in, including during suspension, or want to
             exercise any right, <a
                 href="mailto:privacy@specy.app?subject=Privacy%20request"
                 >email a privacy request</a
-            >. One request can cover both account and music data. Identify your
-            account and what you want us to do. We may need to verify your
-            identity. Never send passwords or verification codes.
+            >. One request can cover both your account and any connected apps.
+            Identify your account and what you want us to do. We may need to
+            verify your identity. Never send passwords or verification codes.
         </p>
         <p>
             We respond within one month. For complex or numerous requests, we

@@ -4,16 +4,17 @@
 </script>
 
 <LegalPage
-    version="2026-12-17"
+    version="2026-12-18"
     title="Copyright &amp; Legal Takedown"
-    description="Report copyright infringement or other illegal content to Specy without an account. Learn how to challenge a decision and how copyright strikes work."
+    description="Report copyright infringement or other illegal content without an account. Learn how to challenge a decision and how copyright strikes work."
 >
     <section id="contact">
         <h2>How to send a report</h2>
         <p>
-            To report a shared song link, a Song Library entry, a public profile
-            or other content on Specy, Genshin Music or Sky Music, email <a
-                href="mailto:legal@specy.app">legal@specy.app</a
+            To report a shared link, published content, a public profile or
+            other material on our websites or apps (such as the Song Library in
+            our music apps), email <a href="mailto:legal@specy.app"
+                >legal@specy.app</a
             > in English or Italian. Anyone can send a report and you do not need
             an account.
         </p>
@@ -28,7 +29,7 @@
                 <a href="#repeat-infringement">How we count copyright strikes</a
                 >
             </li>
-            <li><a href="#dsa-contact">Proposed EU DSA contact</a></li>
+            <li><a href="#dsa-contact">EU DSA contact</a></li>
         </ul>
     </nav>
 
@@ -46,9 +47,9 @@
         </p>
         <ol>
             <li>
-                The exact URL of each item, including the shared link if that is
-                how you opened the song. Identify the part you are reporting and
-                add the song or profile ID if you know it.
+                The exact URL of each item (including any shared link). Identify
+                the part you are reporting and add any item or profile ID if you
+                know it.
             </li>
             <li>
                 Why you believe the content is illegal. Explain what happened
@@ -80,11 +81,11 @@
         <h3>Copyright</h3>
         <p>
             Identify the original work, who owns it and the rights you believe
-            were infringed. For example, say whether the claim concerns the
-            composition or a particular arrangement. Link to the original if
-            possible. Explain which parts each song or remix uses and why you
-            believe that use is unauthorised. If you represent a rights holder,
-            explain your authority to act for them.
+            were infringed (for example, a musical composition, arrangement,
+            artwork or text). Link to the original if possible. Explain which
+            parts the reported content (such as a song or remix) uses and why
+            you believe that use is unauthorised. If you represent a rights
+            holder, explain your authority to act for them.
         </p>
 
         <h3>Trademarks and impersonation</h3>
@@ -111,10 +112,11 @@
             automated tools to process the report or decide the outcome.
         </p>
         <p>
-            We can end a shared link, hide a song or restrict a profile. If we
-            remove a song for copyright infringement, we also review related
-            copies and remixes to see which use the disputed material and
-            whether they have independent permission or a legal exception.
+            We can end a shared link, remove or hide published content, or
+            restrict a profile or account. If we remove content for copyright
+            infringement, we also review related copies or derivative works
+            (such as remixes) to see which use the disputed material and whether
+            they have independent permission or a legal exception.
         </p>
         <p>
             We explain restrictions in the app or in a refusal message where
@@ -145,44 +147,39 @@
         </p>
         <p>
             Explain what we got wrong. Include relevant links, any notice or
-            error message and evidence such as permission to use a song. Tell us
-            if you believe a legal exception applies.
-        </p>
-        <p>
-            You can also go to court. Where the DSA gives you access to an
-            internal complaints process or a certified out-of-court dispute
-            settlement body, our decision explains how to use it.
+            error message and evidence (such as permission to use the material).
+            Tell us if you believe a legal exception applies.
         </p>
     </section>
 
     <section id="repeat-infringement">
         <h2>How we count copyright strikes</h2>
         <p>
-            For songs and profiles in the Library, one substantiated copyright
+            For published content and profiles, one substantiated copyright
             notice counts as one strike per affected account, even if it covers
-            several songs. We tell you your strike count and how to challenge
+            several items. We tell you your strike count and how to challenge
             the decision. A strike stays active for up to three years from the
             notice. We reverse it if your challenge succeeds.
         </p>
         <p>
             At three active strikes, a person reviews the takedowns and
-            challenges. Suspending or closing your whole Specy account requires
-            a separate human review that finds repeated or serious violations.
-            If we find repeated infringement, we may temporarily block new
-            registrations using matching sign-in details.
+            challenges. We only suspend or close your whole account after a
+            human review finds repeated or serious violations. If we find
+            repeated infringement, we may temporarily block new registrations
+            using matching sign-in details.
         </p>
     </section>
 
     <section id="dsa-contact">
-        <h2>Proposed EU Digital Services Act contact</h2>
+        <h2>EU Digital Services Act contact</h2>
         <p>
-            <a href="mailto:legal@specy.app">legal@specy.app</a> is Specy’s
-            proposed single point of contact under Articles 11 and 12 of the
+            <a href="mailto:legal@specy.app">legal@specy.app</a> is our single
+            point of contact under Articles 11 and 12 of the
             <a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
                 >EU Digital Services Act (DSA)</a
-            >. It is proposed as the contact for users, EU Member State
-            authorities, the European Commission and the European Board for
-            Digital Services.
+            > for users, EU Member State authorities, the European Commission and
+            the European Board for Digital Services. You can contact us in English
+            or Italian.
         </p>
     </section>
 </LegalPage>

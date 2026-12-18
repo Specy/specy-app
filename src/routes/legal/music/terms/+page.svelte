@@ -4,43 +4,46 @@
 </script>
 
 <LegalPage
-    version="2026-12-17"
+    version="2026-12-18"
     title="Music Terms"
-    description="How to use Genshin Music, Sky Music and the free Song Library, including what you can share, publish and remix."
+    description="How to use our music apps (such as Genshin Music and Sky Music) and the free Song Library, including what you can share, publish and remix."
 >
     <p>
-        Genshin Music and Sky Music are independent fan projects. Neither is
-        affiliated with HoYoverse or thatgamecompany. Game names and trademarks
-        belong to their owners.
+        Our music apps (including Genshin Music and Sky Music) are independent
+        fan projects and are not affiliated with game publishers such as
+        HoYoverse or thatgamecompany. Game names and trademarks belong to their
+        owners.
     </p>
     <p>
-        The Music Terms apply to both apps alongside the <a
-            href={resolve('/legal/terms', {})}>Specy Terms of Service</a
-        >. We ask you to accept these Terms once for both apps when you sign in.
-        If they change, we ask again at your next sign-in. If you decline, you
-        can still use both apps signed out. See
+        The Music Terms apply to our music apps alongside the <a
+            href={resolve('/legal/terms', {})}>Terms of Service</a
+        >. We ask you to accept these Terms once when you sign in. If they
+        change, we ask again at your next sign-in. If you decline, you can still
+        use our music apps signed out. See
         <a href={resolve('/legal/music/privacy#download', {})}
             >how to get your music data</a
         >.
     </p>
 
     <section id="sharing">
-        <h2>Your songs and shared links</h2>
+        <h2>Your synced content and shared links</h2>
         <p>
-            You can keep songs on your device without an account. When you sign
-            in and save songs to your account, you let Specy store and sync them
-            across your devices. Only you can open them unless you share them.
+            You can keep songs and other data on your device without an account.
+            When you sign in and save songs or other data to your account, you
+            let us store and sync them across your devices. Only you can open
+            them unless you share them.
         </p>
         <p>
-            Before sharing a link, make sure you have the rights to let Specy
-            deliver the music and arrangement to anyone with the link. You let
-            recipients play the current version, including later edits, and save
-            a copy on their device. They need separate permission to share or
-            publish it unless the law allows it.
+            Before sharing a link, make sure you have the rights to let us
+            deliver what you share (such as a song or arrangement) to anyone
+            with the link. You let recipients access the current version,
+            including later edits, and save a copy on their device. Sharing a
+            link does not give recipients permission to republish or
+            redistribute it.
         </p>
         <p>
-            To end the link, stop sharing, delete the song or keep it only on
-            your device. This leaves saved copies on other devices. See <a
+            To end the link, stop sharing, delete the shared item or keep it
+            only on your device. This leaves saved copies on other devices. See <a
                 href={resolve('/legal/music/privacy#sharing', {})}
                 >what the link reveals and when it stops working</a
             >.
@@ -60,7 +63,7 @@
             collections, services or AI training datasets. Do not bypass limits
             with extra accounts, addresses or proxies. Open-source licences for
             the apps and their client software cover the code only. We may block
-            access for misuse. These rules preserve any exceptions the law gives
+            access for misuse. These rules do not limit rights the law gives
             you.
         </p>
     </section>
@@ -81,14 +84,16 @@
         </p>
         <ul>
             <li>
-                You let Specy host, display, play, convert between the two games
-                and distribute the song through the Library until it comes down.
+                You let us host, display, play, convert between supported games,
+                distribute and analyse the song (for example, for search,
+                previews, moderation, statistics and improving our apps) while
+                it remains published in the Library.
             </li>
             <li>
                 You let other players download, play, practise, convert between
-                games and remix the song in the apps. They can publish remixes
-                in the Library if they meet these Terms and have any other
-                rights they need.
+                supported games and remix the song in the apps. They can publish
+                remixes in the Library if they meet these Terms and have any
+                other rights they need.
             </li>
         </ul>
         <p>
@@ -97,7 +102,8 @@
             remixes they already made, including those published in the Library.
             New remixes and new publications need separate rights. If we remove
             a song for copyright infringement, we review related remixes and
-            copies. You cannot rely on permission the publisher never had.
+            copies. If a publisher did not have the rights to a song, they could
+            not grant permission to reuse or remix it.
         </p>
     </section>
 
@@ -107,8 +113,7 @@
             Publish only playable songs made for the right game. We may refuse
             or remove unsupported formats, broken or empty files, duplicates and
             reposts of songs we previously removed from your account. Publishing
-            limits may apply. If you link a remix to an original song, the
-            original must be public when you publish.
+            limits may apply.
         </p>
         <p>
             We may restrict formatting, links or embedded media in titles and
