@@ -80,9 +80,8 @@
         </p>
         <p>
             You are responsible for what you share or publish and for having the
-            rights to it. If your content breaks these Terms or the law and
-            someone brings a claim against us because of it, you must cover the
-            losses this causes us, as far as the law allows.
+            rights to it. If it breaks these Terms or the law, you are
+            responsible for the harm that causes, including to us.
         </p>
         <p>
             We do not approve content before people share or publish it. Our
@@ -139,8 +138,8 @@
             under its own terms.
         </p>
         <p>
-            If you send us feedback or ideas, we can use them to improve our
-            services without owing you anything.
+            Thank you for any feedback or ideas you send us. We can use them
+            freely to improve our services.
         </p>
     </section>
 

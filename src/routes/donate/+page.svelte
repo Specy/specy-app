@@ -14,7 +14,7 @@
 
 <Seo
     title="Donate - Support Specy's apps"
-    description="Support Specy's free web apps with a donation on Ko-fi, PayPal or GitHub Sponsors. Donations fund the development of the apps."
+    description="Support Specy's web apps with a donation on Ko-fi, PayPal or GitHub Sponsors. Donations fund the development of the apps."
     image="/images/share/donate.jpg"
 />
 
@@ -28,9 +28,8 @@
             >
         </h1>
         <p class="lead">
-            My apps are free to use, with every feature included and no
-            intrusive ads. With your support i can continue developing new
-            things.
+            I build these apps in my own time. With your support I can keep
+            improving them and developing new things.
         </p>
         <div class="hero-actions">
             <DonateButtons bind:active={heartBeating} />
@@ -42,19 +41,14 @@
     <section>
         <h2 class="section-title">Where donations go</h2>
         <p class="text">
-            Each app I develop takes months of learning and development. I want
-            everyone to get every feature without paying for it, and without
-            intrusive ads, so donations go toward the time I spend building
-            them.
+            Each app I develop takes months of learning and development.
+            Donations go toward the time I spend building and improving them.
         </p>
     </section>
 
     <section>
         <h2 class="section-title">The apps you support</h2>
-        <p class="text">
-            These are the apps I build. They're free to use and run in the
-            browser.
-        </p>
+        <p class="text">These are the apps I build. They run in the browser.</p>
         <div class="apps">
             {#each appPageProjects as project, i (project.id)}
                 <AppLinkCard {project} index={i} />

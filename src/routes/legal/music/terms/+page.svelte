@@ -12,8 +12,7 @@
         Our music apps (including Genshin Music and Sky Music) are independent
         fan projects and are not affiliated with game publishers such as
         HoYoverse or thatgamecompany. Game names and trademarks belong to their
-        owners. We may have to change or withdraw an app, a feature or songs if
-        a game publisher or rights holder asks us to, or if the law requires it.
+        owners.
     </p>
     <p>
         The Music Terms apply to our music apps alongside the <a
@@ -119,10 +118,9 @@
     <section id="moderation">
         <h2>What we check and when we intervene</h2>
         <p>
-            Songs appear in the Library as soon as they are published. We do not
-            review them first, and our checks do not mean we have approved a
-            song or confirmed who holds its rights. Songs, credits and remix
-            links come from the people who publish them and can be wrong.
+            Players publish the songs in the Library, and a song appears as soon
+            as it is published. If a song, its credits or a remix link looks
+            wrong, you can report it.
         </p>
         <p>
             Publish only playable songs made for the right game. We may refuse
