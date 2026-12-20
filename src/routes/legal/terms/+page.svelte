@@ -75,8 +75,10 @@
             These rules cover your display name and anything you share or
             publish. Respect copyright, trademarks and privacy. Do not
             impersonate others, harass people, post hate speech, run scams or
-            share phishing links. Do not bypass restrictions with another
-            account.
+            share phishing links. Do not post sexual or graphic violent content,
+            spam or advertising, or links to harmful software. Do not post
+            anything that puts children at risk. Do not bypass restrictions with
+            another account.
         </p>
         <p>
             You are responsible for what you share or publish and for having the
@@ -103,12 +105,13 @@
             may also explain app-specific moderation rules in their own terms.
         </p>
         <p>
-            When you break these rules, we only suspend or close your whole
-            account after a human review finds repeated or serious violations.
-            We can suspend an account straight away when we need to protect it
-            or our services (for example, if someone else seems to be using it)
-            or when the law requires it. We lift that suspension when its reason
-            no longer applies.
+            When you break these rules, we only suspend your whole account after
+            a human review finds repeated or serious violations. A suspended
+            account keeps its data, and you can still ask for a copy of it or
+            ask us to delete it. We can suspend an account straight away when we
+            need to protect it or our services (for example, if someone else
+            seems to be using it) or when the law requires it. We lift that
+            suspension when its reason no longer applies.
         </p>
     </section>
 
@@ -159,16 +162,16 @@
             Even if you decline updated terms, you can still download your
             account data and close your account in <a
                 href={`${PLATFORM_URL}/settings`}>account settings</a
-            >. App-specific data is downloaded separately in the relevant app,
-            or you can
-            <a href={resolve('/legal/privacy#rights', {})}>request a copy</a> before
-            closing your account if you cannot sign in.
+            >. Data in an app, such as your songs in our music apps, is
+            downloaded separately: in the app, or on the page that asks you to
+            accept that app’s new terms. If you can do neither,
+            <a href={resolve('/legal/privacy#rights', {})}>request a copy</a>.
         </p>
         <p>
             Closing your account signs you out of our apps and hides content you
-            published. You have a grace period (currently 14 days) to sign in at
-            the account site and cancel deletion before we delete your account.
-            See <a href={resolve('/legal/privacy#retention', {})}
+            published. We delete the account after a grace period (currently 14
+            days), unless you sign in at the account site during that time to
+            cancel. See <a href={resolve('/legal/privacy#retention', {})}
                 >what we keep after deletion</a
             >.
         </p>
@@ -206,7 +209,8 @@
         <p>
             We remain liable for intentional misconduct, gross negligence, death
             or personal injury we cause and any liability the law prevents us
-            from limiting.
+            from limiting. If you are a consumer, nothing in this section limits
+            rights the law gives you.
         </p>
     </section>
 

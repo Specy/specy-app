@@ -19,9 +19,10 @@
             href={resolve('/legal/terms', {})}>Terms of Service</a
         >. We ask you to accept these Terms once when you sign in. If they
         change, we ask again at your next sign-in. If you decline, you can still
-        use our music apps signed out, and you can email
+        use our music apps signed out. Songs you published and links you shared
+        stay as they are until you remove them: to do that, email
         <a href="mailto:support@specy.app">support@specy.app</a>
-        to take down songs you published or end your shared links. See
+        or close your account. See
         <a href={resolve('/legal/music/privacy#download', {})}
             >how to get your music data</a
         >.
@@ -50,9 +51,9 @@
             redistribute it.
         </p>
         <p>
-            To end the link, stop sharing, delete the shared item or keep it
-            only on your device. This leaves saved copies on other devices. See <a
-                href={resolve('/legal/music/privacy#sharing', {})}
+            To end the link, stop sharing, delete the shared item or move it so
+            it is saved only on your device. This leaves saved copies on other
+            devices. See <a href={resolve('/legal/music/privacy#sharing', {})}
                 >what the link reveals and when it stops working</a
             >.
         </p>
@@ -66,20 +67,22 @@
             Donations give no extra access. Sign in to publish or review songs.
         </p>
         <p>
-            Use the apps to open songs. Do not scrape the Library or use bots or
-            scripts to access it. Do not copy songs in bulk, including for other
-            collections, services or AI training datasets. Do not bypass limits
-            with extra accounts, addresses or proxies. The apps’ code is open
-            source. Its licences cover the code only, not the songs in the
-            Library. We may block access for misuse. These rules do not limit
-            rights the law gives you.
+            These rules apply to everyone who uses the Library, signed in or
+            not. Use the apps to open songs. Do not scrape the Library or use
+            bots or scripts to access it. Do not copy songs in bulk, including
+            for other collections, services or AI training datasets. Do not get
+            around limits with extra accounts, networks or proxies. The apps’
+            code is open source. Its licences cover the code only, not the songs
+            in the Library. We may block access to the Library for misuse. These
+            rules do not limit rights the law gives you.
         </p>
     </section>
 
     <section id="publishing">
         <h2>Publishing songs and remixes</h2>
         <p>
-            Publishing creates a public copy. You must hold the rights or
+            Publishing creates a public copy. Later edits to your own song do
+            not change it until you publish again. You must hold the rights or
             permission to publish every part, including the underlying music and
             arrangement, and to grant both licences below. Crediting an artist
             alone gives you no permission. Publishing does not change who owns a
@@ -96,27 +99,29 @@
                 You let us host, display, play, convert between supported games
                 and distribute the song, and process it to run the Library (for
                 example, for search, previews, moderation and statistics), while
-                it remains published in the Library. We can also keep a copy
-                while the song is hidden or while we need it to handle a report,
-                legal claim or dispute.
+                it remains published in the Library. Our service providers can
+                do these things for us. We can also keep a copy while the song
+                is hidden or while we need it to handle a report, legal claim or
+                dispute.
             </li>
             <li>
                 You let other players download, play, practise, convert between
                 supported games and remix the song in the apps. They can publish
-                remixes in the Library if they meet these Terms and have any
-                other rights they need.
+                remixes in the Library if they meet these Terms and have
+                permission for any part that was not yours to give (for example,
+                the music your arrangement is based on).
             </li>
         </ul>
         <p>
-            If you take your own song down, it leaves the Library. Players can
-            keep playing and practising copies they already downloaded.
-            Authorised remixes they already made stay too, including those
-            published in the Library, and the permission you gave for them stays
-            in place. New remixes and new publications need separate rights. If
+            If you take your own song down, it leaves the Library. People who
+            already downloaded it can keep playing and practising their copy,
+            and can keep remixes they already made. Remixes already published in
+            the Library stay there, with the permission you gave for them. After
+            that, making a new remix or publishing one needs your permission. If
             we remove a song for copyright infringement, we review related
-            remixes and copies. If the person who published a song did not have
-            the rights to it, they could not grant permission to reuse or remix
-            it.
+            remixes and copies in the Library. Only someone who holds the rights
+            can give permission to remix. If the person who published a song did
+            not hold them, remixes of it can be taken down too.
         </p>
     </section>
 
@@ -153,7 +158,7 @@
             >, even without a notice.
             <a href={resolve('/legal/copyright#repeat-infringement', {})}
                 >Three active copyright strikes</a
-            > trigger a human review.
+            >, or fewer in serious cases, lead to a review by a person.
         </p>
     </section>
 </LegalPage>

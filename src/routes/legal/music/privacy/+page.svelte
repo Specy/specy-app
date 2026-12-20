@@ -19,6 +19,14 @@
         <a href={resolve('/legal/privacy#rights', {})}>your privacy rights</a>.
     </p>
 
+    <p>
+        We store, sync, share and publish your songs because you ask us to (our
+        contract with you). Usage counts, error reports, daily limits, text
+        checks, feedback and content reports rely on our legitimate interests in
+        running and protecting the apps. We handle legal reports because the law
+        requires it. <a href="#choices">Remember this device</a> relies on your consent.
+    </p>
+
     <nav aria-label="On this page">
         <ul>
             <li><a href="#songs">Songs, sign-in and cookies</a></li>
@@ -63,16 +71,17 @@
             Search engines may list links posted publicly.
         </p>
         <p>
-            If you last changed a song’s notes, files you download or share by
-            link can credit your music profile. You can turn off editor credit
-            in your account settings in the app. This setting does not hide your
-            public handle on a shared page.
+            If you were the last person to edit a song’s notes, copies you
+            download or share by link can name your music profile as the editor.
+            Editor credit is on until you turn it off in your account settings
+            in the app. Turning it off does not hide your public handle on a
+            shared page.
         </p>
         <p>
-            To end the link, stop sharing, delete the shared item or keep it
-            only on your device. The link or file may keep working for a short
-            time after you stop sharing. Saved copies remain on people’s
-            devices. Sharing again creates a new link.
+            To end the link, stop sharing, delete the shared item or move it so
+            it is saved only on your device. The link or file may keep working
+            for a short time after you stop sharing. Saved copies remain on
+            people’s devices. Sharing again creates a new link.
         </p>
         <p>
             Publishing a song or setting up a public profile makes your music
@@ -102,9 +111,9 @@
         <h3>Daily limits on opening songs</h3>
         <p>
             We may limit how many different Library songs you can open each day.
-            If you reach or repeatedly approach the limit, we may temporarily
-            reduce your limit or flag your account for review (keeping that flag
-            for up to 90 days).
+            The limit is there to stop bulk copying. If you often reach it or
+            come close, we may lower your limit for a while or ask a person to
+            check the account for misuse. We keep that note for up to 90 days.
         </p>
         <p>
             To track this limit, we temporarily record which Library songs an
@@ -231,19 +240,20 @@
             </li>
             <li>
                 <strong>Closed content reports</strong> are kept for up to 12 months
-                after closing.
+                after closing. If a report leads to a takedown or a strike, we keep
+                that record for up to three years.
             </li>
         </ul>
         <p>
-            Closing or suspending an account pauses shared links. Cancelling
-            deletion during the grace period (currently 14 days) can reactivate
-            them. When we process account deletion, we end links and remove your
-            music profile, synced items, published songs, reviews and other
-            music account records. Copies on other people’s devices remain. We
-            can retain closed reports without account links for up to 12 months
-            and keep a small record that the account was deleted for up to 90
-            days, so devices that are still signed in cannot reconnect to it.
-            See <a href={resolve('/legal/privacy#retention', {})}
+            Closing or suspending an account pauses shared links. If you cancel
+            within the grace period (currently 14 days), they work again. When
+            we process account deletion, we end links and remove your music
+            profile, synced items, published songs, reviews and other music
+            account records. Copies on other people’s devices remain. We can
+            retain closed reports without account links for up to 12 months and
+            keep a small record that the account was deleted for up to 90 days,
+            so devices that are still signed in cannot reconnect to it. See <a
+                href={resolve('/legal/privacy#retention', {})}
                 >account and legal records</a
             >.
         </p>

@@ -43,16 +43,27 @@
     <section id="legal-reasons">
         <h2>Why we use your data</h2>
         <p>
-            Under the EU General Data Protection Regulation (GDPR), we use your
-            data to provide contracted services (such as your account and
-            connected apps), meet legal obligations (such as handling legal
-            notices), with your consent where asked, and for our legitimate
-            interests in running, improving and securing our services,
-            understanding how our apps are used, preventing abuse and repeat
-            infringement, answering messages, fixing errors, documenting
-            accepted Terms and defending legal claims (where your rights do not
-            outweigh those interests).
+            Under the EU General Data Protection Regulation (GDPR), we need a
+            legal reason for each use of your data.
         </p>
+        <ul>
+            <li>
+                To provide your account and the apps you connect to it: our
+                contract with you.
+            </li>
+            <li>
+                To handle legal notices and meet our other legal obligations:
+                the law requires it.
+            </li>
+            <li>Where we ask you first: your consent.</li>
+            <li>
+                To run, improve and secure our services, understand how our apps
+                are used, prevent abuse and repeat infringement, answer
+                messages, fix errors, record the Terms you accepted and defend
+                legal claims: our legitimate interests, where your rights do not
+                outweigh them.
+            </li>
+        </ul>
     </section>
 
     <section id="hub">
@@ -151,24 +162,27 @@
             information to investigate <a href={resolve('/legal/copyright', {})}
                 >reports and challenges</a
             >, resolve disputes, defend claims and meet legal obligations. We
-            name a reporter in our explanation only when strictly necessary.
+            name a reporter in our explanation only when strictly necessary. We
+            may share report details with the other side of a dispute when that
+            is needed to settle it, and with courts or authorities when the law
+            requires it.
         </p>
         <p>
             After human review finds repeated infringement, we may keep a coded
-            form of your sign-in details to temporarily block new registrations
-            that match them. Copyright strikes last up to three years from the
-            notice. A successful challenge reverses the strike.
+            form of your sign-in details to block new registrations that match
+            them for up to three years. Copyright strikes last up to three years
+            from the notice. A successful challenge reverses the strike.
         </p>
     </section>
 
     <section id="retention">
         <h2>How long we keep your data</h2>
         <p>
-            We keep account details while your account is open. Requesting
-            deletion closes it immediately and hides content you published. You
-            have a grace period (currently 14 days) to sign in at the account
-            site and cancel deletion before we delete your account. See the
-            relevant app privacy policy (such as the <a
+            We keep account details while your account is open. When you close
+            your account, it closes immediately and content you published is
+            hidden. We delete the account after a grace period (currently 14
+            days), unless you sign in at the account site during that time to
+            cancel. See the relevant app privacy policy (such as the <a
                 href={resolve('/legal/music/privacy#retention', {})}
                 >Music Privacy Policy</a
             >) for what happens to app-specific data.
@@ -210,7 +224,7 @@
         </p>
         <p>
             In <a href={`${PLATFORM_URL}/settings`}>account settings</a>
-            you can download account data or request deletion even if you decline
+            you can download your account data or close your account even if you decline
             revised Terms. Download app-specific data (for example, your
             <a href={resolve('/legal/music/privacy#download', {})}>music data</a
             >) separately before closing your account.
@@ -223,6 +237,8 @@
             >. One request can cover both your account and any connected apps.
             Identify your account and what you want us to do. We may need to
             verify your identity. Never send passwords or verification codes.
+            After your account is deleted, you can still ask for a copy of what
+            we keep.
         </p>
         <p>
             We respond within one month. For complex or numerous requests, we
@@ -238,6 +254,10 @@
 
     <section id="changes">
         <h2>Changes to this policy</h2>
-        <p>We update the version date above when we change this policy.</p>
+        <p>
+            We update the version date above when we change this policy. If our
+            services move to a company or another operator, your data moves with
+            them, and we tell you beforehand.
+        </p>
     </section>
 </LegalPage>

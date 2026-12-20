@@ -17,6 +17,15 @@
                     rel="me noreferrer">Enrico Menichelli</a
                 >
             </div>
+            <p class="legal-contact">
+                To report content, write to
+                <a class="highlight" href="mailto:legal@specy.app"
+                    >legal@specy.app</a
+                >. For privacy requests, write to
+                <a class="highlight" href="mailto:privacy@specy.app"
+                    >privacy@specy.app</a
+                >.
+            </p>
         </div>
     </div>
 </div>
@@ -36,6 +45,10 @@
         gap: 0.5rem 0.8rem;
         margin-top: 1rem;
         grid-template-columns: max-content 1fr;
+    }
+
+    .legal-contact {
+        margin-top: 1rem;
     }
 
     .contact {

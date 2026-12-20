@@ -74,8 +74,9 @@
         <p>
             You are responsible for the accuracy of your report. A report you
             know to be false can make you liable for the harm it causes. If
-            someone often sends clearly unfounded reports, we may stop handling
-            their reports for a while, after warning them.
+            someone often sends clearly unfounded reports, we may warn them and
+            then deal with their reports after other people’s for a while. We
+            still act on any report that shows illegal content.
         </p>
         <p>
             Leave out unrelated personal information. Do not attach abusive
@@ -119,10 +120,12 @@
         </p>
         <p>
             We can end a shared link, remove or hide published content, or
-            restrict a profile or account. If we remove content for copyright
-            infringement, we also review related copies or derivative works
-            (such as remixes) to see which use the disputed material and whether
-            they have independent permission or a legal exception.
+            restrict a profile or account. Hidden content stays out of public
+            view until we restore it. An ended link cannot be restored. If we
+            remove content for copyright infringement, we also review related
+            published copies or derivative works (such as remixes) to see which
+            use the disputed material and whether they have independent
+            permission or a legal exception.
         </p>
         <p>
             We explain restrictions in the app or in a refusal message where
@@ -154,26 +157,30 @@
         <p>
             Explain what we got wrong. Include relevant links, any notice or
             error message and evidence (such as permission to use the material).
-            Tell us if you believe a legal exception applies.
+            Tell us if you believe a legal exception applies. A person reads
+            your request and emails you the decision. The restriction stays in
+            place until then. You can also go to court about a decision.
         </p>
     </section>
 
     <section id="repeat-infringement">
         <h2>How we count copyright strikes</h2>
         <p>
-            For published content and profiles, one substantiated copyright
-            notice counts as one strike per affected account, even if it covers
-            several items. We tell you your strike count and how to challenge
-            the decision. A strike stays active for up to three years from the
+            For published content and profiles, when we accept a copyright
+            report, each account whose content it covers gets one strike, even
+            if the report names several of that account’s items. A report
+            against a song does not by itself give a strike to people who
+            remixed it. We tell you your strike count and how to challenge the
+            decision. A strike stays active for up to three years from the
             notice. We reverse it if your challenge succeeds.
         </p>
         <p>
             At three active strikes, or sooner when infringement is serious or
             large in scale, a person reviews the takedowns and challenges. For
-            copyright strikes, we only suspend or close your whole account after
-            that review finds repeated or serious violations. If we find
-            repeated infringement, we may temporarily block new registrations
-            using matching sign-in details.
+            copyright strikes, we only suspend your whole account after that
+            review finds repeated or serious violations. If we find repeated
+            infringement, we may block new registrations using matching sign-in
+            details for up to three years.
         </p>
     </section>
 
