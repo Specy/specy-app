@@ -18,11 +18,6 @@
         <p class="version">
             Version <time datetime={version}>{version}</time>
         </p>
-        <div class="draft">
-            <strong>Draft pending legal review.</strong> Specy operates these services
-            from Italy. The operator’s legal identity and contact details still need
-            verification.
-        </div>
     </header>
 
     {@render children()}
@@ -54,15 +49,6 @@
 
     .version {
         margin-top: 0.55rem;
-    }
-
-    .draft {
-        margin-top: 1.35rem;
-        padding: 0.85rem 1rem;
-        border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
-        border-radius: var(--radius-2xl);
-        background: color-mix(in srgb, var(--accent) 10%, transparent);
-        font-size: 0.95rem;
     }
 
     .legal-page > header + :global(p),

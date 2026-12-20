@@ -7,7 +7,7 @@
             reach me here:
             <div class="contact-grid">
                 <div>Email:</div>
-                <div class="highlight">specy.dev@gmail.com</div>
+                <div class="highlight">support@specy.app</div>
 
                 <div>LinkedIn:</div>
                 <a

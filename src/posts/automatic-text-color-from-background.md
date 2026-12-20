@@ -8,6 +8,7 @@
 <script>
     import ColorAndPreview from "$cmp/blog/ColorAndPreview.svelte";
     import AnimatedText from "$cmp/blog/AnimatedText.svelte";
+    import ExternalEmbed from "$cmp/blog/ExternalEmbed.svelte";
 </script>
 
 # Introduction
@@ -177,7 +178,7 @@ A bit of a monster, but it works, we can just create a single class `.auto-color
 </button>
 ```
 
-<iframe title="Code playground" src="https://codepen.io/specy-the-bold/embed/BaXgoPE" style="width: 100%; height: 300px; border-radius: var(--radius-lg)"></iframe>
+<ExternalEmbed title="Code playground" site="CodePen" src="https://codepen.io/specy-the-bold/embed/BaXgoPE" />
 
 # Conclusion
 

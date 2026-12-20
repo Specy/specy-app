@@ -75,10 +75,11 @@
             protect the site.
         </p>
         <p>
-            Some pages load embedded content from third-party sites (such as
-            CodePen) or our other sites. When you open one, the hosting site
-            receives your IP address and browser details. Third-party embeds may
-            set cookies under their own privacy policies (for example, <a
+            Some blog posts show demos from our other sites, or from third-party
+            sites (such as CodePen). A third-party demo loads only when you
+            choose to load it. The site that hosts a demo then receives your IP
+            address and browser details. Third-party demos may set cookies under
+            their own privacy policies (for example, <a
                 href="https://blog.codepen.io/legal/privacy-policy/"
                 >CodePen’s privacy policy</a
             >). Following a donation link takes you to a third-party service
