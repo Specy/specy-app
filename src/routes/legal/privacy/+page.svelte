@@ -12,8 +12,9 @@
     <section id="controller">
         <h2>Who is responsible for your data?</h2>
         <p>
-            Specy is responsible for your data on specy.app and
-            accounts.specy.app (the “data controller” under EU law). Email <a
+            Specy is the name used by Enrico Menichelli, based in Italy, who is
+            responsible for your data on specy.app and accounts.specy.app (the
+            “data controller” under EU law). Email <a
                 href="mailto:privacy@specy.app">privacy@specy.app</a
             >
             about privacy or <a href="#rights">request a copy of your data</a>.

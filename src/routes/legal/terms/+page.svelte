@@ -12,8 +12,9 @@
     <section id="operator">
         <h2>What these Terms cover</h2>
         <p>
-            These Terms cover specy.app, our apps and your account at
-            accounts.specy.app. For help, email <a
+            Specy is the name used by Enrico Menichelli, based in Italy, who
+            runs these services. These Terms cover specy.app, our apps and your
+            account at accounts.specy.app. For help, email <a
                 href="mailto:support@specy.app">support@specy.app</a
             >. Our
             <a href={resolve('/legal/privacy', {})}
