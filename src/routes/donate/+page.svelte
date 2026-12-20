@@ -88,9 +88,9 @@
                 {/each}
             </ul>
             <p class="donate-note">
-                A donation is a voluntary gift and doesn’t unlock anything. The
-                service you donate through handles the payment and any refund.
-                See the <a href={resolve('/legal/terms#donations', {})}
+                A donation is voluntary and doesn’t unlock anything. The service
+                you donate through handles the payment and any refund. See the <a
+                    href={resolve('/legal/terms#donations', {})}
                     >Terms of Service</a
                 >.
             </p>

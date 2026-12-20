@@ -127,10 +127,10 @@
         <p>
             We explain restrictions in the app or in a refusal message where
             available. We also email affected account holders about takedowns,
-            decisions to hide content and suspensions. Ending a shared link can
-            leave you without an in-app notice. When the law requires an
-            explanation and we know how to reach you, we provide it by the time
-            the restriction starts.
+            decisions to hide content and suspensions. If we end one of your
+            shared links, the app may show no message, so we email you the
+            reasons. When the law requires an explanation and we know how to
+            reach you, we provide it by the time the restriction starts.
         </p>
         <p>
             Our statement of reasons explains what we restricted, where and for
@@ -168,11 +168,12 @@
             notice. We reverse it if your challenge succeeds.
         </p>
         <p>
-            At three active strikes, a person reviews the takedowns and
-            challenges. For copyright strikes, we only suspend or close your
-            whole account after that review finds repeated or serious
-            violations. If we find repeated infringement, we may temporarily
-            block new registrations using matching sign-in details.
+            At three active strikes, or sooner when infringement is serious or
+            large in scale, a person reviews the takedowns and challenges. For
+            copyright strikes, we only suspend or close your whole account after
+            that review finds repeated or serious violations. If we find
+            repeated infringement, we may temporarily block new registrations
+            using matching sign-in details.
         </p>
     </section>
 

@@ -141,7 +141,7 @@
             and ROOC also use Rust compiled to WebAssembly. I like working with
             browser APIs such as Web Audio, Web MIDI and workers. I heavily use
             WASM to push what can be done on the web. All the apps work offline
-            and save data on your browser.
+            and keep your work in your browser unless you sign in to sync it.
         </p>
         <p class="text">
             I publish the emulators used by ASM Editor as libraries for M68K,

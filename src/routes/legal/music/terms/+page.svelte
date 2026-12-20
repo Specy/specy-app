@@ -19,7 +19,9 @@
             href={resolve('/legal/terms', {})}>Terms of Service</a
         >. We ask you to accept these Terms once when you sign in. If they
         change, we ask again at your next sign-in. If you decline, you can still
-        use our music apps signed out. See
+        use our music apps signed out, and you can email
+        <a href="mailto:support@specy.app">support@specy.app</a>
+        to take down songs you published or end your shared links. See
         <a href={resolve('/legal/music/privacy#download', {})}
             >how to get your music data</a
         >.
@@ -67,10 +69,10 @@
             Use the apps to open songs. Do not scrape the Library or use bots or
             scripts to access it. Do not copy songs in bulk, including for other
             collections, services or AI training datasets. Do not bypass limits
-            with extra accounts, addresses or proxies. Open-source licences for
-            the apps and their client software cover the code only. We may block
-            access for misuse. These rules do not limit rights the law gives
-            you.
+            with extra accounts, addresses or proxies. The apps’ code is open
+            source. Its licences cover the code only, not the songs in the
+            Library. We may block access for misuse. These rules do not limit
+            rights the law gives you.
         </p>
     </section>
 
@@ -80,8 +82,9 @@
             Publishing creates a public copy. You must hold the rights or
             permission to publish every part, including the underlying music and
             arrangement, and to grant both licences below. Crediting an artist
-            alone gives you no permission. Ownership stays with the rights
-            holders.
+            alone gives you no permission. Publishing does not change who owns a
+            song: a song you wrote stays yours, and other people’s music stays
+            theirs.
         </p>
         <p>
             Both licences are worldwide, non-exclusive and royalty-free. Uses
@@ -90,9 +93,9 @@
         </p>
         <ul>
             <li>
-                You let us host, display, play, convert between supported games,
-                distribute and analyse the song (for example, for search,
-                previews, moderation, statistics and improving our apps) while
+                You let us host, display, play, convert between supported games
+                and distribute the song, and process it to run the Library (for
+                example, for search, previews, moderation and statistics), while
                 it remains published in the Library. We can also keep a copy
                 while the song is hidden or while we need it to handle a report,
                 legal claim or dispute.
@@ -105,13 +108,15 @@
             </li>
         </ul>
         <p>
-            If you voluntarily take your song down, players can keep playing and
-            practising copies already downloaded. Players can keep authorised
-            remixes they already made, including those published in the Library.
-            New remixes and new publications need separate rights. If we remove
-            a song for copyright infringement, we review related remixes and
-            copies. If a publisher did not have the rights to a song, they could
-            not grant permission to reuse or remix it.
+            If you take your own song down, it leaves the Library. Players can
+            keep playing and practising copies they already downloaded.
+            Authorised remixes they already made stay too, including those
+            published in the Library, and the permission you gave for them stays
+            in place. New remixes and new publications need separate rights. If
+            we remove a song for copyright infringement, we review related
+            remixes and copies. If the person who published a song did not have
+            the rights to it, they could not grant permission to reuse or remix
+            it.
         </p>
     </section>
 

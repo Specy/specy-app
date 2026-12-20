@@ -10,9 +10,10 @@
     description="What our music apps (including Genshin Music and Sky Music) store, what others can see, how usage counts and error reports work and how to get a copy of your data."
 >
     <p>
-        Specy is the data controller for our music apps (including Genshin Music
-        and Sky Music) and their shared Song Library. The <a
-            href={resolve('/legal/privacy', {})}>Privacy &amp; Cookie Policy</a
+        Specy is responsible for your data in our music apps (including Genshin
+        Music and Sky Music) and their shared Song Library (the “data
+        controller” under EU law). The <a href={resolve('/legal/privacy', {})}
+            >Privacy &amp; Cookie Policy</a
         >
         covers your account, our legal reasons for using data and
         <a href={resolve('/legal/privacy#rights', {})}>your privacy rights</a>.
@@ -28,7 +29,7 @@
                     >Automatic usage counts and error reports</a
                 >
             </li>
-            <li><a href="#choices">Optional analytics setting</a></li>
+            <li><a href="#choices">Remember this device (optional)</a></li>
             <li><a href="#feedback">Feedback and help</a></li>
             <li><a href="#providers">Where we store data</a></li>
             <li><a href="#retention">How long we keep it</a></li>
@@ -69,9 +70,9 @@
         </p>
         <p>
             To end the link, stop sharing, delete the shared item or keep it
-            only on your device. Because of temporary caching, the link or file
-            may remain accessible briefly after you stop sharing. Saved copies
-            remain on people’s devices. Sharing again creates a new link.
+            only on your device. The link or file may keep working for a short
+            time after you stop sharing. Saved copies remain on people’s
+            devices. Sharing again creates a new link.
         </p>
         <p>
             Publishing a song or setting up a public profile makes your music
@@ -127,8 +128,9 @@
         <h2>Automatic usage counts and error reports</h2>
         <p>
             Our music apps may automatically send us usage events and error
-            reports, even when you’re signed out or have optional analytics
-            turned off.
+            reports, including when you’re signed out. The optional <a
+                href="#choices">Remember this device</a
+            > setting does not change this.
         </p>
         <p>
             Usage events record actions such as opening a screen or playing a
@@ -138,9 +140,8 @@
         </p>
         <p>
             Error reports include a short code, the error message, where it
-            happened, device and browser details and recent actions. A failed
-            request’s reference number can link a report to your account through
-            server logs for up to 7 days.
+            happened, device and browser details and recent actions. For up to 7
+            days, we can connect an error report to your account.
         </p>
         <p>
             The app and server filter errors for personal details, such as email
@@ -150,11 +151,11 @@
     </section>
 
     <section id="choices">
-        <h2>Optional analytics setting</h2>
+        <h2>Remember this device (optional)</h2>
         <p>
-            This choice relies on consent. You can change it on the Privacy page
-            of our music apps (such as <a href={`${GENSHIN_MUSIC_URL}/privacy`}
-                >Genshin Music</a
+            This setting relies on your consent. You can change it on the
+            Privacy page of our music apps (such as <a
+                href={`${GENSHIN_MUSIC_URL}/privacy`}>Genshin Music</a
             >
             or
             <a href={`${SKY_MUSIC_URL}/privacy`}>Sky Music</a>).
@@ -214,8 +215,8 @@
                 <strong>Server logs</strong> are kept briefly (typically up to 7 days).
             </li>
             <li>
-                <strong>Individual error reports</strong> have request references
-                removed within 7 days and are kept for up to 3 months.
+                <strong>Individual error reports</strong> can be connected to your
+                account for up to 7 days and are kept for up to 3 months.
             </li>
             <li>
                 <strong
@@ -240,9 +241,9 @@
             music profile, synced items, published songs, reviews and other
             music account records. Copies on other people’s devices remain. We
             can retain closed reports without account links for up to 12 months
-            and keep a minimal deleted-account record for up to 90 days to
-            prevent stale sessions from reconnecting. See <a
-                href={resolve('/legal/privacy#retention', {})}
+            and keep a small record that the account was deleted for up to 90
+            days, so devices that are still signed in cannot reconnect to it.
+            See <a href={resolve('/legal/privacy#retention', {})}
                 >account and legal records</a
             >.
         </p>

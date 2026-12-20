@@ -12,8 +12,10 @@
     <section id="controller">
         <h2>Who is responsible for your data?</h2>
         <p>
-            Specy is the data controller for specy.app and accounts.specy.app.
-            Email <a href="mailto:privacy@specy.app">privacy@specy.app</a>
+            Specy is responsible for your data on specy.app and
+            accounts.specy.app (the “data controller” under EU law). Email <a
+                href="mailto:privacy@specy.app">privacy@specy.app</a
+            >
             about privacy or <a href="#rights">request a copy of your data</a>.
         </p>
         <p id="music">
@@ -83,11 +85,11 @@
         <p>
             To provide your account, we keep data connected to your account,
             such as your account ID, verified email, a securely hashed version
-            of any password you set (never stored in plain text), details from
-            third-party sign-in providers you link (such as Google or Discord),
-            profile details, preferences and connected apps. We need the details
-            for your chosen sign-in method. Third-party sign-in providers decide
-            how they use data for their own sign-in services.
+            of any password you set, details from third-party sign-in providers
+            you link (such as Google or Discord), profile details, preferences
+            and connected apps. We need the details for your chosen sign-in
+            method. Third-party sign-in providers decide how they use data for
+            their own sign-in services.
         </p>
         <p>
             We use your email address to send verification codes, security
@@ -152,11 +154,10 @@
             name a reporter in our explanation only when strictly necessary.
         </p>
         <p>
-            After human review finds repeated infringement, we may use limited,
-            non-reversible identifiers derived from your sign-in details to
-            temporarily block matching registrations. Copyright strikes last up
-            to three years from the notice. A successful challenge reverses the
-            strike.
+            After human review finds repeated infringement, we may keep a coded
+            form of your sign-in details to temporarily block new registrations
+            that match them. Copyright strikes last up to three years from the
+            notice. A successful challenge reverses the strike.
         </p>
     </section>
 

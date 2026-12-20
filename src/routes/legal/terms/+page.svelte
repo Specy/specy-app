@@ -12,9 +12,9 @@
     <section id="operator">
         <h2>What these Terms cover</h2>
         <p>
-            These Terms cover specy.app and your account at accounts.specy.app.
-            For help, email <a href="mailto:support@specy.app"
-                >support@specy.app</a
+            These Terms cover specy.app, our apps and your account at
+            accounts.specy.app. For help, email <a
+                href="mailto:support@specy.app">support@specy.app</a
             >. Our
             <a href={resolve('/legal/privacy', {})}
                 >Privacy &amp; Cookie Policy</a
@@ -86,17 +86,20 @@
         <p>
             We do not approve content before people share or publish it. Our
             checks and moderation do not mean we have approved a piece of
-            content or confirmed that it is accurate or lawful. A disagreement
-            about content between you and someone else is between the two of
-            you, though you can
-            <a href={resolve('/legal/copyright', {})}>report the content</a> to us.
+            content or confirmed that it is accurate or lawful. If you think
+            someone’s content breaks the law or these Terms, for example by
+            copying your song, you can
+            <a href={resolve('/legal/copyright', {})}>report it to us</a>. Other
+            disagreements about content are for you and the other person to sort
+            out.
         </p>
         <p>
             We may use automated checks on display names before apps show them.
             You can edit a refused name or <a
                 href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
-            >. We may restrict content that breaks these rules. Individual apps
+            >. We may restrict content while we look into a report, or when we
+            reasonably believe it breaks these rules or the law. Individual apps
             may also explain app-specific moderation rules in their own terms.
         </p>
         <p>
@@ -131,11 +134,11 @@
     <section id="donations">
         <h2>Donations and feedback</h2>
         <p>
-            Donations are voluntary gifts that support development. They give
-            you no extra features or access, and no right to support or to a
-            service staying available. The donation service you choose (such as
-            Ko-fi, PayPal or GitHub Sponsors) handles the payment and any refund
-            under its own terms.
+            Donations are voluntary and support development. They are not a
+            payment for anything: they give you no extra features or access, and
+            no right to support or to a service staying available. The donation
+            service you choose (such as Ko-fi, PayPal or GitHub Sponsors)
+            handles the payment and any refund under its own terms.
         </p>
         <p>
             Thank you for any feedback or ideas you send us. We can use them
