@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-18"
+    version="2026-12-20"
     title="Privacy &amp; Cookie Policy"
     description="How we handle your data on specy.app and the account site, what we keep after deletion and how to exercise your privacy rights."
 >
@@ -99,6 +99,12 @@
             >.
         </p>
         <p>We record the version of each set of Terms you accept and when.</p>
+        <p id="age">
+            Accounts are for people aged 16 or over. If you believe someone
+            under 16 has created an account, email <a
+                href="mailto:privacy@specy.app">privacy@specy.app</a
+            > so we can remove it.
+        </p>
         <p id="diagnostics">
             We record session IP addresses and browser details and log security
             events and account changes. Automated checks (such as Cloudflare

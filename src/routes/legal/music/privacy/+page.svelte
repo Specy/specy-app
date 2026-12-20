@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-18"
+    version="2026-12-20"
     title="Music Privacy Policy"
     description="What our music apps (including Genshin Music and Sky Music) store, what others can see, how usage counts and error reports work and how to get a copy of your data."
 >
@@ -47,7 +47,8 @@
         <p>
             We store data connected to your account, such as the songs and
             folders you sync, their names and changes, to keep your devices in
-            sync. Only you can access your synced items unless you share them.
+            sync. Your synced items stay private to your account unless you
+            share them.
         </p>
     </section>
 
@@ -258,8 +259,8 @@
         <p>
             If we ask you to accept updated Music Terms, you can choose
             <strong>Download my music data</strong> on that page without
-            accepting them. If you can’t access either download, <a
-                href={resolve('/legal/privacy#rights', {})}
+            accepting them. If you can’t access either download,
+            <a href={resolve('/legal/privacy#rights', {})}
                 >send a privacy request</a
             >. The account site’s download is separate.
         </p>

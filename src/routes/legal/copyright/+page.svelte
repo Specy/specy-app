@@ -4,7 +4,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-18"
+    version="2026-12-20"
     title="Copyright &amp; Legal Takedown"
     description="Report copyright infringement or other illegal content without an account. Learn how to challenge a decision and how copyright strikes work."
 >
@@ -70,6 +70,12 @@
             Articles 3 to 7 of Directive 2011/93/EU, you can leave out your name
             and contact details. We still see the email address you send from.
             You can use one that does not identify you.
+        </p>
+        <p>
+            You are responsible for the accuracy of your report. A report you
+            know to be false can make you liable for the harm it causes. If
+            someone often sends clearly unfounded reports, we may stop handling
+            their reports for a while, after warning them.
         </p>
         <p>
             Leave out unrelated personal information. Do not attach abusive
@@ -163,10 +169,10 @@
         </p>
         <p>
             At three active strikes, a person reviews the takedowns and
-            challenges. We only suspend or close your whole account after a
-            human review finds repeated or serious violations. If we find
-            repeated infringement, we may temporarily block new registrations
-            using matching sign-in details.
+            challenges. For copyright strikes, we only suspend or close your
+            whole account after that review finds repeated or serious
+            violations. If we find repeated infringement, we may temporarily
+            block new registrations using matching sign-in details.
         </p>
     </section>
 

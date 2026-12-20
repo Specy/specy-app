@@ -5,9 +5,9 @@
 </script>
 
 <LegalPage
-    version="2026-12-18"
+    version="2026-12-20"
     title="Terms of Service"
-    description="The rules for using specy.app and your account, when app terms apply and how to download your data or close your account."
+    description="The rules for using specy.app and your account, what we are responsible for, when app terms apply and how to download your data or close your account."
 >
     <section id="operator">
         <h2>What these Terms cover</h2>
@@ -38,8 +38,22 @@
             automatically.
         </p>
         <p>
+            If you are under 18, ask a parent or guardian to read these Terms
+            and agree to them with you.
+        </p>
+        <p>
             Keep your sign-in details secure. Contact support if someone else
             uses your account.
+        </p>
+    </section>
+
+    <section id="acceptable-use">
+        <h2>Using our services</h2>
+        <p>
+            Use our sites, apps and your account only in ways the law allows. Do
+            not try to break or overload our services, get around their security
+            or limits, or access other people’s accounts or data. Do not create
+            accounts with bots or scripts.
         </p>
     </section>
 
@@ -65,14 +79,68 @@
             account.
         </p>
         <p>
+            You are responsible for what you share or publish and for having the
+            rights to it. If your content breaks these Terms or the law and
+            someone brings a claim against us because of it, you must cover the
+            losses this causes us, as far as the law allows.
+        </p>
+        <p>
+            We do not approve content before people share or publish it. Our
+            checks and moderation do not mean we have approved a piece of
+            content or confirmed that it is accurate or lawful. A disagreement
+            about content between you and someone else is between the two of
+            you, though you can
+            <a href={resolve('/legal/copyright', {})}>report the content</a> to us.
+        </p>
+        <p>
             We may use automated checks on display names before apps show them.
             You can edit a refused name or <a
                 href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
             >. We may restrict content that breaks these rules. Individual apps
             may also explain app-specific moderation rules in their own terms.
-            We only suspend or close your whole account after a human review
-            finds repeated or serious violations.
+        </p>
+        <p>
+            When you break these rules, we only suspend or close your whole
+            account after a human review finds repeated or serious violations.
+            We can suspend an account straight away when we need to protect it
+            or our services (for example, if someone else seems to be using it)
+            or when the law requires it. We lift that suspension when its reason
+            no longer applies.
+        </p>
+    </section>
+
+    <section id="service-changes">
+        <h2>Changes to our services</h2>
+        <p>
+            We keep working on our sites and apps, so they change. We can add,
+            change, limit or remove features, and we can stop offering an app or
+            service. Our reasons include security, legal requirements, technical
+            changes, running costs, misuse and features that few people use.
+        </p>
+        <p>
+            If a change would take away your access to data you store with us,
+            we tell you beforehand where we reasonably can, so you have time to
+            download it.
+        </p>
+        <p>
+            Beta versions (at addresses that start with “beta.”) are for
+            testing. They can change, stop working or lose data at any time.
+        </p>
+    </section>
+
+    <section id="donations">
+        <h2>Donations and feedback</h2>
+        <p>
+            Donations are voluntary gifts that support development. They give
+            you no extra features or access, and no right to support or to a
+            service staying available. The donation service you choose (such as
+            Ko-fi, PayPal or GitHub Sponsors) handles the payment and any refund
+            under its own terms.
+        </p>
+        <p>
+            If you send us feedback or ideas, we can use them to improve our
+            services without owing you anything.
         </p>
     </section>
 
@@ -104,15 +172,61 @@
         </p>
     </section>
 
+    <section id="liability">
+        <h2>What we are responsible for</h2>
+        <p>
+            We work to keep our sites and apps running and your data safe, but
+            we provide them as they are. We do not promise that they will always
+            be available or free of errors, that they will suit a particular
+            purpose or that data you store with us will never be lost. Keep your
+            own copies of anything you would not want to lose, for example by
+            downloading your data.
+        </p>
+        <p>Where the law allows, we are not liable for:</p>
+        <ul>
+            <li>
+                other people’s content, including what they share or publish in
+                our apps
+            </li>
+            <li>
+                services we do not run, such as third-party sign-in providers,
+                embedded content, linked sites and donation services
+            </li>
+            <li>
+                interruptions, errors, lost data and changes to our services,
+                including the end of a feature or app
+            </li>
+            <li>
+                indirect losses (such as lost income or opportunities) and
+                losses we could not reasonably have foreseen
+            </li>
+        </ul>
+        <p>
+            We remain liable for intentional misconduct, gross negligence, death
+            or personal injury we cause and any liability the law prevents us
+            from limiting.
+        </p>
+    </section>
+
     <section id="law">
         <h2>Which laws apply</h2>
         <p>
             Italian law and applicable EU law govern these Terms. You keep all
-            mandatory consumer protections and rights to go to court. Where the
-            law allows, we exclude liability for other people’s content and
-            interruptions beyond our reasonable control. We remain liable for
-            intentional misconduct, gross negligence and any liability the law
-            prevents us from limiting.
+            mandatory consumer protections and rights to go to court. If you are
+            a consumer, you can also bring a claim in the courts where you live.
+            For anyone else, the Italian courts decide disputes about these
+            Terms.
+        </p>
+        <p>
+            If a court finds part of these Terms invalid, the rest still
+            applies. If we move our services to a company or another operator,
+            these Terms move with them. We tell you beforehand, and your rights
+            stay the same.
+        </p>
+        <p>
+            We write these Terms in English. If we provide a translation, the
+            English text applies where the two differ, unless the law where you
+            live says otherwise.
         </p>
     </section>
 </LegalPage>

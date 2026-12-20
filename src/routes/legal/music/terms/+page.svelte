@@ -4,7 +4,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-18"
+    version="2026-12-20"
     title="Music Terms"
     description="How to use our music apps (such as Genshin Music and Sky Music) and the free Song Library, including what you can share, publish and remix."
 >
@@ -12,7 +12,8 @@
         Our music apps (including Genshin Music and Sky Music) are independent
         fan projects and are not affiliated with game publishers such as
         HoYoverse or thatgamecompany. Game names and trademarks belong to their
-        owners.
+        owners. We may have to change or withdraw an app, a feature or songs if
+        a game publisher or rights holder asks us to, or if the law requires it.
     </p>
     <p>
         The Music Terms apply to our music apps alongside the <a
@@ -30,8 +31,14 @@
         <p>
             You can keep songs and other data on your device without an account.
             When you sign in and save songs or other data to your account, you
-            let us store and sync them across your devices. Only you can open
-            them unless you share them.
+            let us store and sync them across your devices. They stay private to
+            your account unless you share them.
+        </p>
+        <p>
+            Keep your own copies of the songs you care about. Songs kept only on
+            your device can be lost if your browser clears the site’s data, and
+            we cannot promise that synced songs will never be lost. You can
+            download your songs in the app.
         </p>
         <p>
             Before sharing a link, make sure you have the rights to let us
@@ -87,7 +94,9 @@
                 You let us host, display, play, convert between supported games,
                 distribute and analyse the song (for example, for search,
                 previews, moderation, statistics and improving our apps) while
-                it remains published in the Library.
+                it remains published in the Library. We can also keep a copy
+                while the song is hidden or while we need it to handle a report,
+                legal claim or dispute.
             </li>
             <li>
                 You let other players download, play, practise, convert between
@@ -109,6 +118,12 @@
 
     <section id="moderation">
         <h2>What we check and when we intervene</h2>
+        <p>
+            Songs appear in the Library as soon as they are published. We do not
+            review them first, and our checks do not mean we have approved a
+            song or confirmed who holds its rights. Songs, credits and remix
+            links come from the people who publish them and can be wrong.
+        </p>
         <p>
             Publish only playable songs made for the right game. We may refuse
             or remove unsupported formats, broken or empty files, duplicates and

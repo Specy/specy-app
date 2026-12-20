@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { resolve } from '$app/paths';
     import Seo from '$cmp/Seo.svelte';
     import AppLinkCard from '$cmp/AppLinkCard.svelte';
     import BeatingHeart from '$cmp/BeatingHeart.svelte';
@@ -92,6 +93,13 @@
                     </li>
                 {/each}
             </ul>
+            <p class="donate-note">
+                A donation is a voluntary gift and doesn’t unlock anything. The
+                service you donate through handles the payment and any refund.
+                See the <a href={resolve('/legal/terms#donations', {})}
+                    >Terms of Service</a
+                >.
+            </p>
         </div>
         <div class="thanks">
             <span class="thanks-heart"
@@ -269,6 +277,17 @@
         font-size: 0.85rem;
         color: #9a9aab;
         word-break: break-all;
+    }
+    .donate-note {
+        margin-top: 1rem;
+        font-size: 0.85rem;
+        line-height: 1.55;
+        color: #9a9aab;
+        a {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 0.15em;
+        }
     }
     .link-external {
         display: flex;
