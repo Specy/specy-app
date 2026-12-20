@@ -73,10 +73,7 @@
         </p>
         <p>
             You are responsible for the accuracy of your report. A report you
-            know to be false can make you liable for the harm it causes. If
-            someone often sends clearly unfounded reports, we may warn them and
-            then deal with their reports after other people’s for a while. We
-            still act on any report that shows illegal content.
+            know to be false can make you liable for the harm it causes.
         </p>
         <p>
             Leave out unrelated personal information. Do not attach abusive
@@ -159,7 +156,7 @@
             error message and evidence (such as permission to use the material).
             Tell us if you believe a legal exception applies. A person reads
             your request and emails you the decision. The restriction stays in
-            place until then. You can also go to court about a decision.
+            place until then.
         </p>
     </section>
 
