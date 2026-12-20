@@ -60,9 +60,9 @@
             <li>
                 To run, improve and secure our services, understand how our apps
                 are used, prevent abuse and repeat infringement, answer
-                messages, fix errors, record the Terms you accepted and defend
-                legal claims: our legitimate interests, where your rights do not
-                outweigh them.
+                messages, fix errors, resolve disputes about content, record the
+                Terms you accepted and defend legal claims: our legitimate
+                interests, where your rights do not outweigh them.
             </li>
         </ul>
     </section>
@@ -149,6 +149,10 @@
             >) explain where app data is stored.
         </p>
         <p>
+            Zoho hosts the mailbox that receives email sent to our addresses
+            (such as support@specy.app, privacy@specy.app and legal@specy.app).
+        </p>
+        <p>
             Cloudflare processes data under its <a
                 href="https://www.cloudflare.com/cloudflare-customer-dpa/"
                 >Customer Data Processing Addendum</a
@@ -164,10 +168,12 @@
             information to investigate <a href={resolve('/legal/copyright', {})}
                 >reports and challenges</a
             >, resolve disputes, defend claims and meet legal obligations. We
-            name a reporter in our explanation only when strictly necessary. We
-            may share report details with the other side of a dispute when that
-            is needed to settle it, and with courts or authorities when the law
-            requires it.
+            tell the person reported what the report is about. We name the
+            reporter only when strictly necessary, for example when a rights
+            holder’s identity is needed to judge a challenge. We give a reporter
+            the account details of the person they reported only if a court or
+            authority orders it. We share report details with courts or
+            authorities when the law requires it.
         </p>
         <p>
             After human review finds repeated infringement, we may keep a coded

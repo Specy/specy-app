@@ -111,8 +111,8 @@
             a human review finds repeated or serious violations. A suspended
             account keeps its data, and you can still ask for a copy of it or
             ask us to delete it. We can suspend an account straight away when we
-            need to protect it or our services (for example, if someone else
-            seems to be using it) or when the law requires it. We lift that
+            need to protect it or our services (for example, if we think someone
+            else has taken it over) or when the law requires it. We lift that
             suspension when its reason no longer applies.
         </p>
     </section>

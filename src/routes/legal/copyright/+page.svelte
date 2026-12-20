@@ -119,10 +119,11 @@
             We can end a shared link, remove or hide published content, or
             restrict a profile or account. Hidden content stays out of public
             view until we restore it. An ended link cannot be restored. If we
-            remove content for copyright infringement, we also review related
-            published copies or derivative works (such as remixes) to see which
-            use the disputed material and whether they have independent
-            permission or a legal exception.
+            remove content for copyright infringement, we may also review
+            related published copies or derivative works (such as remixes) to
+            see which use the disputed material and whether they have
+            independent permission or a legal exception. To make sure a copy is
+            removed, include its link in your report.
         </p>
         <p>
             We explain restrictions in the app or in a refusal message where
@@ -136,8 +137,11 @@
             Our statement of reasons explains what we restricted, where and for
             how long, the facts, the law or rule involved and how to challenge
             the decision. It says whether we acted on a report or our own
-            investigation and whether we used automated tools. We identify a
-            reporter only when strictly necessary.
+            investigation and whether we used automated tools. We name the
+            reporter only when strictly necessary, for example when a rights
+            holder’s identity is needed to judge a challenge. We give a reporter
+            the account details of the person they reported only if a court or
+            authority orders it.
         </p>
     </section>
 

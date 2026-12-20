@@ -110,16 +110,19 @@
                 and distribute the song, and process it to run the Library (for
                 example, for search, previews, moderation and statistics), while
                 it remains published in the Library. Our service providers can
-                do these things for us. We can also keep a copy while the song
-                is hidden or while we need it to handle a report, legal claim or
-                dispute.
+                do these things for us. If you take the song down, we can keep
+                hosting remixes already published, including the parts of your
+                song they use. We can also keep a copy while the song is hidden
+                or while we need it to handle a report, legal claim or dispute.
             </li>
             <li>
                 You let other players download, play, practise, convert between
-                supported games and remix the song in the apps. They can publish
-                remixes in the Library if they meet these Terms and have
-                permission for any part that was not yours to give (for example,
-                the music your arrangement is based on).
+                supported games and remix the song in the apps. For their own
+                use, they can also export it (for example, to MIDI or audio
+                files) and print its sheet. They can publish remixes in the
+                Library if they meet these Terms and have permission for any
+                part that was not yours to give (for example, the music your
+                arrangement is based on).
             </li>
         </ul>
         <p>
@@ -128,10 +131,10 @@
             and can keep remixes they already made. Remixes already published in
             the Library stay there, with the permission you gave for them. After
             that, making a new remix or publishing one needs your permission. If
-            we remove a song for copyright infringement, we review related
-            remixes and copies in the Library. Only someone who holds the rights
-            can give permission to remix. If the person who published a song did
-            not hold them, remixes of it can be taken down too.
+            we remove a song for copyright infringement, we may also review
+            related remixes and copies in the Library. Only someone who holds
+            the rights can give permission to remix. If the person who published
+            a song did not hold them, remixes of it can be taken down too.
         </p>
     </section>
 
