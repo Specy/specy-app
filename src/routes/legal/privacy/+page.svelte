@@ -153,6 +153,7 @@
         <p>
             Zoho hosts the mailbox that receives email sent to our addresses
             (such as support@specy.app, privacy@specy.app and legal@specy.app).
+            Zoho stores that mailbox in the EU.
         </p>
         <p>
             Cloudflare processes data under its <a
