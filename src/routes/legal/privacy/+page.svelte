@@ -12,9 +12,9 @@
     <section id="controller">
         <h2>Who is responsible for your data?</h2>
         <p>
-            Specy is the name used by Enrico Menichelli, based in Italy, who is
-            responsible for your data on specy.app and accounts.specy.app (the
-            “data controller” under EU law). Email <a
+            Specy is the online name of Enrico Menichelli, who runs these
+            services from Italy and is responsible for your data on specy.app
+            and accounts.specy.app (the “data controller” under EU law). Email <a
                 href="mailto:privacy@specy.app">privacy@specy.app</a
             >
             about privacy or <a href="#rights">request a copy of your data</a>.
@@ -61,8 +61,9 @@
                 To run, improve and secure our services, understand how our apps
                 are used, prevent abuse and repeat infringement, answer
                 messages, fix errors, resolve disputes about content, record the
-                Terms you accepted and defend legal claims: our legitimate
-                interests, where your rights do not outweigh them.
+                Terms you accepted, defend legal claims and move our services to
+                a new operator: our legitimate interests, where your rights do
+                not outweigh them.
             </li>
         </ul>
     </section>
@@ -76,11 +77,12 @@
             protect the site.
         </p>
         <p>
-            Some blog posts show demos from our other sites, or from third-party
-            sites (such as CodePen). A third-party demo loads only when you
-            choose to load it. The site that hosts a demo then receives your IP
-            address and browser details. Third-party demos may set cookies under
-            their own privacy policies (for example, <a
+            Some blog posts show demos from our other sites (rooc.specy.app,
+            liquid-glass.specy.app and gen-animation.pages.dev), or from
+            third-party sites (such as CodePen). A third-party demo loads only
+            when you choose to load it. The site that hosts a demo then receives
+            your IP address and browser details. Third-party demos may set
+            cookies under their own privacy policies (for example, <a
                 href="https://blog.codepen.io/legal/privacy-policy/"
                 >CodePen’s privacy policy</a
             >). Following a donation link takes you to a third-party service
@@ -179,7 +181,8 @@
             After human review finds repeated infringement, we may keep a coded
             form of your sign-in details to block new registrations that match
             them for up to three years. Copyright strikes last up to three years
-            from the notice. A successful challenge reverses the strike.
+            from the date of the report. A successful challenge reverses the
+            strike.
         </p>
     </section>
 
@@ -187,10 +190,10 @@
         <h2>How long we keep your data</h2>
         <p>
             We keep account details while your account is open. We may close
-            accounts that have not been signed in to for more than three years.
-            We email you first, so you can keep the account by signing in. When
-            you close your account, it closes immediately and content you
-            published is hidden. We delete the account after a grace period
+            accounts that have not been used for more than three years. We email
+            you at least 30 days before, so you can keep the account by signing
+            in. When you close your account, it closes immediately and content
+            you published is hidden. We delete the account after a grace period
             (currently 14 days), unless you sign in at the account site during
             that time to cancel. See the relevant app privacy policy (such as
             the <a href={resolve('/legal/music/privacy#retention', {})}
@@ -214,12 +217,12 @@
         </ul>
         <p>
             Security and legal records can survive account deletion. We keep
-            routine security and account logs for up to 12 months, and
-            moderation, takedown and registration-block records for up to three
-            years. We keep support and privacy emails and attachments for as
-            long as needed to handle your request (typically up to two years),
-            and legal or copyright correspondence for up to three years, or
-            longer where required for an active dispute or legal duty.
+            routine security and account logs for up to 12 months, and records
+            of takedowns, strikes, suspensions and registration blocks for up to
+            three years. We keep support and privacy emails and attachments for
+            as long as needed to handle your request (typically up to two
+            years), and legal or copyright correspondence for up to three years,
+            or longer where required for an active dispute or legal duty.
         </p>
     </section>
 
@@ -267,7 +270,8 @@
         <p>
             We update the version date above when we change this policy. If our
             services move to a company or another operator, your data moves with
-            them, and we tell you beforehand.
+            them. We tell you beforehand so you can download your data or close
+            your account first.
         </p>
     </section>
 </LegalPage>

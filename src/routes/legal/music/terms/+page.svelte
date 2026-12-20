@@ -17,10 +17,12 @@
     <p>
         The Music Terms apply to our music apps alongside the <a
             href={resolve('/legal/terms', {})}>Terms of Service</a
-        >. We ask you to accept these Terms once when you sign in. If they
-        change, we ask again at your next sign-in. If you decline, you can still
-        use our music apps signed out. Songs you published and links you shared
-        stay as they are until you remove them: to do that, email
+        >. If these Music Terms and the Terms of Service say different things,
+        these Music Terms apply to our music apps. We ask you to accept these
+        Terms the first time you sign in to a music app. If they change, we ask
+        again at your next sign-in. If you decline, you can still use our music
+        apps signed out. Songs you published and links you shared stay online
+        until you remove them. Since you cannot sign in to remove them, email
         <a href="mailto:support@specy.app">support@specy.app</a>
         or close your account. See
         <a href={resolve('/legal/music/privacy#download', {})}
@@ -45,10 +47,12 @@
         <p>
             Before sharing a link, make sure you have the rights to let us
             deliver what you share (such as a song or arrangement) to anyone
-            with the link. You let recipients access the current version,
-            including later edits, and save a copy on their device. Sharing a
-            link does not give recipients permission to republish or
-            redistribute it.
+            with the link. You let us store and deliver what you share to anyone
+            with the link while the link works. You let recipients access the
+            current version, including later edits, and save a copy on their
+            device. Sharing a link does not give recipients permission to
+            republish or redistribute it. A shared link can be reported for
+            copyright like a published song.
         </p>
         <p>
             To end the link, stop sharing, delete the shared item or move it so
@@ -86,12 +90,14 @@
         </p>
         <p>
             Publish only music you are allowed to share publicly. That covers
-            songs you wrote yourself, music no longer under copyright (such as
-            old classical and traditional pieces), and music whose owner allows
-            it, for example through a licence or a published fan content policy.
-            For anything else, such as a cover of a commercial song, you need
-            the owner’s permission. Crediting an artist alone gives you no
-            permission.
+            songs you wrote yourself. It also covers music no longer under
+            copyright (such as old classical and traditional pieces), as long as
+            you did not copy a modern edition or someone else’s arrangement. You
+            can also publish music whose owner allows you to share it, for
+            example through a licence or a published fan content policy that
+            covers sharing the music. For anything else, such as a cover of a
+            commercial song, you need the owner’s permission. Crediting an
+            artist alone gives you no permission.
         </p>
         <p>
             You must hold the rights or permission to publish every part,
@@ -100,9 +106,10 @@
             you wrote stays yours, and other people’s music stays theirs.
         </p>
         <p>
-            Both licences are worldwide, non-exclusive and royalty-free. Uses
-            beyond those listed below require separate permission unless the law
-            allows them.
+            Both licences are worldwide, non-exclusive and royalty-free. They
+            apply everywhere, we pay nothing for them, and you can still share
+            or license your song anywhere else. Uses beyond those listed below
+            require separate permission unless the law allows them.
         </p>
         <ul>
             <li>
@@ -130,8 +137,10 @@
             already downloaded it can keep playing and practising their copy,
             and can keep remixes they already made. Remixes already published in
             the Library stay there, with the permission you gave for them. After
-            that, making a new remix or publishing one needs your permission. If
-            we remove a song for copyright infringement, we may also review
+            that, making a new remix or publishing one needs your permission.
+        </p>
+        <p>
+            If we remove a song for copyright infringement, we may also review
             related remixes and copies in the Library. Only someone who holds
             the rights can give permission to remix. If the person who published
             a song did not hold them, remixes of it can be taken down too.
@@ -164,14 +173,15 @@
             You can
             <a href={resolve('/legal/copyright#illegal-content', {})}
                 >report content</a
-            >
-            or
+            >. If we restricted something of yours, you can
             <a href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
-            >, even without a notice.
+            >
+            even if we sent you no message. At
             <a href={resolve('/legal/copyright#repeat-infringement', {})}
-                >Three active copyright strikes</a
-            >, or fewer in serious cases, lead to a review by a person.
+                >three active copyright strikes</a
+            >, or sooner when infringement is serious or large in scale, a
+            person reviews the takedowns and challenges.
         </p>
     </section>
 </LegalPage>

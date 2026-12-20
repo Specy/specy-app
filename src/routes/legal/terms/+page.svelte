@@ -12,8 +12,8 @@
     <section id="operator">
         <h2>What these Terms cover</h2>
         <p>
-            Specy is the name used by Enrico Menichelli, based in Italy, who
-            runs these services. These Terms cover specy.app, our apps and your
+            Specy is the online name of Enrico Menichelli, who runs these
+            services from Italy. These Terms cover specy.app, our apps and your
             account at accounts.specy.app. For help, email <a
                 href="mailto:support@specy.app">support@specy.app</a
             >. Our
@@ -39,9 +39,9 @@
             automatically.
         </p>
         <p>
-            We may close accounts that have not been signed in to for more than
-            three years. We email you first, so you can keep the account by
-            signing in.
+            We may close accounts that have not been used for more than three
+            years. We email you at least 30 days before, so you can keep the
+            account by signing in.
         </p>
         <p>
             Keep your sign-in details secure. Contact support if someone else
@@ -77,10 +77,10 @@
             These rules cover your display name and anything you share or
             publish. Respect copyright, trademarks and privacy. Do not
             impersonate others, harass people, post hate speech, run scams or
-            share phishing links. Do not post sexual or graphic violent content,
-            spam or advertising, or links to harmful software. Do not post
-            anything that puts children at risk. Do not bypass restrictions with
-            another account.
+            share phishing links. Do not post sexually explicit or graphically
+            violent content, spam or unrelated advertising, or links to harmful
+            software. Do not post anything that puts children at risk. Do not
+            bypass restrictions with another account.
         </p>
         <p>
             You are responsible for what you share or publish and for having the
@@ -93,9 +93,9 @@
             content or confirmed that it is accurate or lawful. If you think
             someone’s content breaks the law or these Terms, for example by
             copying your song, you can
-            <a href={resolve('/legal/copyright', {})}>report it to us</a>. Other
-            disagreements about content are for you and the other person to sort
-            out.
+            <a href={resolve('/legal/copyright', {})}>report it to us</a>.
+            Disagreements that don’t involve the law or these Terms are for you
+            and the other person to sort out.
         </p>
         <p>
             We may use automated checks on display names before apps show them.
@@ -107,8 +107,9 @@
             may also explain app-specific moderation rules in their own terms.
         </p>
         <p>
-            When you break these rules, we only suspend your whole account after
-            a human review finds repeated or serious violations. A suspended
+            If you break these rules, we suspend your whole account only after a
+            person reviews it and finds repeated or serious violations. The
+            decision tells you how long the suspension lasts. A suspended
             account keeps its data, and you can still ask for a copy of it or
             ask us to delete it. We can suspend an account straight away when we
             need to protect it or our services (for example, if we think someone
@@ -141,9 +142,9 @@
         <p>
             Donations are voluntary and support development. They are not a
             payment for anything: they give you no extra features or access, and
-            no right to support or to a service staying available. The donation
-            service you choose (such as Ko-fi, PayPal or GitHub Sponsors)
-            handles the payment and any refund under its own terms.
+            no right to extra help from us or to a service staying available.
+            The donation service you choose (such as Ko-fi, PayPal or GitHub
+            Sponsors) handles the payment and any refund under its own terms.
         </p>
         <p>
             Thank you for any feedback or ideas you send us. We can use them
@@ -211,8 +212,8 @@
         <p>
             We remain liable for intentional misconduct, gross negligence, death
             or personal injury we cause and any liability the law prevents us
-            from limiting. If you are a consumer, nothing in this section limits
-            rights the law gives you.
+            from limiting. If you are a consumer, this section does not take
+            away rights that consumer law does not let us limit.
         </p>
     </section>
 

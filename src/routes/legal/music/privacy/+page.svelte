@@ -10,9 +10,9 @@
     description="What our music apps (including Genshin Music and Sky Music) store, what others can see, how usage counts and error reports work and how to get a copy of your data."
 >
     <p>
-        Specy is responsible for your data in our music apps (including Genshin
-        Music and Sky Music) and their shared Song Library (the “data
-        controller” under EU law). The <a href={resolve('/legal/privacy', {})}
+        Specy is responsible for your data (the “data controller” under EU law)
+        in our music apps (including Genshin Music and Sky Music) and their
+        shared Song Library. The <a href={resolve('/legal/privacy', {})}
             >Privacy &amp; Cookie Policy</a
         >
         covers your account, our legal reasons for using data and
@@ -66,9 +66,10 @@
         <p>
             Anyone with a shared link can view or use the latest version of what
             you shared (for example, play a song) without signing in. They can
-            also save a copy on their device. If your music profile is public,
-            shared links (including older ones) may show your public handle.
-            Search engines may list links posted publicly.
+            also save a copy on their device. Publishing a song or setting up a
+            public profile makes your music profile public. If your music
+            profile is public, shared links (including older ones) may show your
+            public handle. Search engines may list links posted publicly.
         </p>
         <p>
             If you were the last person to edit a song’s notes, copies you
@@ -84,13 +85,11 @@
             people’s devices. Sharing again creates a new link.
         </p>
         <p>
-            Publishing a song or setting up a public profile makes your music
-            profile public. Visitors can see your public profile details (such
-            as your handle, display name, picture, description and links). The
-            Library shows published files, notes, titles, artists or sources and
-            descriptions. We record review scores and, when you’re signed in,
-            downloads and their dates, which contribute to public scores and
-            counts.
+            Visitors can see your public profile details (such as your handle,
+            display name, picture, description and links). The Library shows
+            published files, notes, titles, artists or sources and descriptions.
+            We record review scores and, when you’re signed in, downloads and
+            their dates, which contribute to public scores and counts.
         </p>
     </section>
 
@@ -113,18 +112,20 @@
             We may limit how many different Library songs you can open each day.
             The limit is there to stop bulk copying. If you often reach it or
             come close, we may lower your limit for a while or ask a person to
-            check the account for misuse. We keep that note for up to 90 days.
+            check the account for misuse. We keep a record of this for up to 90
+            days.
         </p>
         <p>
             To track this limit, we temporarily record which Library songs an
-            account or network opens each day and clear those daily counts
-            shortly after the day ends.
+            account or internet connection opens each day and clear those daily
+            counts shortly after the day ends.
         </p>
         <p>
-            If your network reaches a limit while you’re signed out, we use a
-            temporary identifier for up to 14 days to count repeat occurrences
-            (server logs can match it to your network for up to 7 days). After
-            that, we may keep anonymous daily totals for up to 90 days.
+            If your internet connection reaches a limit while you’re signed out,
+            we use a temporary code for up to 14 days to count repeat
+            occurrences (server logs can match it to your internet connection
+            for up to 7 days). After that, we may keep anonymous daily totals
+            for up to 90 days.
         </p>
         <p>
             Automated checks (such as Cloudflare Turnstile) may verify your

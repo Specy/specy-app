@@ -850,7 +850,7 @@ const projectList = [
     */
     {
         title: 'Conway generator',
-        description: "An app to create backgrounds with Conway's game of life",
+        description: "An app to create backgrounds with Conway's Game of Life",
         image: '/images/logo.png',
         url: 'https://conway-generator.specy.app',
         github: '',
@@ -860,7 +860,7 @@ const projectList = [
     },
     {
         title: 'Portfolio',
-        description: 'My portfolio website where i list what i made',
+        description: 'My portfolio website where I list what I made',
         image: '/images/logo.png',
         url: 'https://portfolio.specy.app',
         github: '',

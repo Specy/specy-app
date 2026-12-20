@@ -43,7 +43,7 @@
             under Article 16 of the
             <a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
                 >EU Digital Services Act (DSA)</a
-            >, include these four details.
+            >, include at least these four details.
         </p>
         <ol>
             <li>
@@ -116,14 +116,16 @@
             automated tools to process the report or decide the outcome.
         </p>
         <p>
-            We can end a shared link, remove or hide published content, or
-            restrict a profile or account. Hidden content stays out of public
-            view until we restore it. An ended link cannot be restored. If we
-            remove content for copyright infringement, we may also review
-            related published copies or derivative works (such as remixes) to
-            see which use the disputed material and whether they have
-            independent permission or a legal exception. To make sure a copy is
-            removed, include its link in your report.
+            We can end a shared link, remove or hide published content, or limit
+            what a profile or account can do. We suspend a whole account only as
+            our <a href={resolve('/legal/terms#moderation', {})}>Terms</a> describe.
+            Hidden content stays out of public view until we restore it. An ended
+            link cannot be restored. If your challenge succeeds, you can share the
+            item again to get a new link. If we remove content for copyright infringement,
+            we may also review related published copies or derivative works (such
+            as remixes) to see which use the disputed material and whether they have
+            independent permission or a legal exception. To make sure a copy is removed,
+            include its link in your report.
         </p>
         <p>
             We explain restrictions in the app or in a refusal message where
@@ -152,8 +154,9 @@
                 href="mailto:legal@specy.app?subject=Request%20for%20human%20review"
                 >Email a request for human review</a
             > if we rejected your report, refused text automatically, ended a link,
-            restricted content or your account, or added a strike. You can ask even
-            if you received no notice.
+            restricted content or your account, limited or blocked your access to
+            the Library, blocked a new registration, or added a strike. You can ask
+            even if you received no notice.
         </p>
         <p>
             Explain what we got wrong. Include relevant links, any notice or
@@ -172,8 +175,8 @@
             strike, even if the report names several of that account’s items. A
             report against a song does not by itself give a strike to people who
             remixed it. We tell you your strike count and how to challenge the
-            decision. A strike stays active for up to three years from the
-            notice. We reverse it if your challenge succeeds.
+            decision. A strike stays active for up to three years from the date
+            of the report. We reverse it if your challenge succeeds.
         </p>
         <p>
             At three active strikes, or sooner when infringement is serious or
