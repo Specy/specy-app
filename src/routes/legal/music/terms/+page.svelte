@@ -82,12 +82,22 @@
         <h2>Publishing songs and remixes</h2>
         <p>
             Publishing creates a public copy. Later edits to your own song do
-            not change it until you publish again. You must hold the rights or
-            permission to publish every part, including the underlying music and
-            arrangement, and to grant both licences below. Crediting an artist
-            alone gives you no permission. Publishing does not change who owns a
-            song: a song you wrote stays yours, and other people’s music stays
-            theirs.
+            not change it until you publish again.
+        </p>
+        <p>
+            Publish only music you are allowed to share publicly. That covers
+            songs you wrote yourself, music no longer under copyright (such as
+            old classical and traditional pieces), and music whose owner allows
+            it, for example through a licence or a published fan content policy.
+            For anything else, such as a cover of a commercial song, you need
+            the owner’s permission. Crediting an artist alone gives you no
+            permission.
+        </p>
+        <p>
+            You must hold the rights or permission to publish every part,
+            including the underlying music and arrangement, and to grant both
+            licences below. Publishing does not change who owns a song: a song
+            you wrote stays yours, and other people’s music stays theirs.
         </p>
         <p>
             Both licences are worldwide, non-exclusive and royalty-free. Uses

@@ -179,12 +179,14 @@
     <section id="retention">
         <h2>How long we keep your data</h2>
         <p>
-            We keep account details while your account is open. When you close
-            your account, it closes immediately and content you published is
-            hidden. We delete the account after a grace period (currently 14
-            days), unless you sign in at the account site during that time to
-            cancel. See the relevant app privacy policy (such as the <a
-                href={resolve('/legal/music/privacy#retention', {})}
+            We keep account details while your account is open. We may close
+            accounts that have not been signed in to for more than three years.
+            We email you first, so you can keep the account by signing in. When
+            you close your account, it closes immediately and content you
+            published is hidden. We delete the account after a grace period
+            (currently 14 days), unless you sign in at the account site during
+            that time to cancel. See the relevant app privacy policy (such as
+            the <a href={resolve('/legal/music/privacy#retention', {})}
                 >Music Privacy Policy</a
             >) for what happens to app-specific data.
         </p>

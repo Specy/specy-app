@@ -163,10 +163,10 @@
     <section id="repeat-infringement">
         <h2>How we count copyright strikes</h2>
         <p>
-            For published content and profiles, when we accept a copyright
-            report, each account whose content it covers gets one strike, even
-            if the report names several of that account’s items. A report
-            against a song does not by itself give a strike to people who
+            For published content, profiles and shared links, when we accept a
+            copyright report, each account whose content it covers gets one
+            strike, even if the report names several of that account’s items. A
+            report against a song does not by itself give a strike to people who
             remixed it. We tell you your strike count and how to challenge the
             decision. A strike stays active for up to three years from the
             notice. We reverse it if your challenge succeeds.

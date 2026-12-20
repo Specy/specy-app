@@ -38,8 +38,9 @@
             automatically.
         </p>
         <p>
-            If you are under 18, ask a parent or guardian to read these Terms
-            and agree to them with you.
+            We may close accounts that have not been signed in to for more than
+            three years. We email you first, so you can keep the account by
+            signing in.
         </p>
         <p>
             Keep your sign-in details secure. Contact support if someone else
