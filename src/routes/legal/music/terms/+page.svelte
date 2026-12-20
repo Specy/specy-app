@@ -124,12 +124,11 @@
             </li>
             <li>
                 You let other players download, play, practise, convert between
-                supported games and remix the song in the apps. For their own
-                use, they can also export it (for example, to MIDI or audio
-                files) and print its sheet. They can publish remixes in the
-                Library if they meet these Terms and have permission for any
-                part that was not yours to give (for example, the music your
-                arrangement is based on).
+                supported games and remix the song in the apps. They can also
+                use their copy with the apps’ other features, for their own use.
+                They can publish remixes in the Library if they meet these Terms
+                and have permission for any part that was not yours to give (for
+                example, the music your arrangement is based on).
             </li>
         </ul>
         <p>

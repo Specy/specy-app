@@ -57,6 +57,12 @@
             or limits, or access other people’s accounts or data. Do not create
             accounts with bots or scripts.
         </p>
+        <p>
+            Limits apply to each person, not to each account. Do not use extra
+            accounts, or someone else’s account, to get around a limit or a
+            restriction. If you do, we may limit or suspend the accounts
+            involved.
+        </p>
     </section>
 
     <section id="apps">
@@ -107,7 +113,7 @@
             may also explain app-specific moderation rules in their own terms.
         </p>
         <p>
-            If you break these rules, we suspend your whole account only after a
+            If you break these Terms, we suspend your whole account only after a
             person reviews it and finds repeated or serious violations. The
             decision tells you how long the suspension lasts. A suspended
             account keeps its data, and you can still ask for a copy of it or
