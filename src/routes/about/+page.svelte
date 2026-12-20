@@ -71,8 +71,7 @@
     <section>
         <h2 class="section-title">Apps</h2>
         <p class="text">
-            These are the apps I work on. They're free to use and run in the
-            browser.
+            These are the apps I work on. They run in the browser.
         </p>
         <div class="apps">
             {#each appPageProjects as project, i (project.id)}

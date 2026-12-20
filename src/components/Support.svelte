@@ -21,10 +21,9 @@
         </h2>
         <div class="text">
             <p>
-                My apps are free to use, with every feature included and no
-                intrusive ads. Each app takes months of learning and
-                development, and donations go toward the time I spend building
-                them.
+                I build these apps in my own time. Each app takes months of
+                learning and development, and donations go toward the time I
+                spend building and improving them.
             </p>
             <p>
                 I'm really thankful for any help in funding the development of
