@@ -54,6 +54,11 @@
             signed in.
         </p>
         <p>
+            A video in the apps' blog plays from YouTube. Your browser contacts
+            YouTube only when you press play. YouTube then receives your IP
+            address and may set cookies.
+        </p>
+        <p>
             We store data connected to your account, such as the songs and
             folders you sync, their names and changes, to keep your devices in
             sync. Your synced items stay private to your account unless you
