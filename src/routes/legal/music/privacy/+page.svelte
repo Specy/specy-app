@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-20"
+    version="2026-12-21"
     title="Music Privacy Policy"
     description="What our music apps (including Genshin Music and Sky Music) store, what others can see, how usage counts and error reports work and how to get a copy of your data."
 >
@@ -184,7 +184,9 @@
             You can send a message without signing in. We receive your message
             and basic app details (such as the app, version and language).
             Attaching files, giving a contact email and linking your account are
-            optional.
+            optional. If you link your account, the link stays with the message
+            for as long as we keep the message, even if you delete your account
+            in the meantime.
         </p>
         <p>
             Each message automatically includes device details, such as screen
@@ -229,15 +231,14 @@
                 account for up to 7 days and are kept for up to 3 months.
             </li>
             <li>
-                <strong
-                    >Anonymous grouped error summaries and daily error counts</strong
-                >
+                <strong>Grouped error summaries and daily error counts</strong>
                 are kept for up to 13 months after the last report.
             </li>
             <li>
                 <strong>Feedback messages, files and attached errors</strong>
-                are kept for up to 12 months after a ticket is resolved or closed,
-                and for up to 24 months from the last update if left open.
+                are kept for up to 12 months from the last update to a ticket that
+                is resolved or closed, and for up to 24 months from the last update
+                to one left open.
             </li>
             <li>
                 <strong>Closed content reports</strong> are kept for up to 12 months

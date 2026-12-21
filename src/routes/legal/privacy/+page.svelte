@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-20"
+    version="2026-12-21"
     title="Privacy &amp; Cookie Policy"
     description="How we handle your data on specy.app and the account site, what we keep after deletion and how to exercise your privacy rights."
 >
@@ -110,8 +110,9 @@
             We use your email address to send verification codes, security
             alerts and important notices about your account or our services, and
             to reply if you contact us. When you sign in to an app, it receives
-            your account ID and profile details. Cookies keep you signed in and
-            remember your language. See the <a href={`${PLATFORM_URL}/privacy`}
+            your account ID and profile details. Cookies keep you signed in,
+            remember your language and remember that you have signed in from
+            this browser before. See the <a href={`${PLATFORM_URL}/privacy`}
                 >account site privacy notice</a
             >.
         </p>
