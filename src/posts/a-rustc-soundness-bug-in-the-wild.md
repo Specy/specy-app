@@ -26,7 +26,7 @@ But wait... _"The project was archived 2 years ago, last commit 4 years ago"_, o
 <AnimatedText kind="shake" text="Right??" style="font-size: 1.3rem; margin: -1rem 0" />
 
 # Implementation
-After discovering the library I immediately added it as a solver to rooc, which was as easy as [adding an adapter](https://github.com/Specy/rooc/blob/main/src/solvers/milp_solver.rs#L66)
+After discovering the library I immediately added it as a solver to rooc, which was as easy as [adding an adapter](https://github.com/Specy/rooc/blob/5af415cbf9821cc6d029679445712d7cb638acc1/src/solvers/milp_solver.rs#L66)
 that transformed a `LinearModel` into a `minilp::Problem`. 
 
 Let's see how that goes!
