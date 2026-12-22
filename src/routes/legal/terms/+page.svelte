@@ -5,10 +5,31 @@
 </script>
 
 <LegalPage
-    version="2026-12-20"
+    version="2026-12-22"
     title="Terms of Service"
     description="The rules for using specy.app and your account, what we are responsible for, when app terms apply and how to download your data or close your account."
 >
+    <section id="summary">
+        <h2>In short</h2>
+        <p>
+            This summary helps you read the Terms. The full text below is what
+            applies.
+        </p>
+        <ul>
+            <li>You must be at least 16 to have an account.</li>
+            <li>Respect other people, their privacy and their copyright.</li>
+            <li>
+                If we hide your content or suspend your account, we tell you
+                why. You can ask a person to look at the decision again.
+            </li>
+            <li>
+                Our apps can change, and we can stop offering them. Keep your
+                own copies of what matters to you.
+            </li>
+            <li>You can download your data and close your account.</li>
+        </ul>
+    </section>
+
     <section id="operator">
         <h2>What these Terms cover</h2>
         <p>
@@ -90,8 +111,9 @@
         </p>
         <p>
             You are responsible for what you share or publish and for having the
-            rights to it. If it breaks these Terms or the law, you are
-            responsible for the harm that causes, including to us.
+            rights to it. If it breaks these Terms or the law, and you knew or
+            should have known that, you are responsible for the harm it causes,
+            including to us.
         </p>
         <p>
             We do not approve content before people share or publish it. Our
@@ -115,12 +137,13 @@
         <p>
             If you break these Terms, we suspend your whole account only after a
             person reviews it and finds repeated or serious violations. The
-            decision tells you how long the suspension lasts. A suspended
-            account keeps its data, and you can still ask for a copy of it or
-            ask us to delete it. We can suspend an account straight away when we
-            need to protect it or our services (for example, if we think someone
-            else has taken it over) or when the law requires it. We lift that
-            suspension when its reason no longer applies.
+            decision tells you how long the suspension lasts, or that it lasts
+            until we lift it. A suspended account keeps its data, and you can
+            still ask for a copy of it or ask us to delete it. We can suspend an
+            account straight away when we need to protect it or our services
+            (for example, if we think someone else has taken it over) or when
+            the law requires it. We lift that suspension when its reason no
+            longer applies.
         </p>
     </section>
 
@@ -161,11 +184,12 @@
     <section id="changes">
         <h2>If the Terms change or you want to leave</h2>
         <p>
-            When these Terms change, we update the version above. You must
-            accept the new version to keep using your account across our apps.
-            If an app has its own terms and you decline an update to them, that
-            only stops you signing in to the apps covered by those terms, not
-            your account or other apps.
+            When these Terms change, we update the version above and list the
+            important changes at the top of this page. You must accept the new
+            version to keep using your account across our apps. If an app has
+            its own terms and you decline an update to them, that only stops you
+            signing in to the apps covered by those terms, not your account or
+            other apps.
         </p>
         <p>
             Even if you decline updated terms, you can still download your

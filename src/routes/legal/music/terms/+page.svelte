@@ -4,31 +4,63 @@
 </script>
 
 <LegalPage
-    version="2026-12-20"
+    version="2026-12-22"
     title="Music Terms"
     description="How to use our music apps (such as Genshin Music and Sky Music) and the free Song Library, including what you can share, publish and remix."
 >
-    <p>
-        Our music apps (including Genshin Music and Sky Music) are independent
-        fan projects and are not affiliated with game publishers such as
-        HoYoverse or thatgamecompany. Game names and trademarks belong to their
-        owners.
-    </p>
-    <p>
-        The Music Terms apply to our music apps alongside the <a
-            href={resolve('/legal/terms', {})}>Terms of Service</a
-        >. If these Music Terms and the Terms of Service say different things,
-        these Music Terms apply to our music apps. We ask you to accept these
-        Terms the first time you sign in to a music app. If they change, we ask
-        again at your next sign-in. If you decline, you can still use our music
-        apps signed out. Songs you published and links you shared stay online
-        until you remove them. Since you cannot sign in to remove them, email
-        <a href="mailto:support@specy.app">support@specy.app</a>
-        or close your account. See
-        <a href={resolve('/legal/music/privacy#download', {})}
-            >how to get your music data</a
-        >.
-    </p>
+    <section id="summary">
+        <h2>In short</h2>
+        <p>
+            This summary helps you read the Terms. The full text below is what
+            applies.
+        </p>
+        <ul>
+            <li>
+                Your songs stay private until you share a link or publish them.
+            </li>
+            <li>
+                Publish only music you wrote or are allowed to share. Most game
+                and pop music belongs to someone else.
+            </li>
+            <li>
+                Other players can download and remix what you publish. If you
+                take a song down, they keep their copies, and remixes already
+                published stay in the Library.
+            </li>
+            <li>Do not copy the Song Library in bulk.</li>
+            <li>
+                If we hide your song, we tell you why. You can ask a person to
+                look at the decision again.
+            </li>
+        </ul>
+    </section>
+
+    <section id="scope">
+        <h2>What these Terms cover</h2>
+        <p>
+            Our music apps (including Genshin Music and Sky Music) are
+            independent fan projects and are not affiliated with game publishers
+            such as HoYoverse or thatgamecompany. Game names and trademarks
+            belong to their owners.
+        </p>
+        <p>
+            The Music Terms apply to our music apps alongside the <a
+                href={resolve('/legal/terms', {})}>Terms of Service</a
+            >. If these Music Terms and the Terms of Service say different
+            things, these Music Terms apply to our music apps. We ask you to
+            accept these Terms the first time you sign in to a music app. If
+            they change, we list the important changes at the top of this page
+            and ask again at your next sign-in. If you decline, you can still
+            use our music apps signed out. Songs you published and links you
+            shared stay online until you remove them. Since you cannot sign in
+            to remove them, email
+            <a href="mailto:support@specy.app">support@specy.app</a>
+            or close your account. See
+            <a href={resolve('/legal/music/privacy#download', {})}
+                >how to get your music data</a
+            >.
+        </p>
+    </section>
 
     <section id="sharing">
         <h2>Your synced content and shared links</h2>
@@ -92,18 +124,29 @@
             Publish only music you are allowed to share publicly. That covers
             songs you wrote yourself. It also covers music no longer under
             copyright (such as old classical and traditional pieces), as long as
-            you did not copy a modern edition or someone else’s arrangement. You
-            can also publish music whose owner allows you to share it, for
-            example through a licence or a published fan content policy that
-            covers sharing the music. For anything else, such as a cover of a
-            commercial song, you need the owner’s permission. Crediting an
-            artist alone gives you no permission.
+            you did not copy a modern edition or someone else’s arrangement.
         </p>
         <p>
-            You must hold the rights or permission to publish every part,
-            including the underlying music and arrangement, and to grant both
-            licences below. Publishing does not change who owns a song: a song
-            you wrote stays yours, and other people’s music stays theirs.
+            Music from games, films, anime and commercial artists belongs to
+            someone else, even if you made the arrangement yourself. This
+            includes the music of the games our apps are made for. Publish it
+            only if its owner allows you to, for example through a licence or
+            through fan content rules that clearly cover sharing the music. Fan
+            content rules often allow only private or non-commercial use, so
+            read them first. Being a fan or crediting the artist does not give
+            you permission.
+        </p>
+        <p>
+            The law also allows some uses without permission, such as quotation,
+            criticism, review, caricature, parody and pastiche. An ordinary
+            cover or arrangement is usually none of these.
+        </p>
+        <p>
+            Apart from those uses, you must hold the rights or permission to
+            publish every part, including the underlying music and arrangement,
+            and to grant both licences below. Publishing does not change who
+            owns a song: a song you wrote stays yours, and other people’s music
+            stays theirs.
         </p>
         <p>
             Both licences are worldwide, non-exclusive and royalty-free. They
