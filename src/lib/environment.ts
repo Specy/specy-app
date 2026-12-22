@@ -25,6 +25,13 @@ export const PLATFORM_URL = IS_DEV
       ? 'https://beta.accounts.specy.app'
       : 'https://accounts.specy.app';
 
+/** The Hub's own address, for the links that need a whole one. */
+export const HUB_URL = IS_DEV
+    ? 'http://specy.localhost:3000'
+    : IS_BETA
+      ? 'https://beta.specy.app'
+      : 'https://specy.app';
+
 /** Genshin Music's address for the current environment. */
 export const GENSHIN_MUSIC_URL = IS_DEV
     ? 'http://genshin-music.specy.localhost:8603'

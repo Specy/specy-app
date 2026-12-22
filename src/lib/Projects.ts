@@ -1,4 +1,10 @@
-import { IS_BETA } from './environment';
+import {
+    ACCOUNTS_OPEN,
+    GENSHIN_MUSIC_URL,
+    HUB_URL,
+    IS_BETA,
+    SKY_MUSIC_URL,
+} from './environment';
 
 /** The schema.org `applicationCategory` values the hub's apps fall under */
 export type AppCategory =
@@ -95,6 +101,49 @@ export type LibraryData = {
     color: string;
 };
 
+/**
+ * What accounts, sync and the Song Library add to a music app's page, empty until accounts are open.
+ * `appUrl` is the app's address in the current environment.
+ */
+function musicAccounts(
+    appUrl: string,
+): Required<Pick<AppDetails, 'about' | 'features' | 'links'>> {
+    if (!ACCOUNTS_OPEN) return { about: [], features: [], links: [] };
+    return {
+        about: [
+            'Your songs are saved in your browser. You can sign in to keep songs in your account and open them on your other devices. There is a limit on how many songs an account can sync.',
+        ],
+        features: [
+            {
+                title: 'Song Library',
+                description:
+                    'Find, listen to and download songs published by other players, or publish your own.',
+            },
+            {
+                title: 'Sync and sharing',
+                description:
+                    'Sign in to sync songs between your devices or to share a song with a link.',
+            },
+            {
+                title: 'Song difficulty',
+                description:
+                    'See how hard a song is to play and what makes it difficult.',
+            },
+        ],
+        links: [
+            { label: 'Song Library', url: `${appUrl}/library` },
+            { label: 'Music Terms', url: `${HUB_URL}/legal/music/terms` },
+            {
+                label: 'Music Privacy Policy',
+                url: `${HUB_URL}/legal/music/privacy`,
+            },
+        ],
+    };
+}
+
+const skyMusicAccounts = musicAccounts(SKY_MUSIC_URL);
+const genshinMusicAccounts = musicAccounts(GENSHIN_MUSIC_URL);
+
 const projectList = [
     {
         title: 'Sky Music Nightly',
@@ -110,8 +159,9 @@ const projectList = [
         details: {
             metaTitle:
                 'Sky Music Nightly - music app for Sky: Children of the Light | Specy',
-            metaDescription:
-                'A free browser app for Sky: Children of the Light instruments, with song practice, multitrack song composition, MIDI import and sheet export.',
+            metaDescription: ACCOUNTS_OPEN
+                ? 'A browser app for Sky: Children of the Light instruments, with song practice, a multitrack composer, a library of songs by other players and MIDI import.'
+                : 'A free browser app for Sky: Children of the Light instruments, with song practice, multitrack song composition, MIDI import and sheet export.',
             tagline:
                 'A music player and composer for Sky: Children of the Light.',
             // The gold of the note and the star in the icon. Both music apps share a
@@ -121,6 +171,7 @@ const projectList = [
                 'Sky Music Nightly is a browser app for playing instruments from Sky: Children of the Light. It uses their in-game key layouts so you can learn how to play them and try it in the game. You can play with a computer keyboard, mouse, touch screen or MIDI keyboard.',
                 'It includes a song player, practice modes, a composer with multiple instrument tracks and a rhythm game with a chart editor.',
                 'You can install the app for fullscreen and offline use. The interface is available in 12 languages.',
+                ...skyMusicAccounts.about,
             ],
             audience: [
                 'Sky players learning songs for the in-game instruments',
@@ -158,7 +209,9 @@ const projectList = [
                     description:
                         'Change key bindings, create or choose a theme, connect a MIDI keyboard.',
                 },
+                ...skyMusicAccounts.features,
             ],
+            links: skyMusicAccounts.links,
             screenshots: [
                 {
                     src: '/images/apps/sky-music/01-practice.webp',
@@ -206,8 +259,9 @@ const projectList = [
         details: {
             metaTitle:
                 'Genshin Music Nightly - music app for Genshin Impact | Specy',
-            metaDescription:
-                'A free browser app for Genshin Impact instruments, including the Windsong Lyre and Floral Zither, with song practice, multitrack song composition, MIDI import and sheet export.',
+            metaDescription: ACCOUNTS_OPEN
+                ? 'A browser app for Genshin Impact instruments like the Windsong Lyre and Floral Zither, with song practice, a multitrack composer and a library of songs by other players.'
+                : 'A free browser app for Genshin Impact instruments, including the Windsong Lyre and Floral Zither, with song practice, multitrack song composition, MIDI import and sheet export.',
             tagline:
                 'A music player and composer for Genshin Impact instruments.',
             // The app's theme color, also the lyre strings in its icon
@@ -216,6 +270,7 @@ const projectList = [
                 'Genshin Music Nightly is a browser app for playing the Windsong Lyre, Floral Zither, Vintage Lyre and other Genshin Impact instruments. It uses their in-game key layouts so you can learn how to play them and try it in the game. You can play with a computer keyboard, mouse, touch screen or MIDI keyboard.',
                 'It includes a song player, practice modes, a composer with multiple instrument tracks and a rhythm game with a chart editor.',
                 'You can install the app for fullscreen and offline use, and the interface is available in 12 languages.',
+                ...genshinMusicAccounts.about,
             ],
             audience: [
                 'Genshin players learning songs for the lyre, zither and other instruments',
@@ -253,7 +308,9 @@ const projectList = [
                     description:
                         'Change key bindings, create or choose a theme, connect a MIDI keyboard.',
                 },
+                ...genshinMusicAccounts.features,
             ],
+            links: genshinMusicAccounts.links,
             screenshots: [
                 {
                     src: '/images/apps/genshin-music/01-practice.webp',
