@@ -8,6 +8,7 @@
 <script>
     import LiquidGlass from "$cmp/blog/LiquidGlass.svelte";    
     import AnimatedText from "$cmp/blog/AnimatedText.svelte";
+    import ExternalEmbed from "$cmp/blog/ExternalEmbed.svelte";
 	import FaStar from '~icons/fa-solid/star'
 
 </script>
@@ -23,7 +24,7 @@ Star it on Github!
 </LiquidGlass>
 
 
-<iframe src="https://liquid-glass.specy.app/" style="width: 100%; height: 30rem; border-radius: var(--radius-3xl);"></iframe>
+<ExternalEmbed title="Liquid glass demo" site="liquid-glass.specy.app" filesFrom="Google Fonts" height="30rem" src="https://liquid-glass.specy.app/" />
 
 
 Recently, Apple came out with its latest design system called [liquid glass](https://www.youtube.com/watch?v=jGztGfRujSE).

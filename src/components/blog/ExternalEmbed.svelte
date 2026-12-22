@@ -1,18 +1,22 @@
 <script lang="ts">
     /**
-     * A demo hosted on another company's site. It loads only when the reader asks for it, so that
-     * site receives nothing, and sets no cookie, before then.
+     * A demo that brings in another company: its site is theirs, or it loads files from them. It
+     * loads only when the reader asks for it, so that nobody receives anything, or sets a cookie,
+     * before then.
      */
     let {
         src,
         title,
         site,
+        filesFrom,
         height = '300px',
     } = $props<{
         src: string;
         title: string;
         /** The name of the site that hosts the demo, as the reader knows it */
         site: string;
+        /** For a demo on a site of ours: the companies whose files it loads */
+        filesFrom?: string;
         height?: string;
     }>();
 
@@ -24,8 +28,13 @@
 {:else}
     <div class="embed placeholder" style:min-height={height}>
         <p>
-            This demo is hosted on {site}. When you load it, {site} receives your
-            IP address and may set cookies.
+            {#if filesFrom}
+                This demo is hosted on {site} and loads files from {filesFrom}.
+                When you load it, each of them receives your IP address.
+            {:else}
+                This demo is hosted on {site}. When you load it, {site} receives your
+                IP address and may set cookies.
+            {/if}
         </p>
         <button type="button" onclick={() => (shown = true)}>
             Load the demo
@@ -39,6 +48,8 @@
         border-radius: var(--radius-lg);
     }
 
+    /* No color-mix() here or on the button: the liquid glass post draws the page through
+       html2canvas, which stops at the colors it computes to */
     .placeholder {
         display: flex;
         flex-direction: column;
@@ -47,8 +58,8 @@
         gap: 1rem;
         padding: 1.5rem;
         text-align: center;
-        border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-        background: color-mix(in srgb, var(--accent) 6%, transparent);
+        border: 1px solid rgba(var(--RGB-accent), 0.35);
+        background: rgba(var(--RGB-accent), 0.06);
     }
 
     p {
@@ -60,7 +71,8 @@
         padding: 0.7rem 1.3rem;
         border: none;
         border-radius: var(--radius-xl);
-        background-color: color-mix(in srgb, var(--accent) 80%, black);
+        background: linear-gradient(rgb(0 0 0 / 20%), rgb(0 0 0 / 20%))
+            var(--accent);
         color: white;
         font-size: 1rem;
         cursor: pointer;

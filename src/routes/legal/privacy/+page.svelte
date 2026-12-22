@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-21"
+    version="2026-12-22"
     title="Privacy &amp; Cookie Policy"
     description="How we handle your data on specy.app and the account site, what we keep after deletion and how to exercise your privacy rights."
 >
@@ -79,10 +79,12 @@
         <p>
             Some blog posts show demos from our other sites (rooc.specy.app,
             liquid-glass.specy.app and gen-animation.pages.dev), or from
-            third-party sites (such as CodePen). A third-party demo loads only
-            when you choose to load it. The site that hosts a demo then receives
-            your IP address and browser details. Third-party demos may set
-            cookies under their own privacy policies (for example, <a
+            third-party sites (such as CodePen). The site that hosts a demo
+            receives your IP address and browser details. A demo that is on a
+            third-party site, or that loads files from one (such as Google Fonts
+            or jsDelivr), loads only when you choose to load it. The third party
+            then receives the same details. Third-party demos may set cookies
+            under their own privacy policies (for example, <a
                 href="https://blog.codepen.io/legal/privacy-policy/"
                 >CodePen’s privacy policy</a
             >). Following a donation link takes you to a third-party service
