@@ -80,15 +80,15 @@
         <h3 id="usage-counts">Usage counts</h3>
         <p>
             We use Cloudflare Web Analytics to count visits to this site. It
-            tells us which pages people open, which site they came from and
-            how fast pages load. It also shows us visit counts by country,
-            browser and type of device. We see totals, not who you are. It uses
-            no cookies and saves nothing in your browser.
+            tells us which pages people open, which site they came from and how
+            fast pages load. It also shows us visit counts by country, browser
+            and type of device. We see totals, not who you are. It uses no
+            cookies and saves nothing in your browser.
         </p>
         <p>
             “Send usage counts” is on by default. Turn it off to stop us from
-            counting visits to this site in this browser. If the site is open
-            in other tabs, reload them too.
+            counting visits to this site in this browser. If the site is open in
+            other tabs, reload them too.
         </p>
         <VisitCountsSwitch />
         <h3>Demos and links</h3>
