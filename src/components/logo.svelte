@@ -76,7 +76,7 @@
             }
         }
     }
-    @media (max-width: 650px) {
+    @media (max-width: 700px) {
         .logo {
             width: 2.5rem;
             height: 2.5rem;

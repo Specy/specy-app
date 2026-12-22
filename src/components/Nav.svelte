@@ -374,7 +374,7 @@
         }
     }
 
-    @media (max-width: 650px) {
+    @media (max-width: 700px) {
         .mobile-menu {
             display: flex;
         }
