@@ -194,10 +194,12 @@
             <a href={`${SKY_MUSIC_URL}/privacy`}>Sky Music</a>).
         </p>
         <p>
-            <strong>Remember this device</strong> adds a random browser ID to usage
-            events to count return visits. It’s off by default. Switching it off deletes
-            the ID immediately. It switches off automatically after a set period (up
-            to 13 months, shown in the app).
+            <strong>Remember this device</strong> adds a random browser ID to
+            usage events to count return visits. It’s off by default. Switching
+            it off deletes the ID immediately. It switches off automatically
+            after a set period (up to 13 months, shown in the app), and when you
+            turn off
+            <strong>Send usage counts</strong>.
         </p>
         <p>
             Turn it on only if you are 16 or over, or if a parent or guardian
