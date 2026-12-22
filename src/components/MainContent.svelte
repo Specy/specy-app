@@ -4,7 +4,7 @@
     import { projects, desktopProjects, libraries } from '$lib/Projects';
 </script>
 
-<main class="main">
+<div class="main">
     <div class="main-title">
         <h1>SPECY DEV</h1>
         <div class="hub-name">The hub of all apps</div>
@@ -33,7 +33,7 @@
             {/each}
         </div>
     </div>
-</main>
+</div>
 
 <style lang="scss">
     .main {

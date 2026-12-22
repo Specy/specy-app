@@ -48,6 +48,12 @@
     outline: none;
 }
 
+/* Where the keyboard is. Components with a ring of their own keep it. */
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
 *,
 *::before,
 *::after {

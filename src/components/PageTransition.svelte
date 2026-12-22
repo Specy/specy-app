@@ -41,9 +41,15 @@
 
 {#key refresh}
     <div class={`progress ${status}`}></div>
-    <div in:fly={{ duration: 1000, opacity: 0, y: -10 }} class="page column">
+    <!-- tabindex lets the layout's skip link move the focus here -->
+    <main
+        id="main-content"
+        tabindex="-1"
+        in:fly={{ duration: 1000, opacity: 0, y: -10 }}
+        class="page column"
+    >
         {@render children?.()}
-    </div>
+    </main>
 {/key}
 <div class="content-under"></div>
 
@@ -70,6 +76,7 @@
 
     .page {
         flex: 1;
+        outline: none;
     }
 
     .progress-70 {

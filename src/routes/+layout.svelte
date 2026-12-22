@@ -54,6 +54,10 @@
 >
     <ErrorLogger>
         <Background color={appAccent}>
+            <!-- The Tab key's first stop, out of sight until then -->
+            <a class="skip-link radius-md" href="#main-content"
+                >Skip to main content</a
+            >
             <Nav />
             <PageTransition refresh={page.url.pathname}>
                 {@render children?.()}
@@ -62,3 +66,19 @@
         <Footer />
     </ErrorLogger>
 </ThemeProvider>
+
+<style lang="scss">
+    /* Above the page until it has focus */
+    .skip-link {
+        position: absolute;
+        top: 0.5rem;
+        left: 0.5rem;
+        z-index: 1001;
+        padding: 0.6rem 1rem;
+        background-color: var(--secondary);
+        color: var(--secondary-text);
+    }
+    .skip-link:not(:focus) {
+        transform: translateY(-200%);
+    }
+</style>

@@ -12,7 +12,7 @@
 
 <Seo title={`${title} | Specy`} {description} />
 
-<main class="legal-page">
+<div class="legal-page">
     <header>
         <h1>{title}</h1>
         <p class="version">
@@ -21,7 +21,7 @@
     </header>
 
     {@render children()}
-</main>
+</div>
 
 <style lang="scss">
     .legal-page {
