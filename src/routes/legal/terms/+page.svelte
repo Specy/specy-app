@@ -135,7 +135,7 @@
             terms.
         </p>
         <p>
-            If you break these Terms seriously or repeatedly, we can suspend
+            If you seriously or repeatedly violate these Terms, we can suspend
             your account. We can also suspend an account to protect it, other
             people or our services (for example, if we think someone else has
             taken it over) or when the law requires it. A person makes the
@@ -233,8 +233,8 @@
                 including the end of a feature or app
             </li>
             <li>
-                decisions to restrict content or accounts that we make in good
-                faith and with reasonable care
+                decisions we make in good faith and with reasonable care to
+                restrict content or accounts
             </li>
             <li>
                 indirect losses (such as lost income or opportunities) and

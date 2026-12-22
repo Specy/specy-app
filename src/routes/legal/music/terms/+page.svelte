@@ -190,10 +190,11 @@
     <section id="moderation">
         <h2>What we check and when we intervene</h2>
         <p>
-            When a player publishes a song, it appears in the Library straight
-            away. We have no general duty to check who holds the rights, so a
-            song being in the Library does not mean we have confirmed them. If a
-            song, its credits or a remix link looks wrong, you can report it.
+            When a player publishes a song, it normally appears in the Song
+            Library straight away. We have no general duty to check who holds
+            the rights. If a song is in the Song Library, that does not mean we
+            have confirmed who holds those rights. If a song, its credits or a
+            remix link looks wrong, you can report it.
         </p>
         <p>
             Publish only playable songs made for the right game. We may refuse

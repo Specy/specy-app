@@ -183,9 +183,9 @@
             reporter only when strictly necessary, for example when a rights
             holder’s identity is needed to judge a challenge. We give a reporter
             the account details of the person they reported only if a court or
-            authority orders it, or if we need to do so to defend ourselves
-            against a legal claim. We share report details with courts or
-            authorities when the law requires it.
+            authority orders it, or if we need to share those details to defend
+            ourselves against a legal claim. We share report details with courts
+            or authorities when the law requires it.
         </p>
         <p>
             After human review finds repeated infringement, we may keep a coded

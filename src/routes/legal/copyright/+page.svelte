@@ -143,8 +143,8 @@
             reporter only when strictly necessary, for example when a rights
             holder’s identity is needed to judge a challenge. We give a reporter
             the account details of the person they reported only if a court or
-            authority orders it, or if we need to do so to defend ourselves
-            against a legal claim.
+            authority orders it, or if we need to share those details to defend
+            ourselves against a legal claim.
         </p>
     </section>
 
@@ -173,11 +173,11 @@
         <p>
             For published content, profiles and shared links, when we accept a
             copyright report, each account whose content it covers normally gets
-            one strike, even if the report names several of that account’s
-            items. A report against a song does not by itself give a strike to
-            people who remixed it. We tell you your strike count and how to
-            challenge the decision. A strike stays active for up to three years
-            from the date of the report. We reverse it if your challenge
+            one strike. This applies even if the report names several items from
+            the same account. A report against a song does not by itself give a
+            strike to people who remixed it. We tell you your strike count and
+            how to challenge the decision. A strike stays active for up to three
+            years from the date of the report. We reverse it if your challenge
             succeeds.
         </p>
         <p>
