@@ -7,6 +7,9 @@ export const SITE_URL = 'https://specy.app';
  * of the home page. Pages with their own screenshot keep it next to this one in
  * /images/share, taken at 1200x630 or 1280x672 at 2x so every link preview comes
  * out 1200x630 (1.91:1, the shape link previews crop to).
+ *
+ * The image before this one, /images/description.webp, stays in place: previews of links shared
+ * earlier still point to it.
  */
 export const DEFAULT_SHARE_IMAGE = '/images/share/home.jpg';
 
