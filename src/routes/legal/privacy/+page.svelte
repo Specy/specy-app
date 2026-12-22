@@ -246,10 +246,12 @@
             Security and legal records can survive account deletion. We keep
             routine security and account logs for up to 12 months, and records
             of takedowns, strikes, suspensions and registration blocks for up to
-            three years. We keep support and privacy emails and attachments for
-            as long as needed to handle your request (typically up to two
-            years), and legal or copyright correspondence for up to three years,
-            or longer where required for an active dispute or legal duty.
+            three years. After deletion, we can also keep records of what you
+            confirm when you publish in an app, as that app’s privacy policy
+            explains. We keep support and privacy emails and attachments for as
+            long as needed to handle your request (typically up to two years),
+            and legal or copyright correspondence for up to three years, or
+            longer where required for an active dispute or legal duty.
         </p>
         <p>
             When we delete data, copies can remain in our database backups for

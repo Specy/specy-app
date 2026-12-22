@@ -118,14 +118,17 @@
         <p>
             We can end a shared link, remove or hide published content, or limit
             what a profile or account can do. We suspend a whole account only as
-            our <a href={resolve('/legal/terms#moderation', {})}>Terms</a> describe.
-            Hidden content stays out of public view until we restore it. An ended
-            link cannot be restored. If your challenge succeeds, you can share the
-            item again to get a new link. If we remove content for copyright infringement,
-            we may also review related published copies or derivative works (such
-            as remixes) to see which use the disputed material and whether they have
-            independent permission or a legal exception. To make sure a copy is removed,
-            include its link in your report.
+            our <a href={resolve('/legal/terms#moderation', {})}>Terms</a>
+            describe. Hidden content stays out of public view until we restore it.
+            An ended link cannot be restored. If your challenge succeeds, you can
+            share the item again to get a new link. If we remove content after a copyright
+            report, we may also review related published copies or derivative works
+            (such as remixes) to see which use the disputed material and whether they
+            have independent permission or a legal exception. To make sure a copy
+            is removed, include its link in your report. After a copyright report
+            about a song, we may also refuse the same song if someone tries to publish
+            it again from any account. If we refuse a song you have the right to publish,
+            <a href="#contest">ask for human review</a>.
         </p>
         <p>
             We explain restrictions in the app or in a refusal message where
@@ -154,10 +157,10 @@
             <a
                 href="mailto:legal@specy.app?subject=Request%20for%20human%20review"
                 >Email a request for human review</a
-            > if we rejected your report, refused text automatically, ended a link,
-            restricted content or your account, limited or blocked your access to
-            the Library, blocked a new registration, or added a strike. You can ask
-            even if you received no notice.
+            > if we rejected your report, refused a song or text automatically, ended
+            a link, restricted content or your account, limited or blocked your access
+            to the Library, blocked a new registration, or added a strike. You can
+            ask even if you received no notice.
         </p>
         <p>
             Explain what we got wrong. Include relevant links, any notice or

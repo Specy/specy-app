@@ -22,9 +22,11 @@
     <p>
         We store, sync, share and publish your songs because you ask us to (our
         contract with you). Usage counts, error reports, daily limits, text
-        checks, feedback and content reports rely on our legitimate interests in
-        running and protecting the apps. We handle legal reports because the law
-        requires it. <a href="#choices">Remember this device</a> relies on your consent.
+        checks, publishing confirmations, feedback and content reports rely on
+        our legitimate interests in running and protecting the apps. We handle
+        legal reports because the law requires it. <a href="#choices"
+            >Remember this device</a
+        > relies on your consent.
     </p>
 
     <nav aria-label="On this page">
@@ -97,6 +99,14 @@
             published files, notes, titles, artists or sources and descriptions.
             We record review scores and, when you’re signed in, downloads and
             their dates, which contribute to public scores and counts.
+        </p>
+        <p id="publishing-record">
+            Each time you publish a song, we record your confirmation that you
+            have the right to publish it. The record contains your account, the
+            song and its version, a code worked out from its notes, the wording
+            you saw, the language it was shown in and the time. We keep it to
+            resolve disputes and defend legal claims. Other players cannot see
+            it.
         </p>
     </section>
 
@@ -285,6 +295,11 @@
                 or a strike, we keep a record of the takedown or strike for up to
                 three years.
             </li>
+            <li>
+                <strong>Publishing confirmations</strong> are kept while a song is
+                published and for up to three years after it leaves the Library, even
+                if you delete your account.
+            </li>
         </ul>
         <p>
             Closing or suspending an account pauses shared links. If you cancel
@@ -312,9 +327,10 @@
             Before closing your account, sign in to any of our music apps and
             use the data download option in the app. It includes data connected
             to your music account, such as synced songs and folders, published
-            songs, reviews, profile details, downloads and moderation notices.
-            Send a privacy request for a copy of anything else we keep, such as
-            copyright strikes or reports you sent.
+            songs, publishing confirmations, reviews, profile details, downloads
+            and moderation notices. Send a privacy request for a copy of
+            anything else we keep, such as copyright strikes or reports you
+            sent.
         </p>
         <p>
             If we ask you to accept updated Music Terms, you can choose

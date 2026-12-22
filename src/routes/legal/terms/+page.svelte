@@ -183,12 +183,13 @@
     <section id="changes">
         <h2>If the Terms change or you want to leave</h2>
         <p>
-            We can change these Terms. When we do, we update the version above
-            and tell you about important changes. You must accept the new
-            version to keep using your account across our apps. Declining an
-            update to an app’s own terms only prevents you from signing in to
-            the apps those terms cover. You can still use your account and other
-            apps.
+            We can change these Terms, for example when the law or our services
+            change, to prevent misuse or to make them clearer. When we do, we
+            update the version above and tell you about important changes. You
+            must accept the new version to keep using your account across our
+            apps. Declining an update to an app’s own terms only prevents you
+            from signing in to the apps those terms cover. You can still use
+            your account and other apps.
         </p>
         <p>
             Even if you decline updated terms, you can still download your

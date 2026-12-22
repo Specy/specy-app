@@ -142,9 +142,12 @@
         <p>
             Apart from those uses, you must have the rights or permission to
             publish every part of the song (including the underlying music and
-            arrangement) and to grant both licences below. Publishing does not
-            change who owns a song. A song you wrote stays yours, and other
-            people’s music stays theirs.
+            arrangement) and to grant both licences below. You confirm this in
+            the app each time you publish, and we keep <a
+                href={resolve('/legal/music/privacy#publishing-record', {})}
+                >a record of it</a
+            >. Publishing does not change who owns a song. A song you wrote
+            stays yours, and other people’s music stays theirs.
         </p>
         <p>
             Both licences are worldwide, non-exclusive and royalty-free. They
@@ -180,10 +183,10 @@
             that, making a new remix or publishing one needs your permission.
         </p>
         <p>
-            If we remove a song for copyright infringement, we may also review
+            If we remove a song after a copyright report, we may also review
             related remixes and copies in the Library. Only someone who holds
             the rights can give permission to remix. If the person who published
-            a song did not hold them, remixes of it can be taken down too.
+            a song did not hold those rights, we can remove remixes of it too.
         </p>
     </section>
 
@@ -199,8 +202,10 @@
         <p>
             Publish only playable songs made for the right game. We may refuse
             or remove unsupported formats, broken or empty files, duplicates and
-            reposts of songs we previously removed from your account. Publishing
-            limits may apply.
+            reposts of songs we previously removed from your account. After a
+            copyright report about a song, we may also refuse the same song from
+            any account until a person has reviewed it. Publishing limits may
+            apply.
         </p>
         <p>
             We may restrict formatting, links or embedded media in titles and
