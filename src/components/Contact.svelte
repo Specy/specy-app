@@ -7,7 +7,9 @@
             reach me here:
             <div class="contact-grid">
                 <div>Email:</div>
-                <div class="highlight">support@specy.app</div>
+                <a class="highlight" href="mailto:support@specy.app"
+                    >support@specy.app</a
+                >
 
                 <div>LinkedIn:</div>
                 <a
@@ -62,11 +64,7 @@
 
     .highlight {
         color: var(--accent);
-        user-select: all;
-    }
-    a.highlight {
         justify-self: start;
-        user-select: auto;
         text-decoration: underline;
         text-underline-offset: 0.15em;
     }
