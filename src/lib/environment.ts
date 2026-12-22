@@ -9,6 +9,14 @@
 export const IS_BETA = __CF_PAGES_BRANCH__ === 'beta';
 export const IS_DEV = import.meta.env.DEV;
 
+/**
+ * Whether the Hub shows accounts: the Account button, and the texts about accounts, sync and the
+ * Song Library. Off in production, where the Hub is published before accounts open. The commit
+ * that opens them there, made once the account site and both music apps run in production, sets
+ * this to `true`. The legal pages do not wait for it.
+ */
+export const ACCOUNTS_OPEN = IS_DEV || IS_BETA;
+
 /** The Platform's address: its root signs people in, or shows their account when they
  *  already are. Each environment talks to its own Platform so accounts never mix. */
 export const PLATFORM_URL = IS_DEV

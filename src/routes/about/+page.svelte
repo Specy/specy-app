@@ -4,6 +4,7 @@
     import AppLinkCard from '$cmp/AppLinkCard.svelte';
     import { appPageProjects, libraries } from '$lib/Projects';
     import { aboutPageLd } from '$lib/jsonld';
+    import { ACCOUNTS_OPEN } from '$lib/environment';
     import FaGithub from '~icons/fa-brands/github';
     import FaLinkedin from '~icons/fa-brands/linkedin';
     import FaNpm from '~icons/fa-brands/npm';
@@ -140,8 +141,12 @@
             I use SvelteKit and TypeScript for most of these apps. ASM Editor
             and ROOC also use Rust compiled to WebAssembly. I like working with
             browser APIs such as Web Audio, Web MIDI and workers. I heavily use
-            WASM to push what can be done on the web. All the apps work offline
-            and keep your work in your browser unless you sign in to sync it.
+            WASM to push what can be done on the web. The apps work offline and
+            keep your work in your browser.
+            {#if ACCOUNTS_OPEN}
+                In the music apps you can also sign in to sync songs between
+                your devices.
+            {/if}
         </p>
         <p class="text">
             I publish the emulators used by ASM Editor as libraries for M68K,

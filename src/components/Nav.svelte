@@ -4,7 +4,7 @@
     import BeatingHeart from './BeatingHeart.svelte';
     import { page } from '$app/state';
     import { pushState } from '$app/navigation';
-    import { PLATFORM_URL } from '$lib/environment';
+    import { ACCOUNTS_OPEN, PLATFORM_URL } from '$lib/environment';
     import { holdLinksWhileOpen, leaveMenuStep } from '$lib/menuHistory';
 
     let path = $derived(page.url.pathname);
@@ -51,10 +51,12 @@
 <!-- The Platform's root signs people in, or shows their account. The button is the
      Platform's own sign-in button (its .nav-sign-in), so the two sites look the same. -->
 {#snippet accountButton()}
-    <a href={PLATFORM_URL} class="account-button radius-xl">
-        <span class="account-icon"><FaUserCircle /></span>
-        Account
-    </a>
+    {#if ACCOUNTS_OPEN}
+        <a href={PLATFORM_URL} class="account-button radius-xl">
+            <span class="account-icon"><FaUserCircle /></span>
+            Account
+        </a>
+    {/if}
 {/snippet}
 
 <nav class="nav" class:menuOpen>
