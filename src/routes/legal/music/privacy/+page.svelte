@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-21"
+    version="2026-12-22"
     title="Music Privacy Policy"
     description="What our music apps (including Genshin Music and Sky Music) store, what others can see, how usage counts and error reports work and how to get a copy of your data."
 >
@@ -37,6 +37,7 @@
                     >Automatic usage counts and error reports</a
                 >
             </li>
+            <li><a href="#object">Your right to object</a></li>
             <li><a href="#choices">Remember this device (optional)</a></li>
             <li><a href="#feedback">Feedback and help</a></li>
             <li><a href="#providers">Where we store data</a></li>
@@ -51,7 +52,8 @@
             Your browser saves local data (such as songs, folders, themes,
             settings and synced copies) on this device. A cookie remembers your
             language choice. Essential cookies help you sign in and keep you
-            signed in.
+            signed in. The language cookie lasts up to one year and sign-in
+            cookies up to 30 days.
         </p>
         <p>
             A video in the apps' blog plays from YouTube. Your browser contacts
@@ -115,10 +117,13 @@
         <h3>Daily limits on opening songs</h3>
         <p>
             We may limit how many different Library songs you can open each day.
-            The limit is there to stop bulk copying. If you often reach it or
-            come close, we may lower your limit for a while or ask a person to
-            check the account for misuse. We keep a record of this for up to 90
-            days.
+            The limit is there to stop bulk copying. If you reach it or come
+            close, a person may check the account for misuse. If you reach it,
+            we may also lower your limit until a person has checked the account.
+            You can <a href={resolve('/legal/copyright#contest', {})}
+                >ask for human review</a
+            >. We keep a record of the days you reached the limit or came close
+            to it, with the number of songs you opened, for up to 90 days.
         </p>
         <p>
             To track this limit, we temporarily record which Library songs an
@@ -165,6 +170,19 @@
         </p>
     </section>
 
+    <section id="object">
+        <h2>Your right to object</h2>
+        <p>
+            You can object to any use of your data that relies on our legitimate
+            interests. To stop usage counts, turn off
+            <strong>Send usage counts</strong> on the Privacy page of the app.
+            For anything else,
+            <a href={resolve('/legal/privacy#rights', {})}
+                >send a privacy request</a
+            >.
+        </p>
+    </section>
+
     <section id="choices">
         <h2>Remember this device (optional)</h2>
         <p>
@@ -180,6 +198,10 @@
             events to count return visits. It’s off by default. Switching it off deletes
             the ID immediately. It switches off automatically after a set period (up
             to 13 months, shown in the app).
+        </p>
+        <p>
+            Turn it on only if you are 16 or over, or if a parent or guardian
+            agrees.
         </p>
     </section>
 
@@ -246,9 +268,9 @@
                 to one left open.
             </li>
             <li>
-                <strong>Closed content reports</strong> are kept for up to 12 months
-                after closing. If a report leads to a takedown or a strike, we keep
-                that record for up to three years.
+                <strong>Content reports</strong> are kept while we review them and
+                for up to 12 months after closing. If a report leads to a takedown
+                or a strike, we keep that record for up to three years.
             </li>
         </ul>
         <p>
@@ -264,6 +286,11 @@
                 >account and legal records</a
             >.
         </p>
+        <p>
+            When we delete data, copies can remain in our database backups for
+            up to 30 more days. We use these backups only to recover from a
+            failure.
+        </p>
     </section>
 
     <section id="download">
@@ -272,7 +299,9 @@
             Before closing your account, sign in to any of our music apps and
             use the data download option in the app. It includes data connected
             to your music account, such as synced songs and folders, published
-            songs, reviews, profile details, downloads and moderation records.
+            songs, reviews, profile details, downloads and moderation notices.
+            For anything else we keep, such as copyright strikes or reports you
+            sent, send a privacy request.
         </p>
         <p>
             If we ask you to accept updated Music Terms, you can choose

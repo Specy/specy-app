@@ -116,7 +116,9 @@
             remember your language and remember that you have signed in from
             this browser before. See the <a href={`${PLATFORM_URL}/privacy`}
                 >account site privacy notice</a
-            >.
+            >. Sign-in cookies last up to 30 days after you last use the account
+            site. The cookies that remember your language and this browser last
+            up to 400 days after they are last updated.
         </p>
         <p>We record the version of each set of Terms you accept and when.</p>
         <p id="age">
@@ -156,7 +158,9 @@
         <p>
             Zoho hosts the mailbox that receives email sent to our addresses
             (such as support@specy.app, privacy@specy.app and legal@specy.app).
-            Zoho stores that mailbox in the EU.
+            Zoho stores that mailbox in the EU. Zoho staff in India may
+            sometimes access it to give technical support, under standard
+            contractual clauses.
         </p>
         <p>
             Cloudflare processes data under its <a
@@ -228,6 +232,11 @@
             years), and legal or copyright correspondence for up to three years,
             or longer where required for an active dispute or legal duty.
         </p>
+        <p>
+            When we delete data, copies can remain in our database backups for
+            up to 30 more days. We use these backups only to recover from a
+            failure.
+        </p>
     </section>
 
     <section id="rights">
@@ -235,9 +244,13 @@
         <p>
             You can ask to see, copy, correct or delete your data or limit how
             we use it. Where portability applies, you can get data you provided
-            in a usable electronic format. You can object to uses based on
-            legitimate interests. You can withdraw consent at any time. This
-            does not affect earlier uses.
+            in a usable electronic format. You can withdraw consent at any time.
+            This does not affect earlier uses.
+        </p>
+        <p>
+            <strong>You have the right to object</strong> to any use of your data
+            that relies on our legitimate interests. Tell us which use and why. We
+            stop unless we have a strong legal reason to continue.
         </p>
         <p>
             In <a href={`${PLATFORM_URL}/settings`}>account settings</a>
