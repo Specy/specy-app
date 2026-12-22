@@ -18,6 +18,7 @@
     import '@fontsource/libre-baskerville/700.css';
     import '../global.scss';
     import { onMount } from 'svelte';
+    import { countVisit } from '$src/lib/webAnalytics';
     interface Props {
         children?: import('svelte').Snippet;
     }
@@ -35,6 +36,7 @@
 
     onMount(() => {
         themeStorage.load();
+        countVisit();
     });
 </script>
 

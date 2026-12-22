@@ -2,6 +2,7 @@
     import { resolve } from '$app/paths';
     import { PLATFORM_URL } from '$lib/environment';
     import LegalPage from '../LegalPage.svelte';
+    import VisitCountsSwitch from '$cmp/VisitCountsSwitch.svelte';
 </script>
 
 <LegalPage
@@ -58,12 +59,12 @@
             </li>
             <li>Where we ask you first: your consent.</li>
             <li>
-                To run, improve and secure our services, understand how our apps
-                are used, prevent abuse and repeat infringement, answer
-                messages, fix errors, resolve disputes about content, record the
-                Terms you accepted, defend legal claims and move our services to
-                a new operator: our legitimate interests, where your rights do
-                not outweigh them.
+                To run, improve and secure our services, understand how our
+                sites and apps are used, prevent abuse and repeat infringement,
+                answer messages, fix errors, resolve disputes about content,
+                record the Terms you accepted, defend legal claims and move our
+                services to a new operator: our legitimate interests, where your
+                rights do not outweigh them.
             </li>
         </ul>
     </section>
@@ -76,6 +77,20 @@
             receives your IP address and browser details to deliver pages and
             protect the site.
         </p>
+        <h3 id="usage-counts">Usage counts</h3>
+        <p>
+            We use Cloudflare Web Analytics to count visits to this site. It
+            tells us which pages people open, which site they came from, their
+            country, browser and type of device, and how fast pages load. We see
+            totals, not who you are. It uses no cookies and saves nothing in
+            your browser.
+        </p>
+        <p>
+            This is on by default. Turn it off to stop it on this site in this
+            browser. If the site is open in other tabs, reload them too.
+        </p>
+        <VisitCountsSwitch />
+        <h3>Demos and links</h3>
         <p>
             Some blog posts show demos from our other sites (rooc.specy.app,
             liquid-glass.specy.app and gen-animation.pages.dev), or from
@@ -148,10 +163,11 @@
         <h2>Service providers and storage locations</h2>
         <p>
             Cloudflare, a US company, hosts our sites, apps, databases and
-            files. It sends account emails, runs security and text checks and
-            helps prevent abuse. The account database is configured for EU
-            storage. Cloudflare can process requests and security checks outside
-            the EU. App-specific privacy policies (such as the <a
+            files. It sends account emails, counts visits to our sites and music
+            apps, runs security and text checks and helps prevent abuse. The
+            account database is configured for EU storage. Cloudflare can
+            process requests and security checks outside the EU. App-specific
+            privacy policies (such as the <a
                 href={resolve('/legal/music/privacy#providers', {})}
                 >Music Privacy Policy</a
             >) explain where app data is stored.

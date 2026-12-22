@@ -161,6 +161,13 @@
             using cookies.
         </p>
         <p>
+            We also use Cloudflare Web Analytics to count visits to our music
+            apps. It tells us which pages people open, which site they came
+            from, their country, browser and type of device, and how fast pages
+            load. It uses no cookies and saves nothing in your browser. It
+            doesn’t load when you open a shared link.
+        </p>
+        <p>
             Error reports include a short code, the error message, where it
             happened, device and browser details and recent actions. For up to 7
             days, we can connect an error report to your account.
@@ -176,9 +183,9 @@
         <h2>Your right to object</h2>
         <p>
             You can object to any use of your data that relies on our legitimate
-            interests. To stop usage counts, turn off
-            <strong>Send usage counts</strong> on the Privacy page of the app.
-            For anything else,
+            interests. To stop usage events and Cloudflare Web Analytics, turn
+            off <strong>Send usage counts</strong> on the Privacy page of the
+            app. For anything else,
             <a href={resolve('/legal/privacy#rights', {})}
                 >send a privacy request</a
             >.
