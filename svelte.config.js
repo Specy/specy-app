@@ -81,11 +81,13 @@ const config = {
                 rehypeDemoteHeadings,
                 rehypeSlug,
                 [rehypeAutolinkHeadings, { behavior: 'wrap' }],
-                rehypeExternalLinks,
-                {
-                    target: '_blank',
-                    rel: ['noopener', 'noreferrer'],
-                },
+                [
+                    rehypeExternalLinks,
+                    {
+                        target: '_blank',
+                        rel: ['noopener', 'noreferrer'],
+                    },
+                ],
             ],
             layout: {
                 _: path_to_layout,
