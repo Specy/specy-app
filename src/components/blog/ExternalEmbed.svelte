@@ -30,7 +30,8 @@
         <p>
             {#if filesFrom}
                 This demo is hosted on {site} and loads files from {filesFrom}.
-                When you load it, each of them receives your IP address.
+                When you load it, the host and each file provider receive your
+                IP address.
             {:else}
                 This demo is hosted on {site}. When you load it, {site} receives your
                 IP address and may set cookies.

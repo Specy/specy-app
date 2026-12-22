@@ -160,7 +160,7 @@ const projectList = [
             metaTitle:
                 'Sky Music Nightly - music app for Sky: Children of the Light | Specy',
             metaDescription: ACCOUNTS_OPEN
-                ? 'A browser app for Sky: Children of the Light instruments, with song practice, a multitrack composer, a library of songs by other players and MIDI import.'
+                ? 'Play Sky: Children of the Light instruments in your browser. Practice songs, compose your own, import MIDI files and find songs by other players.'
                 : 'A free browser app for Sky: Children of the Light instruments, with song practice, multitrack song composition, MIDI import and sheet export.',
             tagline:
                 'A music player and composer for Sky: Children of the Light.',
@@ -260,7 +260,7 @@ const projectList = [
             metaTitle:
                 'Genshin Music Nightly - music app for Genshin Impact | Specy',
             metaDescription: ACCOUNTS_OPEN
-                ? 'A browser app for Genshin Impact instruments like the Windsong Lyre and Floral Zither, with song practice, a multitrack composer and a library of songs by other players.'
+                ? 'Play Genshin Impact instruments like the Windsong Lyre and Floral Zither in your browser. Practice, compose and find songs by other players.'
                 : 'A free browser app for Genshin Impact instruments, including the Windsong Lyre and Floral Zither, with song practice, multitrack song composition, MIDI import and sheet export.',
             tagline:
                 'A music player and composer for Genshin Impact instruments.',

@@ -80,11 +80,12 @@
             Some blog posts show demos from our other sites (rooc.specy.app,
             liquid-glass.specy.app and gen-animation.pages.dev), or from
             third-party sites (such as CodePen). The site that hosts a demo
-            receives your IP address and browser details. A demo that is on a
-            third-party site, or that loads files from one (such as Google Fonts
-            or jsDelivr), loads only when you choose to load it. The third party
-            then receives the same details. Third-party demos may set cookies
-            under their own privacy policies (for example, <a
+            receives your IP address and browser details. Demos hosted on
+            third-party sites load only when you choose to load them. The same
+            applies to demos that load files from third-party sites such as
+            Google Fonts or jsDelivr. The third party then receives the same
+            details. Third-party demos may set cookies under their own privacy
+            policies (for example, <a
                 href="https://blog.codepen.io/legal/privacy-policy/"
                 >CodePen’s privacy policy</a
             >). Following a donation link takes you to a third-party service
@@ -158,9 +159,9 @@
         <p>
             Zoho hosts the mailbox that receives email sent to our addresses
             (such as support@specy.app, privacy@specy.app and legal@specy.app).
-            Zoho stores that mailbox in the EU. Zoho staff in India may
-            sometimes access it to give technical support, under standard
-            contractual clauses.
+            Zoho stores that mailbox in the EU. Under standard contractual
+            clauses, Zoho staff in India may sometimes access the mailbox to
+            provide technical support.
         </p>
         <p>
             Cloudflare processes data under its <a
@@ -182,7 +183,8 @@
             reporter only when strictly necessary, for example when a rights
             holder’s identity is needed to judge a challenge. We give a reporter
             the account details of the person they reported only if a court or
-            authority orders it. We share report details with courts or
+            authority orders it, or if we need to do so to defend ourselves
+            against a legal claim. We share report details with courts or
             authorities when the law requires it.
         </p>
         <p>
@@ -245,12 +247,13 @@
             You can ask to see, copy, correct or delete your data or limit how
             we use it. Where portability applies, you can get data you provided
             in a usable electronic format. You can withdraw consent at any time.
-            This does not affect earlier uses.
+            This does not affect how we used your data before then.
         </p>
         <p>
             <strong>You have the right to object</strong> to any use of your data
-            that relies on our legitimate interests. Tell us which use and why. We
-            stop unless we have a strong legal reason to continue.
+            that relies on our legitimate interests. Tell us which use you object
+            to and why. We stop using your data that way unless we have a strong legal
+            reason to continue.
         </p>
         <p>
             In <a href={`${PLATFORM_URL}/settings`}>account settings</a>

@@ -10,27 +10,25 @@
 >
     <section id="summary">
         <h2>In short</h2>
-        <p>
-            This summary helps you read the Terms. The full text below is what
-            applies.
-        </p>
+        <p>This summary is a guide. The full Terms below apply.</p>
         <ul>
             <li>
                 Your songs stay private until you share a link or publish them.
             </li>
             <li>
-                Publish only music you wrote or are allowed to share. Most game
-                and pop music belongs to someone else.
+                Publish only music you wrote or are allowed to share publicly.
+                Most game and pop music belongs to someone else.
             </li>
             <li>
-                Other players can download and remix what you publish. If you
-                take a song down, they keep their copies, and remixes already
-                published stay in the Library.
+                In the apps, other players can download and remix songs you
+                publish. If you take a song down, they keep their copies.
+                Remixes already published in the Song Library stay there.
             </li>
             <li>Do not copy the Song Library in bulk.</li>
             <li>
-                If we hide your song, we tell you why. You can ask a person to
-                look at the decision again.
+                You are responsible for what you publish. We can hide songs that
+                break the rules, and you can ask a person to look at the
+                decision again.
             </li>
         </ul>
     </section>
@@ -46,14 +44,13 @@
         <p>
             The Music Terms apply to our music apps alongside the <a
                 href={resolve('/legal/terms', {})}>Terms of Service</a
-            >. If these Music Terms and the Terms of Service say different
-            things, these Music Terms apply to our music apps. We ask you to
-            accept these Terms the first time you sign in to a music app. If
-            they change, we list the important changes at the top of this page
-            and ask again at your next sign-in. If you decline, you can still
-            use our music apps signed out. Songs you published and links you
-            shared stay online until you remove them. Since you cannot sign in
-            to remove them, email
+            >. Where the two differ, the Music Terms take priority for our music
+            apps. We ask you to accept the Music Terms the first time you sign
+            in to a music app. If they change, we tell you about important
+            changes and ask you to accept the new version the next time you sign
+            in. If you decline, you can still use our music apps without signing
+            in. Songs you published and links you shared stay online until you
+            remove them. Since you cannot sign in to remove them, email
             <a href="mailto:support@specy.app">support@specy.app</a>
             or close your account. See
             <a href={resolve('/legal/music/privacy#download', {})}
@@ -132,21 +129,22 @@
             includes the music of the games our apps are made for. Publish it
             only if its owner allows you to, for example through a licence or
             through fan content rules that clearly cover sharing the music. Fan
-            content rules often allow only private or non-commercial use, so
-            read them first. Being a fan or crediting the artist does not give
-            you permission.
+            content rules have limits, so read them first. Being a fan or
+            crediting the artist does not give you permission.
         </p>
         <p>
-            The law also allows some uses without permission, such as quotation,
-            criticism, review, caricature, parody and pastiche. An ordinary
-            cover or arrangement is usually none of these.
+            The law also allows a few uses without permission, such as
+            quotation, criticism, review, caricature, parody and pastiche. An
+            ordinary cover or arrangement is usually not one of them. If you
+            rely on one of these uses, you are responsible for making sure it
+            applies to your song.
         </p>
         <p>
-            Apart from those uses, you must hold the rights or permission to
-            publish every part, including the underlying music and arrangement,
-            and to grant both licences below. Publishing does not change who
-            owns a song: a song you wrote stays yours, and other people’s music
-            stays theirs.
+            Apart from those uses, you must have the rights or permission to
+            publish every part of the song (including the underlying music and
+            arrangement) and to grant both licences below. Publishing does not
+            change who owns a song. A song you wrote stays yours, and other
+            people’s music stays theirs.
         </p>
         <p>
             Both licences are worldwide, non-exclusive and royalty-free. They
@@ -192,9 +190,10 @@
     <section id="moderation">
         <h2>What we check and when we intervene</h2>
         <p>
-            Players publish the songs in the Library, and a song appears as soon
-            as it is published. If a song, its credits or a remix link looks
-            wrong, you can report it.
+            When a player publishes a song, it appears in the Library straight
+            away. We have no general duty to check who holds the rights, so a
+            song being in the Library does not mean we have confirmed them. If a
+            song, its credits or a remix link looks wrong, you can report it.
         </p>
         <p>
             Publish only playable songs made for the right game. We may refuse
@@ -218,8 +217,7 @@
             >. If we restricted something of yours, you can
             <a href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
-            >
-            even if we sent you no message. At
+            >. At
             <a href={resolve('/legal/copyright#repeat-infringement', {})}
                 >three active copyright strikes</a
             >, or sooner when infringement is serious or large in scale, a

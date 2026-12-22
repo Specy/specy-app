@@ -7,20 +7,17 @@
 <LegalPage
     version="2026-12-22"
     title="Terms of Service"
-    description="The rules for using specy.app and your account, what we are responsible for, when app terms apply and how to download your data or close your account."
+    description="The rules for using specy.app and your account, the limits on our responsibility, when app terms apply and how to download your data or close your account."
 >
     <section id="summary">
         <h2>In short</h2>
-        <p>
-            This summary helps you read the Terms. The full text below is what
-            applies.
-        </p>
+        <p>This summary is a guide. The full Terms below apply.</p>
         <ul>
             <li>You must be at least 16 to have an account.</li>
             <li>Respect other people, their privacy and their copyright.</li>
             <li>
-                If we hide your content or suspend your account, we tell you
-                why. You can ask a person to look at the decision again.
+                We can hide content that breaks these rules and suspend
+                accounts. You can ask a person to look at the decision again.
             </li>
             <li>
                 Our apps can change, and we can stop offering them. Keep your
@@ -111,16 +108,16 @@
         </p>
         <p>
             You are responsible for what you share or publish and for having the
-            rights to it. If it breaks these Terms or the law, and you knew or
-            should have known that, you are responsible for the harm it causes,
-            including to us.
+            rights to it. If it breaks these Terms or the law, you are
+            responsible under the law for the harm it causes, including any harm
+            to us.
         </p>
         <p>
-            We do not approve content before people share or publish it. Our
-            checks and moderation do not mean we have approved a piece of
-            content or confirmed that it is accurate or lawful. If you think
-            someone’s content breaks the law or these Terms, for example by
-            copying your song, you can
+            We do not approve content before people share or publish it, and we
+            have no general duty to monitor it. Our checks and moderation do not
+            mean we have approved a piece of content or confirmed that it is
+            accurate or lawful. If you think someone’s content breaks the law or
+            these Terms, for example by copying your song, you can
             <a href={resolve('/legal/copyright', {})}>report it to us</a>.
             Disagreements that don’t involve the law or these Terms are for you
             and the other person to sort out.
@@ -130,20 +127,22 @@
             You can edit a refused name or <a
                 href={resolve('/legal/copyright#contest', {})}
                 >ask for human review</a
-            >. We may restrict content while we look into a report, or when we
-            reasonably believe it breaks these rules or the law. Individual apps
-            may also explain app-specific moderation rules in their own terms.
+            >. We may restrict content while we look into a report, when we
+            reasonably believe it breaks these rules or the law, or when keeping
+            it online could lead to a legal claim against us. Restricting
+            content does not mean we accept that it was unlawful. Individual
+            apps may also explain app-specific moderation rules in their own
+            terms.
         </p>
         <p>
-            If you break these Terms, we suspend your whole account only after a
-            person reviews it and finds repeated or serious violations. The
-            decision tells you how long the suspension lasts, or that it lasts
-            until we lift it. A suspended account keeps its data, and you can
-            still ask for a copy of it or ask us to delete it. We can suspend an
-            account straight away when we need to protect it or our services
-            (for example, if we think someone else has taken it over) or when
-            the law requires it. We lift that suspension when its reason no
-            longer applies.
+            If you break these Terms seriously or repeatedly, we can suspend
+            your account. We can also suspend an account to protect it, other
+            people or our services (for example, if we think someone else has
+            taken it over) or when the law requires it. A person makes the
+            decision to suspend an account. The suspension lasts until we lift
+            it, unless the decision gives an end date. While your account is
+            suspended, you can still ask for a copy of your data or ask us to
+            delete it.
         </p>
     </section>
 
@@ -184,12 +183,12 @@
     <section id="changes">
         <h2>If the Terms change or you want to leave</h2>
         <p>
-            When these Terms change, we update the version above and list the
-            important changes at the top of this page. You must accept the new
-            version to keep using your account across our apps. If an app has
-            its own terms and you decline an update to them, that only stops you
-            signing in to the apps covered by those terms, not your account or
-            other apps.
+            We can change these Terms. When we do, we update the version above
+            and tell you about important changes. You must accept the new
+            version to keep using your account across our apps. Declining an
+            update to an app’s own terms only prevents you from signing in to
+            the apps those terms cover. You can still use your account and other
+            apps.
         </p>
         <p>
             Even if you decline updated terms, you can still download your
@@ -211,20 +210,19 @@
     </section>
 
     <section id="liability">
-        <h2>What we are responsible for</h2>
+        <h2>Limits on our responsibility</h2>
         <p>
-            We work to keep our sites and apps running and your data safe, but
-            we provide them as they are. We do not promise that they will always
-            be available or free of errors, that they will suit a particular
-            purpose or that data you store with us will never be lost. Keep your
-            own copies of anything you would not want to lose, for example by
-            downloading your data.
+            We provide our sites and apps as they are. We do not promise that
+            they will always be available or free of errors, that they will suit
+            a particular purpose or that data you store with us will never be
+            lost. Keep your own copies of anything you would not want to lose,
+            for example by downloading your data.
         </p>
         <p>Where the law allows, we are not liable for:</p>
         <ul>
             <li>
                 other people’s content, including what they share or publish in
-                our apps
+                our apps, and disputes about it
             </li>
             <li>
                 services we do not run, such as third-party sign-in providers,
@@ -235,15 +233,19 @@
                 including the end of a feature or app
             </li>
             <li>
+                decisions to restrict content or accounts that we make in good
+                faith and with reasonable care
+            </li>
+            <li>
                 indirect losses (such as lost income or opportunities) and
                 losses we could not reasonably have foreseen
             </li>
         </ul>
         <p>
-            We remain liable for intentional misconduct, gross negligence, death
-            or personal injury we cause and any liability the law prevents us
-            from limiting. If you are a consumer, this section does not take
-            away rights that consumer law does not let us limit.
+            These limits do not apply where the law does not allow them, such as
+            for intentional misconduct, gross negligence, or death or personal
+            injury we cause. If you are a consumer, you keep the rights that
+            consumer law does not let us limit.
         </p>
     </section>
 
@@ -252,9 +254,9 @@
         <p>
             Italian law and applicable EU law govern these Terms. You keep all
             mandatory consumer protections and rights to go to court. If you are
-            a consumer, you can also bring a claim in the courts where you live.
-            For anyone else, the Italian courts decide disputes about these
-            Terms.
+            a consumer living in the EU, you can also bring a claim in the
+            courts where you live. In all other cases, the Italian courts decide
+            disputes about these Terms, unless the law requires another court.
         </p>
         <p>
             If a court finds part of these Terms invalid, the rest still
