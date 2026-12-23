@@ -4,7 +4,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-22"
+    version="2026-12-23"
     title="Music Terms"
     description="How to use our music apps (such as Genshin Music and Sky Music) and the free Song Library, including what you can share, publish and remix."
 >
@@ -179,8 +179,12 @@
             If you take your own song down, it leaves the Library. People who
             already downloaded it can keep playing and practising their copy,
             and can keep remixes they already made. Remixes already published in
-            the Library stay there, with the permission you gave for them. After
-            that, making a new remix or publishing one needs your permission.
+            the Library stay there, with the permission you gave for them.
+        </p>
+        <p>
+            If the person who published a song has taken it down, you need their
+            permission to make a new remix of it, or to publish a remix of it
+            that is not already in the Library.
         </p>
         <p>
             If we remove a song after a copyright report, we may also review
@@ -193,11 +197,10 @@
     <section id="moderation">
         <h2>What we check and when we intervene</h2>
         <p>
-            When a player publishes a song, it normally appears in the Song
-            Library straight away. We have no general duty to check who holds
-            the rights. If a song is in the Song Library, that does not mean we
-            have confirmed who holds those rights. If a song, its credits or a
-            remix link looks wrong, you can report it.
+            The person who publishes a song is responsible for having the rights
+            to it. A song being in the Song Library does not mean we have
+            approved it or confirmed who holds those rights. If a song, its
+            credits or a remix link looks wrong, you can report it.
         </p>
         <p>
             Publish only playable songs made for the right game. We may refuse
