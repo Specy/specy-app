@@ -6,7 +6,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-22"
+    version="2026-12-24"
     title="Privacy &amp; Cookie Policy"
     description="How we handle your data on specy.app and the account site, what we keep after deletion and how to exercise your privacy rights."
 >
@@ -21,10 +21,18 @@
             about privacy or <a href="#rights">request a copy of your data</a>.
         </p>
         <p id="music">
-            Apps that store additional data have their own privacy policies (for
-            example, the <a href={resolve('/legal/music/privacy', {})}
+            Apps that handle additional data have their own privacy policies.
+            See the <a href={resolve('/legal/music/privacy', {})}
                 >Music Privacy Policy</a
-            > for our music apps).
+            >
+            for our music apps, the
+            <a href="https://loom-timeline.specy.app/privacy"
+                >Loom Timeline Privacy Policy</a
+            >
+            or the
+            <a href="https://asm-editor.specy.app/privacy"
+                >ASM Editor Privacy Policy</a
+            >.
         </p>
     </section>
 
