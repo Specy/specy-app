@@ -1,5 +1,4 @@
 import {
-    ACCOUNTS_OPEN,
     GENSHIN_MUSIC_URL,
     HUB_URL,
     IS_BETA,
@@ -102,13 +101,12 @@ export type LibraryData = {
 };
 
 /**
- * What accounts, sync and the Song Library add to a music app's page, empty until accounts are open.
+ * What accounts, sync and the Song Library add to a music app's page.
  * `appUrl` is the app's address in the current environment.
  */
 function musicAccounts(
     appUrl: string,
 ): Required<Pick<AppDetails, 'about' | 'features' | 'links'>> {
-    if (!ACCOUNTS_OPEN) return { about: [], features: [], links: [] };
     return {
         about: [
             'Your songs are saved in your browser. You can sign in to keep songs in your account and open them on your other devices. There is a limit on how many songs an account can sync.',
@@ -159,9 +157,8 @@ const projectList = [
         details: {
             metaTitle:
                 'Sky Music Nightly - music app for Sky: Children of the Light | Specy',
-            metaDescription: ACCOUNTS_OPEN
-                ? 'Play Sky: Children of the Light instruments in your browser. Practice songs, compose your own, import MIDI files and find songs by other players.'
-                : 'A free browser app for Sky: Children of the Light instruments, with song practice, multitrack song composition, MIDI import and sheet export.',
+            metaDescription:
+                'Play Sky: Children of the Light instruments in your browser. Practice songs, compose your own, import MIDI files and find songs by other players.',
             tagline:
                 'A music player and composer for Sky: Children of the Light.',
             // The gold of the note and the star in the icon. Both music apps share a
@@ -259,9 +256,8 @@ const projectList = [
         details: {
             metaTitle:
                 'Genshin Music Nightly - music app for Genshin Impact | Specy',
-            metaDescription: ACCOUNTS_OPEN
-                ? 'Play Genshin Impact instruments like the Windsong Lyre and Floral Zither in your browser. Practice, compose and find songs by other players.'
-                : 'A free browser app for Genshin Impact instruments, including the Windsong Lyre and Floral Zither, with song practice, multitrack song composition, MIDI import and sheet export.',
+            metaDescription:
+                'Play Genshin Impact instruments like the Windsong Lyre and Floral Zither in your browser. Practice, compose and find songs by other players.',
             tagline:
                 'A music player and composer for Genshin Impact instruments.',
             // The app's theme color, also the lyre strings in its icon
