@@ -22,7 +22,7 @@
         </p>
         <p id="music">
             Apps that handle additional data have their own privacy policies.
-            See the <a href={resolve('/legal/music/privacy', {})}
+            See the <a href={resolve('/legal/music/privacy')}
                 >Music Privacy Policy</a
             >
             for our music apps, the
@@ -162,7 +162,7 @@
             Automated checks (currently using Cloudflare) may review display
             names for abusive content. We keep refused or nearly refused names
             and results to review mistakes. You can <a
-                href={resolve('/legal/copyright#contest', {})}
+                href={resolve('/legal/copyright#contest')}
                 >ask for human review</a
             >.
         </p>
@@ -177,7 +177,7 @@
             account database is configured for EU storage. Cloudflare can
             process requests and security checks outside the EU. App-specific
             privacy policies (such as the <a
-                href={resolve('/legal/music/privacy#providers', {})}
+                href={resolve('/legal/music/privacy#providers')}
                 >Music Privacy Policy</a
             >) explain where app data is stored.
         </p>
@@ -201,7 +201,7 @@
         <h2>Legal reports and challenges</h2>
         <p>
             We use contact details, statements, evidence, links and account
-            information to investigate <a href={resolve('/legal/copyright', {})}
+            information to investigate <a href={resolve('/legal/copyright')}
                 >reports and challenges</a
             >, resolve disputes, defend claims and meet legal obligations. We
             tell the person reported what the report is about. We name the
@@ -231,7 +231,7 @@
             you published is hidden. We delete the account after a grace period
             (currently 14 days), unless you sign in at the account site during
             that time to cancel. See the relevant app privacy policy (such as
-            the <a href={resolve('/legal/music/privacy#retention', {})}
+            the <a href={resolve('/legal/music/privacy#retention')}
                 >Music Privacy Policy</a
             >) for what happens to app-specific data.
         </p>
@@ -286,8 +286,8 @@
             In <a href={`${PLATFORM_URL}/settings`}>account settings</a>
             you can download your account data or close your account even if you decline
             revised Terms. Download app-specific data (for example, your
-            <a href={resolve('/legal/music/privacy#download', {})}>music data</a
-            >) separately before closing your account.
+            <a href={resolve('/legal/music/privacy#download')}>music data</a>)
+            separately before closing your account.
         </p>
         <p>
             If you cannot sign in, including during suspension, or want to

@@ -77,7 +77,7 @@
         </p>
         <p>
             Leave out unrelated personal information. Do not attach abusive
-            material. See <a href={resolve('/legal/privacy#legal-notices', {})}
+            material. See <a href={resolve('/legal/privacy#legal-notices')}
                 >how we use report details</a
             >.
         </p>
@@ -102,7 +102,7 @@
         </p>
         <p>
             You can also report violations of our <a
-                href={resolve('/legal/terms#moderation', {})}>content rules</a
+                href={resolve('/legal/terms#moderation')}>content rules</a
             > in the app.
         </p>
     </section>
@@ -118,7 +118,7 @@
         <p>
             We can end a shared link, remove or hide published content, or limit
             what a profile or account can do. We suspend a whole account only as
-            our <a href={resolve('/legal/terms#moderation', {})}>Terms</a>
+            our <a href={resolve('/legal/terms#moderation')}>Terms</a>
             describe. Hidden content stays out of public view until we restore it.
             An ended link cannot be restored. If your challenge succeeds, you can
             share the item again to get a new link. If we remove content after a copyright

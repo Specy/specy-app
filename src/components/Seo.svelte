@@ -14,7 +14,7 @@
         type = 'website',
         jsonLd,
         children,
-    } = $props<{
+    }: {
         title: string;
         description: string;
         /** Full resolution image of the page, resolved to its generated preview */
@@ -23,7 +23,7 @@
         /** Schema.org graph for this page, serialized into a ld+json block */
         jsonLd?: unknown;
         children?: any;
-    }>();
+    } = $props();
 
     let share = $derived(resolveShareImage(image));
     let url = $derived(toAbsoluteUrl(page.url.pathname));

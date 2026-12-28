@@ -35,9 +35,8 @@
             account at accounts.specy.app. For help, email <a
                 href="mailto:support@specy.app">support@specy.app</a
             >. Our
-            <a href={resolve('/legal/privacy', {})}
-                >Privacy &amp; Cookie Policy</a
-            > explains how we use your data.
+            <a href={resolve('/legal/privacy')}>Privacy &amp; Cookie Policy</a> explains
+            how we use your data.
         </p>
         <p id="hub">
             You can browse this site and its blog without an account. Some pages
@@ -87,11 +86,10 @@
         <h2>Additional app terms</h2>
         <p>
             Some apps or groups of apps have their own additional terms (for
-            example, the <a href={resolve('/legal/music/terms', {})}
-                >Music Terms</a
-            > for our music apps). When an app has its own terms, we’ll ask you to
-            accept them before you use your account with that app. Creating an account
-            doesn’t mean you agree to the rules of other or future apps.
+            example, the <a href={resolve('/legal/music/terms')}>Music Terms</a> for
+            our music apps). When an app has its own terms, we’ll ask you to accept
+            them before you use your account with that app. Creating an account doesn’t
+            mean you agree to the rules of other or future apps.
         </p>
     </section>
 
@@ -118,14 +116,14 @@
             mean we have approved a piece of content or confirmed that it is
             accurate or lawful. If you think someone’s content breaks the law or
             these Terms, for example by copying your song, you can
-            <a href={resolve('/legal/copyright', {})}>report it to us</a>.
+            <a href={resolve('/legal/copyright')}>report it to us</a>.
             Disagreements that don’t involve the law or these Terms are for you
             and the other person to sort out.
         </p>
         <p>
             We may use automated checks on display names before apps show them.
             You can edit a refused name or <a
-                href={resolve('/legal/copyright#contest', {})}
+                href={resolve('/legal/copyright#contest')}
                 >ask for human review</a
             >. We may restrict content while we look into a report, when we
             reasonably believe it breaks these rules or the law, or when keeping
@@ -198,13 +196,13 @@
             >. Data in an app, such as your songs in our music apps, is
             downloaded separately: in the app, or on the page that asks you to
             accept that app’s new terms. If you can do neither,
-            <a href={resolve('/legal/privacy#rights', {})}>request a copy</a>.
+            <a href={resolve('/legal/privacy#rights')}>request a copy</a>.
         </p>
         <p>
             Closing your account signs you out of our apps and hides content you
             published. We delete the account after a grace period (currently 14
             days), unless you sign in at the account site during that time to
-            cancel. See <a href={resolve('/legal/privacy#retention', {})}
+            cancel. See <a href={resolve('/legal/privacy#retention')}
                 >what we keep after deletion</a
             >.
         </p>

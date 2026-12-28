@@ -1,6 +1,9 @@
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import Icons from 'unplugin-icons/vite';
 import { defineConfig, loadEnv } from 'vite-plus';
+import { markdown } from './scripts/markdown.js';
 import { markdownImagePreviews } from './scripts/markdown-images.js';
 
 /**
@@ -34,7 +37,22 @@ export default defineConfig({
     },
     plugins: [
         markdownImagePreviews(),
-        sveltekit(),
+        sveltekit({
+            extensions: ['.svelte', '.svx', '.md', '.mdx'],
+            preprocess: [vitePreprocess(), markdown],
+            adapter: adapter({
+                fallback: '404.html',
+            }),
+            // Here so that they reach both Vite and the tsconfig SvelteKit makes, or svelte-check
+            // cannot resolve them. SvelteKit 3 no longer makes `$lib` itself.
+            alias: {
+                $lib: 'src/lib',
+                $cmp: 'src/components',
+                $src: 'src',
+                $stores: 'src/stores',
+                $utils: 'src/utils',
+            },
+        }),
         Icons({
             compiler: 'svelte',
             defaultStyle: 'width: 100%; height: auto; max-height: 100%;',

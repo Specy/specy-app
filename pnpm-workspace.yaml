@@ -3,6 +3,8 @@
 # `vite-plus` in package.json.
 overrides:
     vite@*: npm:@voidzero-dev/vite-plus-core@8.4.0
+    # monaco-editor asks for one exact version, older than the fixes. Drop this once it asks for 3.5.0 or later.
+    dompurify@<3.5.0: ^3.5.2
 
 # Install scripts that may run. @parcel/watcher (through sass) builds from source only when its
 # prebuilt binary for the platform is missing, and pnpm installs that binary; its script stays off.

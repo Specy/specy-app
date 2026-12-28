@@ -90,8 +90,7 @@
             <p class="donate-note">
                 A donation is voluntary and doesn’t unlock anything. The service
                 you donate through handles the payment and any refund. See the <a
-                    href={resolve('/legal/terms#donations', {})}
-                    >Terms of Service</a
+                    href={resolve('/legal/terms#donations')}>Terms of Service</a
                 >.
             </p>
         </div>

@@ -13,14 +13,16 @@
         tags,
         image,
         relatedProjects = [],
-    } = $props<PostMetadata & { children: any }>();
+    }: PostMetadata & { children: any } = $props();
 
     let heroImage = $derived(resolveImagePreviewUrl(image));
     let articleElement = $state<HTMLElement | null>(null);
     let postElement = $state<HTMLElement | null>(null);
 
     let relatedProjectsData = $derived(
-        relatedProjects.map(getRelatedProject).filter(Boolean),
+        relatedProjects
+            .map(getRelatedProject)
+            .filter((project) => project !== undefined),
     );
 
     let formattedDate = $derived(

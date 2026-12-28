@@ -10,7 +10,7 @@
         site,
         filesFrom,
         height = '300px',
-    } = $props<{
+    }: {
         src: string;
         title: string;
         /** The name of the site that hosts the demo, as the reader knows it */
@@ -18,7 +18,7 @@
         /** For a demo on a site of ours: the companies whose files it loads */
         filesFrom?: string;
         height?: string;
-    }>();
+    } = $props();
 
     let shown = $state(false);
 </script>

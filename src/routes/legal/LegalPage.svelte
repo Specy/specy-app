@@ -2,12 +2,17 @@
     import type { Snippet } from 'svelte';
     import Seo from '$cmp/Seo.svelte';
 
-    let { title, description, version, children } = $props<{
+    let {
+        title,
+        description,
+        version,
+        children,
+    }: {
         title: string;
         description: string;
         version: string;
         children: Snippet;
-    }>();
+    } = $props();
 </script>
 
 <Seo title={`${title} | Specy`} {description} />

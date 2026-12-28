@@ -2,9 +2,11 @@
     import Seo from '$cmp/Seo.svelte';
     import PostCard from '$cmp/PostCard.svelte';
 
-    let { data } = $props<{
+    let {
+        data,
+    }: {
         data: import('./$types').PageData;
-    }>();
+    } = $props();
 </script>
 
 <Seo

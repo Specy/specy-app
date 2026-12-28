@@ -12,11 +12,11 @@
     <p>
         Specy is responsible for your data (the “data controller” under EU law)
         in our music apps (including Genshin Music and Sky Music) and their
-        shared Song Library. The <a href={resolve('/legal/privacy', {})}
+        shared Song Library. The <a href={resolve('/legal/privacy')}
             >Privacy &amp; Cookie Policy</a
         >
         covers your account, our legal reasons for using data and
-        <a href={resolve('/legal/privacy#rights', {})}>your privacy rights</a>.
+        <a href={resolve('/legal/privacy#rights')}>your privacy rights</a>.
     </p>
 
     <p>
@@ -119,7 +119,7 @@
             text, including profiles, song titles and text in published files.
             They can block text or publication. We keep refused or nearly
             refused text and results to check for mistakes. You can <a
-                href={resolve('/legal/copyright#contest', {})}
+                href={resolve('/legal/copyright#contest')}
                 >ask for human review</a
             >.
         </p>
@@ -130,8 +130,7 @@
             The limit is there to stop bulk copying. If you reach the limit or
             come close to it, a person may check your account for misuse. If you
             reach the limit, we may also lower it until a person has checked
-            your account. You can <a
-                href={resolve('/legal/copyright#contest', {})}
+            your account. You can <a href={resolve('/legal/copyright#contest')}
                 >ask for human review</a
             >. We record which days you reached the limit or came close to it
             and how many songs you opened on those days. We keep this record for
@@ -200,8 +199,7 @@
             Cloudflare Web Analytics, turn off <strong>Send usage counts</strong
             >
             on the app’s Privacy page. For anything else,
-            <a href={resolve('/legal/privacy#rights', {})}
-                >send a privacy request</a
+            <a href={resolve('/legal/privacy#rights')}>send a privacy request</a
             >.
         </p>
     </section>
@@ -256,7 +254,7 @@
             and attachments. We configure primary storage for Western Europe or
             the EU where supported, without a location guarantee. Cloudflare can
             process requests and temporary data outside the EU. See <a
-                href={resolve('/legal/privacy#providers', {})}
+                href={resolve('/legal/privacy#providers')}
                 >Cloudflare transfer safeguards</a
             >.
         </p>
@@ -313,7 +311,7 @@
             retain closed reports without account links for up to 12 months and
             keep a small record that the account was deleted for up to 90 days,
             so devices that are still signed in cannot reconnect to it. See <a
-                href={resolve('/legal/privacy#retention', {})}
+                href={resolve('/legal/privacy#retention')}
                 >account and legal records</a
             >.
         </p>
@@ -339,8 +337,7 @@
             If we ask you to accept updated Music Terms, you can choose
             <strong>Download my music data</strong> on that page without
             accepting them. If you can’t access either download,
-            <a href={resolve('/legal/privacy#rights', {})}
-                >send a privacy request</a
+            <a href={resolve('/legal/privacy#rights')}>send a privacy request</a
             >. The account site’s download is separate.
         </p>
     </section>

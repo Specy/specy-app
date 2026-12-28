@@ -17,7 +17,7 @@ To answer the user's message:
 - A chatbot **without RAG** uses knowledge that the LLM learned during training.
 - A chatbot **with RAG**, before answering, searches for information that is useful to answer the message and then injects the result into the final prompt, so that the context contains knowledge on how to answer.
 
-<Mermaid height="550px" width="unset" source={`
+<Mermaid height="720px" width="unset" source={`
 flowchart TD
     A[User Query] --> B{RAG or Traditional?}
     B -->|Traditional| C[LLM with Training Data Only]
@@ -68,7 +68,7 @@ The store now has the job of finding a paint that is as close as possible to the
 
 To do this, they can use something called a **ranking function**, like [cosine similarity](https://en.wikipedia.org/wiki/Cosine_similarity) or [dot product](https://en.wikipedia.org/wiki/Dot_product), which, given two vectors, returns how similar the two are. At this point, we can just compare my favorite color to the paints in the store and select the one with the **highest similarity score**.
 
-<Mermaid height="400px" width="min(100%, 600px)" source={`
+<Mermaid height="450px" width="min(100%, 600px)" source={`
 flowchart TD
     A["Customer's Favorite Color H=120° S=60% L=50%"] --> B[Paint Store Database]
     
@@ -248,7 +248,7 @@ The steps are:
 This ideally is the **"best"** way to search as you use the logic encoded in the knowledge to search the knowledge base.
 You can also do an optional final step to **summarize** the picked knowledge into a more concise form that will then be used by the main LLM of the chatbot to answer the user.
 
-<Mermaid height="500px" width="min(100%, 360px)" source={`
+<Mermaid height="630px" width="min(100%, 360px)" source={`
 flowchart TD
     A[User Message + Context] --> B[🤖 Generate Initial Query]
     B --> C[🔍 Search Vector DB]
@@ -277,7 +277,7 @@ The main issue is **latency**. Since each iteration takes around *800-1000ms* to
 
 Let's try a step back. We can try to simulate the same logic that the agent does by speculating on what follow-up questions it might need. 
 
-<Mermaid height='500px' width='min(100%, 700px)' source={`
+<Mermaid height='520px' width='min(100%, 700px)' source={`
 flowchart TD
     A[User Message + Context] --> B[🤖 LLM Generates]
     B --> C[Main Query]

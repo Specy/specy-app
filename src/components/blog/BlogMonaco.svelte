@@ -1,12 +1,17 @@
 <script lang="ts">
     import Monaco from '$cmp/blog/Monaco.svelte';
 
-    const { language, code, style, height } = $props<{
+    const {
+        language,
+        code,
+        style,
+        height,
+    }: {
         language: 'typescript' | 'string';
         code: string;
         style?: string;
         height?: string;
-    }>();
+    } = $props();
 </script>
 
 <Monaco

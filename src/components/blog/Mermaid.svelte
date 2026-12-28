@@ -37,11 +37,12 @@
     });
 </script>
 
-<div class="container" style:height>
+<!-- `height` is the room kept for the diagram while it loads; a taller one makes the box grow. -->
+<div class="container" style:min-height={height}>
     <pre
         in:fade={{ delay: 1000, duration: 300 }}
         class="mermaid mm"
-        style:height
+        style:min-height={height}
         id={`id_${id}`}
         style:width>{source}</pre>
 </div>
@@ -51,6 +52,11 @@
         display: flex;
         justify-content: center;
         align-items: center;
+    }
+    // Until Mermaid has drawn it, the source text stays within the room kept for the diagram.
+    .mm:not(:global([data-processed])) {
+        height: 0;
+        overflow: hidden;
     }
     .container {
         width: 100%;

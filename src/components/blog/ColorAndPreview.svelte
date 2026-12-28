@@ -3,11 +3,11 @@
         color = $bindable(),
         cssFunction,
         style,
-    } = $props<{
+    }: {
         color: string;
         cssFunction: string;
         style: string;
-    }>();
+    } = $props();
 </script>
 
 <div class="container" style="--bg: {color}; {style}">

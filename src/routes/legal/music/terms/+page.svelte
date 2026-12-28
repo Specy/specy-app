@@ -43,7 +43,7 @@
         </p>
         <p>
             The Music Terms apply to our music apps alongside the <a
-                href={resolve('/legal/terms', {})}>Terms of Service</a
+                href={resolve('/legal/terms')}>Terms of Service</a
             >. Where the two differ, the Music Terms take priority for our music
             apps. We ask you to accept the Music Terms the first time you sign
             in to a music app. If they change, we tell you about important
@@ -53,7 +53,7 @@
             remove them. Since you cannot sign in to remove them, email
             <a href="mailto:support@specy.app">support@specy.app</a>
             or close your account. See
-            <a href={resolve('/legal/music/privacy#download', {})}
+            <a href={resolve('/legal/music/privacy#download')}
                 >how to get your music data</a
             >.
         </p>
@@ -86,7 +86,7 @@
         <p>
             To end the link, stop sharing, delete the shared item or move it so
             it is saved only on your device. This leaves saved copies on other
-            devices. See <a href={resolve('/legal/music/privacy#sharing', {})}
+            devices. See <a href={resolve('/legal/music/privacy#sharing')}
                 >what the link reveals and when it stops working</a
             >.
         </p>
@@ -144,7 +144,7 @@
             publish every part of the song (including the underlying music and
             arrangement) and to grant both licences below. You confirm this in
             the app each time you publish, and we keep <a
-                href={resolve('/legal/music/privacy#publishing-record', {})}
+                href={resolve('/legal/music/privacy#publishing-record')}
                 >a record of it</a
             >. Publishing does not change who owns a song. A song you wrote
             stays yours, and other people’s music stays theirs.
@@ -218,16 +218,16 @@
         </p>
         <p>
             We review reports under the <a
-                href={resolve('/legal/terms#moderation', {})}>content rules</a
+                href={resolve('/legal/terms#moderation')}>content rules</a
             >. We can end a shared link or hide or restore songs and profiles.
             You can
-            <a href={resolve('/legal/copyright#illegal-content', {})}
+            <a href={resolve('/legal/copyright#illegal-content')}
                 >report content</a
             >. If we restricted something of yours, you can
-            <a href={resolve('/legal/copyright#contest', {})}
+            <a href={resolve('/legal/copyright#contest')}
                 >ask for human review</a
             >. At
-            <a href={resolve('/legal/copyright#repeat-infringement', {})}
+            <a href={resolve('/legal/copyright#repeat-infringement')}
                 >three active copyright strikes</a
             >, or sooner when infringement is serious or large in scale, a
             person reviews the takedowns and challenges.
