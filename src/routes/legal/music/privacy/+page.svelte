@@ -5,7 +5,7 @@
 </script>
 
 <LegalPage
-    version="2026-12-22"
+    version="2026-12-28"
     title="Music Privacy Policy"
     description="What our music apps (including Genshin Music and Sky Music) store, what others can see, how usage counts and error reports work and how to get a copy of your data."
 >
@@ -165,10 +165,11 @@
             > setting does not change this.
         </p>
         <p>
-            Usage events record actions such as opening a screen or playing a
-            song, their timing and details about the app, device and sign-in
-            status. A temporary random ID groups events within a visit without
-            using cookies.
+            Usage events record what you do, such as opening a screen or playing
+            a song, and when you do it. They also include the country you
+            connect from and basic details about the app, your device and your
+            sign-in status. A temporary random ID groups events within a visit
+            without using cookies.
         </p>
         <p>
             We also use Cloudflare Web Analytics to count visits to our music
@@ -178,9 +179,11 @@
             your browser. It doesn’t load when you open a shared link.
         </p>
         <p>
-            Error reports include a short code, the error message, where it
-            happened, device and browser details and recent actions. For up to 7
-            days, we can connect an error report to your account.
+            Error reports include a short code, the error message and where the
+            error occurred. They also include the country you connect from,
+            basic details about your browser and device, and your recent actions
+            in the app. For up to 7 days, we can connect an error report to your
+            account.
         </p>
         <p>
             The app and server filter errors for personal details, such as email
